@@ -8,9 +8,20 @@
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
 
+<meta name="description"
+content="Fiche scientifique détaillée d'une espèce animale menacée - ARCHE TERRA">
+
 <title>Fiche scientifique | ARCHE TERRA</title>
 
 <style>
+
+:root {
+  --fond: #071b16;
+  --vert: #123629;
+  --vert-fonce: #0b2920;
+  --or: #e5c77c;
+  --texte: #f5f5ee;
+}
 
 * {
   box-sizing: border-box;
@@ -22,67 +33,100 @@ html {
 
 body {
   margin: 0;
-  background: #071b16;
-  color: #f5f5ee;
+  background: var(--fond);
+  color: var(--texte);
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
 
 header {
-  background: #0b2920;
-  padding: 25px;
+  background: var(--vert-fonce);
+  padding: 25px 20px;
   text-align: center;
-  border-bottom: 2px solid #c9a75c;
+  border-bottom: 2px solid var(--or);
 }
 
-header h1 {
-  color: #e5c77c;
+.logo {
+  color: var(--or);
+  font-size: 32px;
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.devise {
+  font-style: italic;
+  color: #d3e0d6;
 }
 
 nav a {
-  color: #e5c77c;
-  margin: 12px;
+  display: inline-block;
+  margin: 10px;
+  color: white;
   text-decoration: none;
 }
 
+nav a:hover {
+  color: var(--or);
+}
+
 main {
-  max-width: 1100px;
+  max-width: 1150px;
   margin: auto;
-  padding: 25px;
+  padding: 30px 20px;
 }
 
 .hero {
   text-align: center;
+  padding: 30px 0;
 }
 
-.hero h2 {
-  color: #e5c77c;
-  font-size: clamp(30px, 5vw, 48px);
+.hero h1 {
+  color: var(--or);
+  font-size: clamp(32px, 5vw, 50px);
+}
+
+.nom-scientifique {
+  font-size: 21px;
+  font-style: italic;
+  color: #d3e0d6;
+}
+
+.badge {
+  display: inline-block;
+  background: #842c2c;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: bold;
 }
 
 .photo {
+  display: block;
   width: 100%;
-  max-height: 580px;
+  max-height: 600px;
   object-fit: cover;
   border-radius: 16px;
-  border: 2px solid #c9a75c;
+  border: 2px solid var(--or);
+  margin-top: 30px;
 }
 
 .credit {
   font-size: 13px;
-  color: #d4ded5;
+  color: #d3e0d6;
 }
 
 section {
-  background: #123629;
-  margin: 25px 0;
-  padding: 25px;
-  border-radius: 14px;
+  background: var(--vert);
   border: 1px solid #426c54;
+  border-radius: 14px;
+  padding: 28px;
+  margin: 25px 0;
 }
 
-h3 {
-  color: #e5c77c;
+h2 {
+  color: var(--or);
+  font-size: 27px;
+  margin-top: 0;
 }
 
 .grille {
@@ -93,60 +137,93 @@ h3 {
 }
 
 .info {
-  background: #0b2920;
-  padding: 18px;
+  background: var(--vert-fonce);
   border-radius: 10px;
+  padding: 18px;
 }
 
 .info strong {
-  color: #e5c77c;
+  color: var(--or);
 }
 
-.badge {
-  display: inline-block;
-  background: #842c2c;
-  padding: 10px 20px;
-  border-radius: 25px;
-  font-weight: bold;
-}
-
-iframe {
-  width: 100%;
-  height: 390px;
-  border: 0;
-  border-radius: 12px;
+.info p {
+  margin-bottom: 0;
 }
 
 a {
-  color: #e5c77c;
+  color: var(--or);
 }
 
 .bouton {
   display: inline-block;
-  background: #c9a75c;
-  color: #071b16;
-  padding: 12px 20px;
-  border-radius: 8px;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px 22px;
+  border-radius: 9px;
   text-decoration: none;
   font-weight: bold;
 }
 
-.retour-haut {
-  position: fixed;
-  right: 20px;
-  bottom: 20px;
-  background: #e5c77c;
-  color: #071b16;
-  padding: 12px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
+.bouton:hover {
+  background: #f4dda3;
+}
+
+.bouton:focus-visible,
+nav a:focus-visible,
+.retour-haut:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 12px;
+}
+
+.avertissement {
+  color: #f4dda3;
+  font-size: 14px;
+}
+
+.centre {
+  text-align: center;
 }
 
 footer {
   background: #04110d;
-  padding: 30px;
   text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid var(--or);
+}
+
+.retour-haut {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #0008;
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+  main {
+    padding: 15px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  iframe {
+    height: 300px;
+  }
 }
 
 </style>
@@ -157,9 +234,11 @@ footer {
 
 <header>
 
-<h1>🐾 ARCHE TERRA</h1>
+<div class="logo">
+🐾 ARCHE TERRA
+</div>
 
-<p>
+<p class="devise">
 Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
@@ -171,7 +250,7 @@ protéger son avenir.
 
 </header>
 
-<main id="contenu">
+<main id="fiche">
 
 <p>Chargement de la fiche scientifique...</p>
 
@@ -189,13 +268,14 @@ protéger son avenir.
 </footer>
 
 <a href="#haut"
-class="retour-haut">
+class="retour-haut"
+aria-label="Retour en haut de la page">
 ↑ Haut
 </a>
 
 <script>
 
-const contenu = document.getElementById("contenu");
+const zone = document.getElementById("fiche");
 
 const parametres = new URLSearchParams(
   window.location.search
@@ -203,11 +283,14 @@ const parametres = new URLSearchParams(
 
 const identifiant = parametres.get("id");
 
-function creerElement(type, texte, classe) {
+const INCONNU =
+  "Donnée scientifique non renseignée ou non vérifiée.";
+
+function creer(type, texte, classe) {
 
   const element = document.createElement(type);
 
-  if (texte !== undefined) {
+  if (texte !== undefined && texte !== null) {
     element.textContent = texte;
   }
 
@@ -219,32 +302,61 @@ function creerElement(type, texte, classe) {
 
 }
 
-function ajouterSection(titre, texte) {
+function valeur(animal, champ) {
 
-  const section = document.createElement("section");
+  const resultat = animal[champ];
 
-  section.appendChild(
-    creerElement("h3", titre)
-  );
+  if (
+    resultat === undefined ||
+    resultat === null ||
+    resultat === ""
+  ) {
+    return INCONNU;
+  }
 
-  section.appendChild(
-    creerElement("p", texte || "Information non documentée.")
-  );
+  if (Array.isArray(resultat)) {
+    return resultat.join(", ");
+  }
 
-  contenu.appendChild(section);
+  return String(resultat);
 
 }
 
-function ajouterInformation(parent, titre, valeur) {
+function sectionTexte(titre, texte) {
 
-  const boite = creerElement("div", undefined, "info");
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", titre)
+  );
+
+  section.appendChild(
+    creer("p", texte || INCONNU)
+  );
+
+  zone.appendChild(section);
+
+}
+
+function sectionChamp(titre, animal, champ) {
+
+  sectionTexte(
+    titre,
+    valeur(animal, champ)
+  );
+
+}
+
+function information(parent, titre, texte) {
+
+  const boite = creer("div", undefined, "info");
 
   boite.appendChild(
-    creerElement("strong", titre)
+    creer("strong", titre)
   );
 
   boite.appendChild(
-    creerElement("p", valeur || "Non documenté")
+    creer("p", texte || INCONNU)
   );
 
   parent.appendChild(boite);
@@ -253,146 +365,308 @@ function ajouterInformation(parent, titre, valeur) {
 
 function afficherFiche(animal) {
 
-  contenu.replaceChildren();
+  zone.replaceChildren();
 
-  document.title = animal.nom + " | ARCHE TERRA";
+  document.title =
+    animal.nom + " | ARCHE TERRA";
 
-  const hero = creerElement("div", undefined, "hero");
-
-  hero.appendChild(
-    creerElement("h2", animal.nom)
-  );
+  const hero = creer("div", undefined, "hero");
 
   hero.appendChild(
-    creerElement("p", animal.scientifique)
+    creer("h1", animal.nom)
   );
 
   hero.appendChild(
-    creerElement("p", "🔴 " + animal.statut, "badge")
-  );
-
-  const image = creerElement("img", undefined, "photo");
-
-  image.src = animal.image;
-  image.alt = "Photographie de " + animal.nom;
-  image.loading = "lazy";
-
-  hero.appendChild(image);
-
-  hero.appendChild(
-    creerElement("p", animal.credit, "credit")
-  );
-
-  const photoLien = creerElement(
-    "a",
-    "Voir la photographie originale et sa licence"
-  );
-
-  photoLien.href = animal.photoSource;
-  photoLien.target = "_blank";
-  photoLien.rel = "noopener noreferrer";
-
-  hero.appendChild(photoLien);
-
-  contenu.appendChild(hero);
-
-  const identification = document.createElement("section");
-
-  identification.appendChild(
-    creerElement("h3", "🔬 Carte d'identité")
-  );
-
-  const grille = creerElement("div", undefined, "grille");
-
-  ajouterInformation(grille, "Nom", animal.nom);
-  ajouterInformation(grille, "Nom scientifique", animal.scientifique);
-  ajouterInformation(grille, "Famille", animal.famille);
-  ajouterInformation(grille, "Ordre", animal.ordre);
-  ajouterInformation(grille, "Pays", animal.pays);
-  ajouterInformation(grille, "Continent", animal.continent);
-  ajouterInformation(grille, "Statut", animal.statut);
-
-  identification.appendChild(grille);
-  contenu.appendChild(identification);
-
-  ajouterSection(
-    "🐾 Description",
-    animal.description
-  );
-
-  ajouterSection(
-    "🌍 Répartition et habitat",
-    animal.region + ". " + animal.habitat
-  );
-
-  const carteSection = document.createElement("section");
-
-  carteSection.appendChild(
-    creerElement("h3", "🗺️ Carte géographique")
-  );
-
-  const carte = document.createElement("iframe");
-
-  carte.src = animal.carte;
-  carte.title = "Carte géographique de " + animal.nom;
-  carte.loading = "lazy";
-
-  carteSection.appendChild(carte);
-
-  carteSection.appendChild(
-    creerElement(
+    creer(
       "p",
-      "Carte : OpenStreetMap et ses contributeurs. " +
-      "Elle situe la région générale et non les positions exactes des animaux.",
+      animal.scientifique,
+      "nom-scientifique"
+    )
+  );
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.statut || "Statut non renseigné",
+      "badge"
+    )
+  );
+
+  if (animal.image) {
+
+    const image = creer("img", undefined, "photo");
+
+    image.src = animal.image;
+    image.alt = "Représentation de " + animal.nom;
+
+    hero.appendChild(image);
+
+  } else {
+
+    hero.appendChild(
+      creer(
+        "p",
+        "Illustration en cours de recherche.",
+        "avertissement"
+      )
+    );
+
+  }
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.credit || "Crédit photographique à compléter.",
       "credit"
     )
   );
 
-  contenu.appendChild(carteSection);
+  if (animal.photoSource) {
 
-  ajouterSection(
-    "🍃 Alimentation",
-    animal.alimentation
+    const lienPhoto = creer(
+      "a",
+      "Voir la photographie originale et sa licence"
+    );
+
+    lienPhoto.href = animal.photoSource;
+    lienPhoto.target = "_blank";
+    lienPhoto.rel = "noopener noreferrer";
+
+    hero.appendChild(lienPhoto);
+
+  }
+
+  zone.appendChild(hero);
+
+  /* IDENTIFICATION */
+
+  const identification = creer("section");
+
+  identification.appendChild(
+    creer("h2", "🔬 Identification scientifique")
   );
 
-  ajouterSection(
-    "🐾 Comportement",
-    animal.comportement
+  const grille = creer("div", undefined, "grille");
+
+  information(grille, "Nom français", animal.nom);
+  information(grille, "Nom scientifique", animal.scientifique);
+  information(grille, "Catégorie", animal.categorie);
+  information(grille, "Classe", animal.classe);
+  information(grille, "Ordre", animal.ordre);
+  information(grille, "Famille", animal.famille);
+  information(grille, "Genre", animal.genre);
+  information(grille, "Statut", animal.statut);
+
+  identification.appendChild(grille);
+  zone.appendChild(identification);
+
+  /* MORPHOLOGIE */
+
+  sectionChamp(
+    "🐾 Description générale",
+    animal,
+    "description"
   );
 
-  ajouterSection(
-    "💕 Reproduction et naissances",
-    animal.reproduction
+  const morphologie = creer("section");
+
+  morphologie.appendChild(
+    creer("h2", "⚖️ Morphologie et dimensions")
   );
 
-  ajouterSection(
-    "🚨 Menaces",
-    animal.menaces
+  const mesures = creer("div", undefined, "grille");
+
+  information(mesures, "Poids général", valeur(animal, "poids"));
+  information(mesures, "Poids du mâle", valeur(animal, "poidsMale"));
+  information(mesures, "Poids de la femelle", valeur(animal, "poidsFemelle"));
+  information(mesures, "Poids à la naissance", valeur(animal, "poidsNaissance"));
+  information(mesures, "Taille", valeur(animal, "taille"));
+  information(mesures, "Longueur", valeur(animal, "longueur"));
+
+  morphologie.appendChild(mesures);
+  zone.appendChild(morphologie);
+
+  sectionChamp(
+    "⏳ Espérance de vie",
+    animal,
+    "longevite"
   );
 
-  ajouterSection(
-    "📉 Population",
-    animal.population
+  /* LOCALISATION */
+
+  const localisation = creer("section");
+
+  localisation.appendChild(
+    creer("h2", "🌍 Répartition géographique")
   );
 
-  ajouterSection(
-    "💚 Conservation",
-    animal.conservation
+  const lieux = creer("div", undefined, "grille");
+
+  information(lieux, "Continent", valeur(animal, "continent"));
+  information(lieux, "Pays", valeur(animal, "pays"));
+  information(lieux, "Régions", valeur(animal, "region"));
+  information(lieux, "Localisation", valeur(animal, "localisation"));
+
+  localisation.appendChild(lieux);
+  zone.appendChild(localisation);
+
+  sectionChamp(
+    "🌳 Habitat naturel",
+    animal,
+    "habitat"
   );
 
-  const sourcesSection = document.createElement("section");
+  sectionChamp(
+    "🌡️ Climat et altitude",
+    animal,
+    "climatAltitude"
+  );
+
+  /* CARTE */
+
+  const carteSection = creer("section");
+
+  carteSection.appendChild(
+    creer("h2", "🗺️ Carte géographique")
+  );
+
+  if (animal.carte) {
+
+    const carte = creer("iframe");
+
+    carte.src = animal.carte;
+    carte.title = "Carte géographique de " + animal.nom;
+    carte.loading = "lazy";
+
+    carteSection.appendChild(carte);
+
+    carteSection.appendChild(
+      creer(
+        "p",
+        "Cette carte situe une région géographique générale. " +
+        "Elle ne représente pas nécessairement les limites " +
+        "scientifiques de répartition de l'espèce.",
+        "avertissement"
+      )
+    );
+
+  } else {
+
+    carteSection.appendChild(
+      creer("p", "Carte non disponible.")
+    );
+
+  }
+
+  zone.appendChild(carteSection);
+
+  /* ECOLOGIE */
+
+  sectionChamp(
+    "🍃 Alimentation détaillée",
+    animal,
+    "alimentation"
+  );
+
+  sectionChamp(
+    "🐾 Comportement et vie sociale",
+    animal,
+    "comportement"
+  );
+
+  sectionChamp(
+    "🦁 Prédateurs naturels",
+    animal,
+    "predateurs"
+  );
+
+  sectionChamp(
+    "🌱 Rôle écologique",
+    animal,
+    "roleEcologique"
+  );
+
+  /* REPRODUCTION */
+
+  sectionChamp(
+    "💕 Accouplement",
+    animal,
+    "accouplement"
+  );
+
+  sectionChamp(
+    "🐣 Gestation ou incubation",
+    animal,
+    "reproduction"
+  );
+
+  sectionChamp(
+    "👶 Nombre de naissances",
+    animal,
+    "naissances"
+  );
+
+  sectionChamp(
+    "🌿 Développement des petits",
+    animal,
+    "developpement"
+  );
+
+  sectionChamp(
+    "⏳ Maturité sexuelle",
+    animal,
+    "maturiteSexuelle"
+  );
+
+  /* MENACES */
+
+  sectionChamp(
+    "🚨 Principales menaces",
+    animal,
+    "menaces"
+  );
+
+  sectionChamp(
+    "📅 Historique des menaces",
+    animal,
+    "historique"
+  );
+
+  sectionChamp(
+    "📉 Population et évolution",
+    animal,
+    "population"
+  );
+
+  sectionChamp(
+    "💚 Programmes de conservation",
+    animal,
+    "conservation"
+  );
+
+  /* SOURCES */
+
+  const sourcesSection = creer("section");
 
   sourcesSection.appendChild(
-    creerElement("h3", "📚 Sources scientifiques")
+    creer("h2", "📚 Références scientifiques")
   );
 
-  const liste = document.createElement("ul");
+  const liste = creer("ul");
 
-  (animal.sources || []).forEach(function(source) {
+  const sources = Array.isArray(animal.sources)
+    ? animal.sources
+    : [];
 
-    const ligne = document.createElement("li");
+  sources.forEach(function(source) {
 
-    const lien = creerElement("a", source.nom);
+    if (!source.url || !source.nom) {
+      return;
+    }
+
+    const ligne = creer("li");
+
+    const lien = creer("a", source.nom);
 
     lien.href = source.url;
     lien.target = "_blank";
@@ -403,59 +677,77 @@ function afficherFiche(animal) {
 
   });
 
-  sourcesSection.appendChild(liste);
-  contenu.appendChild(sourcesSection);
+  if (liste.children.length === 0) {
 
-  const retour = document.createElement("section");
+    sourcesSection.appendChild(
+      creer("p", "Sources scientifiques à compléter.")
+    );
 
-  retour.style.textAlign = "center";
+  } else {
 
-  const bouton = creerElement(
+    sourcesSection.appendChild(liste);
+
+  }
+
+  zone.appendChild(sourcesSection);
+
+  /* RETOUR */
+
+  const retour = creer("section", undefined, "centre");
+
+  const bouton = creer(
     "a",
-    "← Retour au catalogue",
+    "← Retour au catalogue mondial",
     "bouton"
   );
 
   bouton.href = "catalogue.html";
 
   retour.appendChild(bouton);
-  contenu.appendChild(retour);
+  zone.appendChild(retour);
 
 }
 
-fetch("fiches.json")
-  .then(function(reponse) {
+async function chargerFiches() {
+
+  try {
+
+    const reponse = await fetch("fiches.json");
 
     if (!reponse.ok) {
-      throw new Error("Fichier introuvable");
+      throw new Error("Registre scientifique introuvable.");
     }
 
-    return reponse.json();
+    const fiches = await reponse.json();
 
-  })
-  .then(function(fiches) {
+    if (!Array.isArray(fiches)) {
+      throw new Error("Format JSON incorrect.");
+    }
 
     const animal = fiches.find(function(fiche) {
       return fiche.id === identifiant;
     });
 
     if (!animal) {
-      contenu.textContent =
-        "Cette fiche n'existe pas encore.";
+      zone.textContent =
+        "Cette fiche scientifique n'existe pas encore.";
       return;
     }
 
     afficherFiche(animal);
 
-  })
-  .catch(function(erreur) {
+  } catch (erreur) {
 
-    contenu.textContent =
+    zone.textContent =
       "Impossible de charger la fiche scientifique.";
 
     console.error(erreur);
 
-  });
+  }
+
+}
+
+chargerFiches();
 
 </script>
 

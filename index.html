@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+  <meta name="description"
+        content="ARCHE TERRA, portail mondial consacré aux espèces animales menacées.">
+
+  <title>ARCHE TERRA | Le vivant en héritage</title>
+
+  <style>
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #071b16;
+      color: #f5f5ee;
+      line-height: 1.7;
+    }
+
+    header {
+      background: #0b2920;
+      padding: 22px;
+      text-align: center;
+      border-bottom: 2px solid #c9a75c;
+    }
+
+    .logo {
+      color: #e5c77c;
+      font-size: 30px;
+      font-weight: bold;
+      letter-spacing: 3px;
+    }
+
+    .devise {
+      color: #d3e0d6;
+      font-style: italic;
+    }
+
+    nav {
+      margin-top: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 10px;
+      display: inline-block;
+    }
+
+    nav a:hover {
+      color: #e5c77c;
+    }
+
+    .hero {
+      min-height: 430px;
+      padding: 100px 20px;
+      text-align: center;
+      background:
+        linear-gradient(
+          135deg,
+          #123d2d,
+          #071b16
+        );
+    }
+
+    .hero h1 {
+      font-size: clamp(32px, 6vw, 58px);
+      color: #e5c77c;
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      max-width: 750px;
+      margin: 0 auto 30px;
+      font-size: 19px;
+    }
+
+    .bouton {
+      display: inline-block;
+      background: #c9a75c;
+      color: #071b16;
+      padding: 14px 28px;
+      border-radius: 8px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    .bouton:hover {
+      background: #f0d795;
+    }
+
+    section {
+      padding: 65px 20px;
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    h2 {
+      color: #e5c77c;
+      text-align: center;
+      font-size: 32px;
+    }
+
+    .introduction {
+      text-align: center;
+      max-width: 850px;
+      margin: auto;
+    }
+
+    .recherche {
+      text-align: center;
+      margin-top: 35px;
+    }
+
+    input {
+      width: min(100%, 500px);
+      padding: 16px;
+      border-radius: 8px;
+      border: 2px solid #c9a75c;
+      font-size: 16px;
+    }
+
+    .grille {
+      display: grid;
+      grid-template-columns:
+        repeat(auto-fit, minmax(240px, 1fr));
+      gap: 25px;
+      margin-top: 40px;
+    }
+
+    .carte {
+      background: #123629;
+      border: 1px solid #426c54;
+      border-radius: 14px;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .carte h3 {
+      color: #e5c77c;
+    }
+
+    .icone {
+      font-size: 55px;
+    }
+
+    .message {
+      text-align: center;
+      color: #c5d8ca;
+    }
+
+    footer {
+      background: #04110d;
+      text-align: center;
+      padding: 35px 20px;
+      border-top: 1px solid #c9a75c;
+    }
+
+    footer strong {
+      color: #e5c77c;
+    }
+
+    @media (max-width: 600px) {
+      .hero {
+        padding: 65px 20px;
+      }
+
+      section {
+        padding: 45px 18px;
+      }
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <header>
+
+    <div class="logo">
+      🐾 ARCHE TERRA
+    </div>
+
+    <div class="devise">
+      Préserver la mémoire du vivant,
+      protéger son avenir.
+    </div>
+
+    <nav>
+      <a href="#accueil">Accueil</a>
+      <a href="#mission">Notre mission</a>
+      <a href="#catalogue">Catalogue</a>
+    </nav>
+
+  </header>
+
+  <main>
+
+    <div class="hero" id="accueil">
+
+      <h1>
+        Le vivant est notre héritage
+      </h1>
+
+      <p>
+        Bienvenue sur ARCHE TERRA,
+        un portail dédié à la découverte,
+        à la connaissance et à la protection
+        des espèces animales menacées
+        de disparition sur notre planète.
+      </p>
+
+      <a href="#catalogue" class="bouton">
+        Explorer le monde animal
+      </a>
+
+    </div>
+
+    <section id="mission">
+
+      <h2>🌍 Notre mission</h2>
+
+      <p class="introduction">
+        Chaque espèce possède une histoire,
+        un habitat, un rôle dans la nature
+        et une place irremplaçable
+        dans l'équilibre du vivant.
+
+        ARCHE TERRA a pour ambition
+        de réunir les connaissances
+        scientifiques sur les animaux
+        menacés et de les rendre
+        accessibles au plus grand nombre.
+      </p>
+
+    </section>
+
+    <section id="catalogue">
+
+      <h2>🐾 Le catalogue du vivant</h2>
+
+      <p class="introduction">
+        Découvrez prochainement les espèces
+        animales menacées, leurs habitats,
+        leur alimentation, leur reproduction
+        et les dangers qui pèsent sur elles.
+      </p>
+
+      <div class="recherche">
+
+        <label for="rechercheAnimal">
+          Rechercher une catégorie :
+        </label>
+
+        <br><br>
+
+        <input
+          type="search"
+          id="rechercheAnimal"
+          placeholder="Exemple : mammifères"
+        >
+
+      </div>
+
+      <div class="grille" id="grilleAnimaux">
+
+        <article class="carte"
+                 data-nom="mammifères">
+
+          <div class="icone">🐅</div>
+
+          <h3>Mammifères</h3>
+
+          <p>
+            Découvrez les mammifères
+            menacés de notre planète.
+          </p>
+
+        </article>
+
+        <article class="carte"
+                 data-nom="oiseaux">
+
+          <div class="icone">🦜</div>
+
+          <h3>Oiseaux</h3>
+
+          <p>
+            Explorez la diversité
+            des oiseaux en danger.
+          </p>
+
+        </article>
+
+        <article class="carte"
+                 data-nom="reptiles">
+
+          <div class="icone">🐢</div>
+
+          <h3>Reptiles</h3>
+
+          <p>
+            Découvrez les reptiles
+            et leurs milieux naturels.
+          </p>
+
+        </article>
+
+        <article class="carte"
+                 data-nom="espèces marines poissons">
+
+          <div class="icone">🐬</div>
+
+          <h3>Espèces marines</h3>
+
+          <p>
+            Explorez les animaux
+            menacés des océans.
+          </p>
+
+        </article>
+
+      </div>
+
+      <p class="message" id="messageRecherche"
+         aria-live="polite"></p>
+
+      <p class="message">
+        Les fiches scientifiques détaillées
+        seront ajoutées lors des prochaines étapes.
+      </p>
+
+    </section>
+
+  </main>
+
+  <footer>
+
+    <strong>ARCHE TERRA</strong>
+
+    <p>
+      Préserver la mémoire du vivant,
+      protéger son avenir.
+    </p>
+
+    <p>
+      © ARCHE TERRA | Projet de sensibilisation
+      à la biodiversité
+    </p>
+
+  </footer>
+
+  <script>
+
+    const recherche = document.getElementById(
+      "rechercheAnimal"
+    );
+
+    const cartes = document.querySelectorAll(
+      ".carte"
+    );
+
+    const message = document.getElementById(
+      "messageRecherche"
+    );
+
+    recherche.addEventListener("input", function() {
+
+      const texte = recherche.value
+        .toLowerCase()
+        .trim();
+
+      let visibles = 0;
+
+      cartes.forEach(function(carte) {
+
+        const nom = carte.dataset.nom;
+
+        const correspond = nom.includes(texte);
+
+        carte.hidden = !correspond;
+
+        if (correspond) {
+          visibles++;
+        }
+
+      });
+
+      message.textContent = visibles === 0
+        ? "Aucune catégorie trouvée."
+        : "";
+
+    });
+
+  </script>
+
+</body>
+</html>

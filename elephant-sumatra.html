@@ -9,11 +9,20 @@
 content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-content="Découvrez l'éléphant de Sumatra, son habitat, son alimentation, sa reproduction et les menaces qui pèsent sur sa survie.">
+content="Fiche scientifique de l'éléphant de Sumatra : poids, taille, habitat, alimentation, reproduction, naissances, menaces et conservation.">
 
 <title>Éléphant de Sumatra | ARCHE TERRA</title>
 
 <style>
+
+:root {
+  --fond: #071b16;
+  --vert: #123629;
+  --vert-fonce: #0b2920;
+  --or: #e5c77c;
+  --texte: #f5f5ee;
+  --secondaire: #d3e0d6;
+}
 
 * {
   box-sizing: border-box;
@@ -25,39 +34,50 @@ html {
 
 body {
   margin: 0;
-  background: #071b16;
-  color: #f5f5ee;
+  background: var(--fond);
+  color: var(--texte);
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
 
 header {
-  background: #0b2920;
+  background: var(--vert-fonce);
   padding: 25px 20px;
   text-align: center;
-  border-bottom: 2px solid #c9a75c;
+  border-bottom: 2px solid var(--or);
 }
 
-header h1 {
-  color: #e5c77c;
+.logo {
+  color: var(--or);
+  font-size: clamp(28px, 5vw, 38px);
+  font-weight: bold;
   letter-spacing: 3px;
 }
 
-header p {
+.devise {
+  color: var(--secondaire);
   font-style: italic;
+}
+
+nav {
+  margin-top: 20px;
 }
 
 nav a {
   display: inline-block;
-  margin: 10px;
-  color: #e5c77c;
+  margin: 8px 12px;
+  color: white;
   text-decoration: none;
 }
 
+nav a:hover {
+  color: var(--or);
+}
+
 main {
-  max-width: 1100px;
+  max-width: 1150px;
   margin: auto;
-  padding: 25px;
+  padding: 30px 20px 70px;
 }
 
 .hero {
@@ -65,14 +85,16 @@ main {
   padding: 35px 0;
 }
 
-.hero h2 {
-  color: #e5c77c;
-  font-size: clamp(30px, 5vw, 48px);
+.hero h1 {
+  color: var(--or);
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 10px;
 }
 
-.scientifique {
+.nom-scientifique {
   font-style: italic;
-  font-size: 20px;
+  color: var(--secondaire);
+  font-size: 22px;
 }
 
 .badge {
@@ -89,48 +111,81 @@ main {
   width: 100%;
   max-height: 600px;
   object-fit: cover;
+  border: 2px solid var(--or);
   border-radius: 16px;
-  border: 2px solid #c9a75c;
   margin-top: 30px;
 }
 
+.photo-absente {
+  background: var(--vert-fonce);
+  border: 1px solid #426c54;
+  border-radius: 15px;
+  padding: 60px 20px;
+  margin-top: 30px;
+  color: var(--secondaire);
+}
+
 .credit {
+  color: var(--secondaire);
   font-size: 13px;
-  color: #d4ded5;
 }
 
 section {
-  background: #123629;
-  margin: 28px 0;
-  padding: 28px;
-  border-radius: 14px;
+  background: var(--vert);
   border: 1px solid #426c54;
+  border-radius: 14px;
+  padding: 28px;
+  margin: 25px 0;
 }
 
-h3 {
-  color: #e5c77c;
-  font-size: 26px;
+h2 {
+  color: var(--or);
+  font-size: 27px;
+  margin-top: 0;
 }
 
 .grille {
   display: grid;
   grid-template-columns:
     repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
+  gap: 15px;
 }
 
 .info {
-  background: #0b2920;
-  padding: 18px;
+  background: var(--vert-fonce);
   border-radius: 10px;
+  padding: 18px;
 }
 
 .info strong {
-  color: #e5c77c;
+  color: var(--or);
 }
 
 .info p {
   margin-bottom: 0;
+}
+
+a {
+  color: var(--or);
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px 22px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.bouton:hover {
+  background: #f4dda3;
+}
+
+a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
 }
 
 iframe {
@@ -140,30 +195,32 @@ iframe {
   border-radius: 12px;
 }
 
-a {
-  color: #e5c77c;
+.avertissement {
+  color: #f4dda3;
+  font-size: 14px;
 }
 
-.bouton {
-  display: inline-block;
-  background: #c9a75c;
-  color: #071b16;
-  padding: 13px 22px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
+.centre {
+  text-align: center;
 }
 
-.bouton:hover {
-  background: #f0d795;
+footer {
+  background: #04110d;
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid var(--or);
+}
+
+footer strong {
+  color: var(--or);
 }
 
 .retour-haut {
   position: fixed;
-  bottom: 22px;
   right: 22px;
-  background: #e5c77c;
-  color: #071b16;
+  bottom: 22px;
+  background: var(--or);
+  color: var(--fond);
   padding: 13px;
   border-radius: 10px;
   text-decoration: none;
@@ -172,21 +229,8 @@ a {
   z-index: 100;
 }
 
-.bouton:focus-visible,
-.retour-haut:focus-visible,
-nav a:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 3px;
-}
-
-footer {
-  background: #04110d;
-  text-align: center;
-  padding: 35px 20px;
-  border-top: 1px solid #c9a75c;
-}
-
 @media (max-width: 600px) {
+
   main {
     padding: 15px;
   }
@@ -198,6 +242,7 @@ footer {
   iframe {
     height: 300px;
   }
+
 }
 
 </style>
@@ -208,9 +253,11 @@ footer {
 
 <header>
 
-<h1>🐾 ARCHE TERRA</h1>
+<div class="logo">
+🐾 ARCHE TERRA
+</div>
 
-<p>
+<p class="devise">
 Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
@@ -222,516 +269,12 @@ protéger son avenir.
 
 </header>
 
-<main>
-
-<div class="hero">
-
-<h2>🐘 L'éléphant de Sumatra</h2>
-
-<p class="scientifique">
-Elephas maximus sumatranus
-</p>
+<main id="fiche">
 
 <p>
-<span class="badge">
-🔴 EN DANGER CRITIQUE
-</span>
+Chargement de la fiche scientifique
+de l'éléphant de Sumatra...
 </p>
-
-<img
-class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg"
-alt="Aziz, éléphant de Sumatra photographié dans la province d'Aceh"
->
-
-<p class="credit">
-Photographie authentique : Léodras, 2019.
-Licence Creative Commons CC BY-SA 4.0.
-<br>
-<a href="https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg">
-Voir la photographie originale et sa licence
-</a>
-</p>
-
-</div>
-
-<section>
-
-<h3>🔬 Carte d'identité</h3>
-
-<div class="grille">
-
-<div class="info">
-<strong>Nom français</strong>
-<p>Éléphant de Sumatra</p>
-</div>
-
-<div class="info">
-<strong>Nom scientifique</strong>
-<p>Elephas maximus sumatranus</p>
-</div>
-
-<div class="info">
-<strong>Espèce</strong>
-<p>Éléphant d'Asie</p>
-</div>
-
-<div class="info">
-<strong>Famille</strong>
-<p>Elephantidae</p>
-</div>
-
-<div class="info">
-<strong>Ordre</strong>
-<p>Proboscidea</p>
-</div>
-
-<div class="info">
-<strong>Classe</strong>
-<p>Mammifères</p>
-</div>
-
-<div class="info">
-<strong>Pays</strong>
-<p>Indonésie</p>
-</div>
-
-<div class="info">
-<strong>Répartition naturelle</strong>
-<p>Île de Sumatra</p>
-</div>
-
-<div class="info">
-<strong>Statut UICN</strong>
-<p>En danger critique (CR)</p>
-</div>
-
-<div class="info">
-<strong>Évaluation UICN</strong>
-<p>1er août 2011</p>
-</div>
-
-</div>
-
-</section>
-
-<section>
-
-<h3>📏 Caractéristiques physiques</h3>
-
-<p>
-L'éléphant de Sumatra est une sous-espèce
-de l'éléphant d'Asie.
-</p>
-
-<p>
-Il possède une trompe puissante,
-de grandes oreilles et une peau
-grisâtre.
-</p>
-
-<div class="grille">
-
-<div class="info">
-<strong>Hauteur au garrot</strong>
-<p>Environ 2 à 3,2 mètres</p>
-</div>
-
-<div class="info">
-<strong>Poids</strong>
-<p>Environ 2 000 à 4 000 kg</p>
-</div>
-
-<div class="info">
-<strong>Régime alimentaire</strong>
-<p>Herbivore</p>
-</div>
-
-<div class="info">
-<strong>Mode de vie</strong>
-<p>Social, en groupes familiaux</p>
-</div>
-
-</div>
-
-<p>
-Ces valeurs sont indicatives.
-La taille et le poids varient
-notamment selon l'âge et le sexe.
-</p>
-
-</section>
-
-<section>
-
-<h3>🌍 Où vit-il ?</h3>
-
-<p>
-L'éléphant de Sumatra vit naturellement
-sur l'île indonésienne de Sumatra.
-</p>
-
-<p>
-Il fréquente plusieurs types de forêts
-tropicales, notamment les forêts humides
-de basse altitude et certaines
-forêts marécageuses.
-</p>
-
-<p>
-Ses populations sont aujourd'hui
-fragmentées dans différents paysages
-forestiers de l'île.
-</p>
-
-<p>
-Parmi les régions importantes pour
-sa conservation figurent les paysages
-de Leuser, Tesso Nilo et Way Kambas.
-</p>
-
-<h3>🗺️ Carte géographique</h3>
-
-<iframe
-title="Carte de l'île de Sumatra en Indonésie"
-loading="lazy"
-src="https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-6.5%2C107.0%2C6.5&amp;layer=mapnik">
-</iframe>
-
-<p class="credit">
-Carte : OpenStreetMap et ses contributeurs.
-Cette carte situe l'île de Sumatra.
-Elle ne représente pas les limites
-exactes des territoires des éléphants.
-</p>
-
-<p>
-<a href="https://www.openstreetmap.org/#map=6/-0.6/101">
-Ouvrir la carte en grand
-</a>
-</p>
-
-</section>
-
-<section>
-
-<h3>🍃 Que mange-t-il ?</h3>
-
-<p>
-L'éléphant de Sumatra est herbivore.
-Il consomme une grande diversité
-de végétaux.
-</p>
-
-<ul>
-<li>Herbes et graminées</li>
-<li>Feuilles</li>
-<li>Jeunes pousses</li>
-<li>Fruits</li>
-<li>Écorces</li>
-<li>Autres végétaux disponibles dans son habitat</li>
-</ul>
-
-<p>
-En se déplaçant dans les forêts,
-il transporte et disperse
-les graines de nombreuses plantes.
-</p>
-
-<p>
-Il participe ainsi à la régénération
-de la végétation et au fonctionnement
-de l'écosystème forestier.
-</p>
-
-</section>
-
-<section>
-
-<h3>🐘 Comportement et vie sociale</h3>
-
-<p>
-Comme les autres éléphants d'Asie,
-les éléphants de Sumatra
-possèdent une organisation sociale
-complexe.
-</p>
-
-<p>
-Les femelles et leurs petits vivent
-généralement en groupes familiaux.
-</p>
-
-<p>
-Les mâles adultes peuvent vivre
-plus indépendamment.
-</p>
-
-<p>
-Les éléphants communiquent notamment
-par des sons, des contacts physiques
-et des signaux olfactifs.
-</p>
-
-</section>
-
-<section>
-
-<h3>💕 Reproduction et naissances</h3>
-
-<div class="grille">
-
-<div class="info">
-<strong>Gestation</strong>
-<p>Environ 22 mois</p>
-</div>
-
-<div class="info">
-<strong>Nombre de petits</strong>
-<p>Généralement un seul</p>
-</div>
-
-<div class="info">
-<strong>Jumeaux</strong>
-<p>Très rares</p>
-</div>
-
-<div class="info">
-<strong>Développement</strong>
-<p>Le petit reste dépendant de sa mère pendant plusieurs années.</p>
-</div>
-
-</div>
-
-<p>
-Les éléphants ont une reproduction
-relativement lente.
-</p>
-
-<p>
-La longue gestation et les soins
-prolongés apportés aux petits
-rendent le renouvellement des
-populations difficile lorsque
-les adultes disparaissent rapidement.
-</p>
-
-<p class="credit">
-Ces données correspondent aux
-caractéristiques générales de la
-reproduction des éléphants d'Asie.
-</p>
-
-</section>
-
-<section>
-
-<h3>🚨 Pourquoi est-il menacé ?</h3>
-
-<p>
-L'éléphant de Sumatra subit
-plusieurs pressions importantes.
-</p>
-
-<h4>🌳 Destruction des forêts</h4>
-
-<p>
-La déforestation réduit les espaces
-naturels disponibles pour les troupeaux.
-</p>
-
-<h4>🌴 Expansion agricole</h4>
-
-<p>
-La transformation des forêts en
-plantations agricoles contribue
-à la disparition de son habitat.
-</p>
-
-<h4>⚠️ Conflits avec les humains</h4>
-
-<p>
-Lorsque les éléphants traversent
-les zones cultivées, des conflits
-peuvent survenir avec les populations
-humaines.
-</p>
-
-<h4>🐘 Braconnage</h4>
-
-<p>
-La chasse illégale, notamment
-pour l'ivoire, constitue
-une menace supplémentaire.
-</p>
-
-<h4>🌍 Fragmentation de l'habitat</h4>
-
-<p>
-Les populations isolées
-peuvent rencontrer davantage
-de difficultés pour se déplacer
-et se reproduire.
-</p>
-
-</section>
-
-<section>
-
-<h3>📉 Population et statut de conservation</h3>
-
-<p>
-L'UICN a évalué l'éléphant
-de Sumatra comme étant
-en danger critique d'extinction
-le 1er août 2011.
-</p>
-
-<p>
-Cette date correspond à une
-évaluation scientifique et non
-au début des menaces.
-</p>
-
-<p>
-Le WWF présente une estimation
-historique de 2 400 à 2 800
-éléphants sauvages.
-</p>
-
-<p>
-Une stratégie indonésienne
-de conservation pour 2026-2036
-présente une estimation plus récente
-d'environ 1 320 à 1 635 individus
-à l'état sauvage.
-</p>
-
-<p>
-Ces estimations correspondent
-à des périodes et méthodes
-différentes. Elles ne constituent
-pas un comptage individuel exact.
-</p>
-
-<p>
-La tendance de la population
-est considérée comme préoccupante,
-notamment en raison de la perte
-et de la fragmentation de son habitat.
-</p>
-
-</section>
-
-<section>
-
-<h3>💚 Comment protéger l'éléphant de Sumatra ?</h3>
-
-<ul>
-
-<li>
-Préserver les forêts tropicales.
-</li>
-
-<li>
-Maintenir les corridors écologiques
-entre les zones forestières.
-</li>
-
-<li>
-Réduire les conflits entre humains
-et éléphants.
-</li>
-
-<li>
-Lutter contre le braconnage.
-</li>
-
-<li>
-Protéger les populations isolées.
-</li>
-
-<li>
-Soutenir les programmes de conservation
-et les communautés locales.
-</li>
-
-</ul>
-
-<p>
-La protection des éléphants
-contribue également à préserver
-les nombreux autres animaux
-et végétaux qui partagent
-leurs habitats.
-</p>
-
-</section>
-
-<section>
-
-<h3>📚 Sources scientifiques</h3>
-
-<p>
-Les informations présentées
-dans cette fiche reposent
-notamment sur les références
-suivantes :
-</p>
-
-<ul>
-
-<li>
-<a href="https://www.iucnredlist.org/species/199856/9129626">
-UICN : évaluation de l'éléphant de Sumatra, 2011
-</a>
-</li>
-
-<li>
-<a href="https://www.worldwildlife.org/species/elephant/asian-elephant/sumatran-elephant/">
-WWF : Sumatran Elephant
-</a>
-</li>
-
-<li>
-<a href="https://orangutansociety.org/insights-stories/discover/about-sumatran-elephants/">
-Sumatran Orangutan Society :
-présentation et conservation
-</a>
-</li>
-
-<li>
-<a href="https://www.wwf.id/en/blog/global-elephant-day-2026-preserving-habitats-protecting-survival-sumatran-elephants-through">
-WWF Indonésie : conservation des habitats, 2026
-</a>
-</li>
-
-</ul>
-
-<p class="credit">
-Les estimations scientifiques
-peuvent évoluer. Cette fiche
-devra être actualisée lorsque
-de nouvelles évaluations
-seront disponibles.
-</p>
-
-</section>
-
-<section style="text-align:center">
-
-<h3>🐾 Continuer l'exploration</h3>
-
-<p>
-Découvrez les autres espèces
-animales menacées de notre planète.
-</p>
-
-<a href="catalogue.html" class="bouton">
-← Retour au catalogue mondial
-</a>
-
-</section>
 
 </main>
 
@@ -744,19 +287,580 @@ Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
 
-<p>
-© ARCHE TERRA |
-Encyclopédie des espèces animales menacées
-</p>
-
 </footer>
 
 <a
 href="#haut"
 class="retour-haut"
 aria-label="Retour en haut de la page">
+
 ↑ Haut
+
 </a>
+
+<script>
+
+"use strict";
+
+const zone = document.getElementById("fiche");
+
+const IDENTIFIANT = "elephant-sumatra";
+
+const INCONNU =
+  "Donnée scientifique non renseignée ou non vérifiée.";
+
+function creer(type, contenu, classe) {
+
+  const element = document.createElement(type);
+
+  if (
+    contenu !== undefined &&
+    contenu !== null
+  ) {
+    element.textContent = contenu;
+  }
+
+  if (classe) {
+    element.className = classe;
+  }
+
+  return element;
+
+}
+
+function valeur(animal, champ) {
+
+  const resultat = animal[champ];
+
+  if (
+    resultat === undefined ||
+    resultat === null ||
+    resultat === ""
+  ) {
+    return INCONNU;
+  }
+
+  if (Array.isArray(resultat)) {
+    return resultat.join(", ");
+  }
+
+  return String(resultat);
+
+}
+
+function ajouterSection(titre, texte) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", titre)
+  );
+
+  section.appendChild(
+    creer("p", texte || INCONNU)
+  );
+
+  zone.appendChild(section);
+
+}
+
+function ajouterChamp(titre, animal, champ) {
+
+  ajouterSection(
+    titre,
+    valeur(animal, champ)
+  );
+
+}
+
+function ajouterInformation(parent, titre, texte) {
+
+  const boite = creer(
+    "div",
+    undefined,
+    "info"
+  );
+
+  boite.appendChild(
+    creer("strong", titre)
+  );
+
+  boite.appendChild(
+    creer("p", texte || INCONNU)
+  );
+
+  parent.appendChild(boite);
+
+}
+
+function ajouterGrille(titre, animal, champs) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", titre)
+  );
+
+  const grille = creer(
+    "div",
+    undefined,
+    "grille"
+  );
+
+  champs.forEach(function(champ) {
+
+    ajouterInformation(
+      grille,
+      champ[0],
+      valeur(animal, champ[1])
+    );
+
+  });
+
+  section.appendChild(grille);
+
+  zone.appendChild(section);
+
+}
+
+function ajouterCarte(animal) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", "🗺️ Carte géographique")
+  );
+
+  if (animal.carte) {
+
+    const carte = creer("iframe");
+
+    carte.src = animal.carte;
+
+    carte.title =
+      "Carte géographique de l'éléphant de Sumatra";
+
+    carte.loading = "lazy";
+
+    section.appendChild(carte);
+
+    section.appendChild(
+      creer(
+        "p",
+        "Cette carte situe une région géographique générale. " +
+        "Elle ne représente pas les limites exactes " +
+        "de répartition des éléphants.",
+        "avertissement"
+      )
+    );
+
+  } else {
+
+    section.appendChild(
+      creer("p", "Carte non disponible.")
+    );
+
+  }
+
+  zone.appendChild(section);
+
+}
+
+function ajouterSources(animal) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", "📚 Références scientifiques")
+  );
+
+  const liste = creer("ul");
+
+  const sources = Array.isArray(animal.sources)
+    ? animal.sources
+    : [];
+
+  sources.forEach(function(source) {
+
+    if (!source.nom || !source.url) {
+      return;
+    }
+
+    const ligne = creer("li");
+
+    const lien = creer("a", source.nom);
+
+    lien.href = source.url;
+    lien.target = "_blank";
+    lien.rel = "noopener noreferrer";
+
+    ligne.appendChild(lien);
+    liste.appendChild(ligne);
+
+  });
+
+  if (liste.children.length === 0) {
+
+    section.appendChild(
+      creer(
+        "p",
+        "Références scientifiques à compléter."
+      )
+    );
+
+  } else {
+
+    section.appendChild(liste);
+
+  }
+
+  zone.appendChild(section);
+
+}
+
+function afficherFiche(animal) {
+
+  zone.replaceChildren();
+
+  document.title =
+    animal.nom + " | ARCHE TERRA";
+
+  /* PRÉSENTATION */
+
+  const hero = creer(
+    "div",
+    undefined,
+    "hero"
+  );
+
+  hero.appendChild(
+    creer("h1", animal.nom)
+  );
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.scientifique,
+      "nom-scientifique"
+    )
+  );
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.statut,
+      "badge"
+    )
+  );
+
+  if (animal.image) {
+
+    const image = creer(
+      "img",
+      undefined,
+      "photo"
+    );
+
+    image.src = animal.image;
+
+    image.alt =
+      "Photographie de l'éléphant de Sumatra";
+
+    image.onerror = function() {
+
+      const remplacement = creer(
+        "div",
+        "Photographie indisponible.",
+        "photo-absente"
+      );
+
+      image.replaceWith(remplacement);
+
+    };
+
+    hero.appendChild(image);
+
+  } else {
+
+    hero.appendChild(
+      creer(
+        "div",
+        "Photographie authentique en cours de sélection.",
+        "photo-absente"
+      )
+    );
+
+  }
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.credit ||
+      "Crédit photographique à compléter.",
+      "credit"
+    )
+  );
+
+  if (animal.photoSource) {
+
+    const lien = creer(
+      "a",
+      "Voir la photographie originale et sa licence"
+    );
+
+    lien.href = animal.photoSource;
+    lien.target = "_blank";
+    lien.rel = "noopener noreferrer";
+
+    hero.appendChild(lien);
+
+  }
+
+  zone.appendChild(hero);
+
+  /* IDENTIFICATION */
+
+  ajouterGrille(
+    "🔬 Identification scientifique",
+    animal,
+    [
+      ["Nom français", "nom"],
+      ["Nom scientifique", "scientifique"],
+      ["Catégorie", "categorie"],
+      ["Classe", "classe"],
+      ["Ordre", "ordre"],
+      ["Famille", "famille"],
+      ["Genre", "genre"],
+      ["Espèce", "espece"],
+      ["Sous-espèce", "sousEspece"],
+      ["Statut", "statut"]
+    ]
+  );
+
+  /* MORPHOLOGIE */
+
+  ajouterChamp(
+    "🐘 Description générale",
+    animal,
+    "description"
+  );
+
+  ajouterGrille(
+    "⚖️ Poids et dimensions",
+    animal,
+    [
+      ["Poids général", "poids"],
+      ["Poids du mâle", "poidsMale"],
+      ["Poids de la femelle", "poidsFemelle"],
+      ["Poids à la naissance", "poidsNaissance"],
+      ["Taille", "taille"],
+      ["Longueur", "longueur"]
+    ]
+  );
+
+  ajouterChamp(
+    "⏳ Espérance de vie",
+    animal,
+    "longevite"
+  );
+
+  /* GÉOGRAPHIE */
+
+  ajouterGrille(
+    "🌍 Répartition géographique",
+    animal,
+    [
+      ["Continent", "continent"],
+      ["Pays", "pays"],
+      ["Région", "region"],
+      ["Localisation", "localisation"]
+    ]
+  );
+
+  ajouterChamp(
+    "🌳 Habitat naturel",
+    animal,
+    "habitat"
+  );
+
+  ajouterChamp(
+    "🌡️ Climat et altitude",
+    animal,
+    "climatAltitude"
+  );
+
+  ajouterCarte(animal);
+
+  /* ÉCOLOGIE */
+
+  ajouterChamp(
+    "🍃 Alimentation détaillée",
+    animal,
+    "alimentation"
+  );
+
+  ajouterChamp(
+    "🐾 Comportement et vie sociale",
+    animal,
+    "comportement"
+  );
+
+  ajouterChamp(
+    "🦁 Prédateurs naturels",
+    animal,
+    "predateurs"
+  );
+
+  ajouterChamp(
+    "🌱 Rôle écologique",
+    animal,
+    "roleEcologique"
+  );
+
+  /* REPRODUCTION */
+
+  ajouterChamp(
+    "💕 Accouplement",
+    animal,
+    "accouplement"
+  );
+
+  ajouterChamp(
+    "🐣 Gestation",
+    animal,
+    "reproduction"
+  );
+
+  ajouterChamp(
+    "👶 Naissances",
+    animal,
+    "naissances"
+  );
+
+  ajouterChamp(
+    "🌿 Développement des petits",
+    animal,
+    "developpement"
+  );
+
+  ajouterChamp(
+    "⏳ Maturité sexuelle",
+    animal,
+    "maturiteSexuelle"
+  );
+
+  /* CONSERVATION */
+
+  ajouterChamp(
+    "🚨 Principales menaces",
+    animal,
+    "menaces"
+  );
+
+  ajouterChamp(
+    "📅 Historique des menaces",
+    animal,
+    "historique"
+  );
+
+  ajouterChamp(
+    "📉 Population et évolution",
+    animal,
+    "population"
+  );
+
+  ajouterChamp(
+    "💚 Programmes de conservation",
+    animal,
+    "conservation"
+  );
+
+  ajouterSources(animal);
+
+  /* RETOUR AU CATALOGUE */
+
+  const retour = creer(
+    "section",
+    undefined,
+    "centre"
+  );
+
+  const bouton = creer(
+    "a",
+    "← Retour au catalogue mondial",
+    "bouton"
+  );
+
+  bouton.href = "catalogue.html";
+
+  retour.appendChild(bouton);
+
+  zone.appendChild(retour);
+
+}
+
+async function chargerFiche() {
+
+  try {
+
+    const reponse = await fetch(
+      "especes.json",
+      {
+        cache: "no-store"
+      }
+    );
+
+    if (!reponse.ok) {
+
+      throw new Error(
+        "Impossible de charger especes.json"
+      );
+
+    }
+
+    const especes = await reponse.json();
+
+    if (!Array.isArray(especes)) {
+
+      throw new Error(
+        "Le registre doit contenir une liste."
+      );
+
+    }
+
+    const animal = especes.find(
+      function(espece) {
+
+        return espece.id === IDENTIFIANT;
+
+      }
+    );
+
+    if (!animal) {
+
+      zone.textContent =
+        "La fiche de l'éléphant de Sumatra est introuvable.";
+
+      return;
+
+    }
+
+    afficherFiche(animal);
+
+  } catch (erreur) {
+
+    zone.textContent =
+      "Impossible de charger la fiche scientifique.";
+
+    console.error(erreur);
+
+  }
+
+}
+
+chargerFiche();
+
+</script>
 
 </body>
 </html>

@@ -2,6 +2,7 @@
 <html lang="fr">
 
 <head>
+
 <meta charset="UTF-8">
 
 <meta name="viewport"
@@ -17,9 +18,11 @@ content="ARCHE TERRA, encyclopédie mondiale des espèces animales menacées d'e
 :root {
   --fond: #071b16;
   --vert: #123629;
+  --vert-fonce: #0b2920;
   --vert-clair: #1b4936;
   --or: #e5c77c;
   --texte: #f5f5ee;
+  --secondaire: #d3e0d6;
 }
 
 * {
@@ -39,7 +42,7 @@ body {
 }
 
 header {
-  background: #0b2920;
+  background: var(--vert-fonce);
   padding: 25px 20px;
   text-align: center;
   border-bottom: 2px solid var(--or);
@@ -53,8 +56,8 @@ header {
 }
 
 .devise {
+  color: var(--secondaire);
   font-style: italic;
-  color: #d3e0d6;
 }
 
 nav {
@@ -62,10 +65,10 @@ nav {
 }
 
 nav a {
-  color: white;
-  text-decoration: none;
   display: inline-block;
   margin: 8px 12px;
+  color: white;
+  text-decoration: none;
 }
 
 nav a:hover {
@@ -145,7 +148,11 @@ nav a:focus-visible,
   border: 1px solid #426c54;
   border-radius: 15px;
   overflow: hidden;
-  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .carte:hover {
@@ -158,10 +165,26 @@ nav a:focus-visible,
   width: 100%;
   height: 230px;
   object-fit: cover;
+  background: var(--vert-fonce);
+}
+
+.photo-absente {
+  width: 100%;
+  height: 230px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  text-align: center;
+  background: var(--vert-fonce);
+  color: var(--secondaire);
 }
 
 .contenu-carte {
   padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
 .contenu-carte h3 {
@@ -171,12 +194,22 @@ nav a:focus-visible,
 
 .scientifique {
   font-style: italic;
-  color: #d3e0d6;
+  color: var(--secondaire);
 }
 
 .statut {
   color: #ffaaaa;
   font-weight: bold;
+}
+
+.credit {
+  color: var(--secondaire);
+  font-size: 12px;
+}
+
+.contenu-carte .bouton {
+  margin-top: auto;
+  text-align: center;
 }
 
 .compteur {
@@ -192,7 +225,7 @@ nav a:focus-visible,
 
 .message {
   text-align: center;
-  color: #d3e0d6;
+  color: var(--secondaire);
 }
 
 .mission {
@@ -228,6 +261,7 @@ footer strong {
 }
 
 @media (max-width: 600px) {
+
   .hero {
     padding: 65px 20px;
   }
@@ -239,6 +273,7 @@ footer strong {
   .hero p {
     font-size: 17px;
   }
+
 }
 
 </style>
@@ -259,15 +294,22 @@ protéger son avenir.
 </p>
 
 <nav>
+
 <a href="#accueil">Accueil</a>
+
 <a href="#mission">Notre mission</a>
+
 <a href="#decouverte">Découvrir les espèces</a>
+
 <a href="catalogue.html">Catalogue mondial</a>
+
 </nav>
 
 </header>
 
 <main>
+
+<!-- ACCUEIL -->
 
 <div class="hero" id="accueil">
 
@@ -293,6 +335,8 @@ leur survie.
 </a>
 
 </div>
+
+<!-- NOTRE MISSION -->
 
 <section id="mission">
 
@@ -325,6 +369,8 @@ et les mesures nécessaires
 
 </section>
 
+<!-- DECOUVERTE DES ESPECES -->
+
 <section id="decouverte">
 
 <h2>🐾 Découvrez nos espèces</h2>
@@ -339,17 +385,25 @@ d'accéder à une fiche scientifique
 consacrée à l'animal.
 </p>
 
-<p class="compteur"
+<p
+class="compteur"
 id="compteur"
 aria-live="polite">
+
 Chargement des espèces...
+
 </p>
 
-<div class="grille" id="grilleAnimaux"></div>
+<div
+class="grille"
+id="grilleAnimaux">
+</div>
 
-<p class="message"
+<p
+class="message"
 id="message"
-aria-live="polite"></p>
+aria-live="polite">
+</p>
 
 <div class="centre">
 
@@ -360,6 +414,8 @@ aria-live="polite"></p>
 </div>
 
 </section>
+
+<!-- CONSERVATION -->
 
 <section>
 
@@ -405,13 +461,30 @@ Encyclopédie mondiale des espèces animales menacées
 
 </footer>
 
-<a href="#haut"
+<a
+href="#haut"
 class="retour-haut"
 aria-label="Retour en haut de la page">
+
 ↑ Haut
+
 </a>
 
 <script>
+
+"use strict";
+
+/*
+  ARCHE TERRA
+  Accueil automatique
+
+  Deux registres :
+  especes.json
+  fiches.json
+
+  Photographies de secours pour
+  le tigre et l'éléphant de Sumatra.
+*/
 
 const grille = document.getElementById(
   "grilleAnimaux"
@@ -425,75 +498,337 @@ const message = document.getElementById(
   "message"
 );
 
+/*
+  PHOTOGRAPHIES DE SECOURS
+
+  Ces images sont utilisées si
+  le registre ne contient pas
+  d'adresse photographique valide.
+*/
+
+const photosSecours = {
+
+  "tigre-sumatra": {
+
+    image:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Felidae_Panthera_tigris_sumatrae_3.jpg",
+
+    credit:
+      "NasserHalaweh, Wikimedia Commons, CC BY-SA 4.0.",
+
+    source:
+      "https://commons.wikimedia.org/wiki/File:Felidae_Panthera_tigris_sumatrae_3.jpg"
+
+  },
+
+  "elephant-sumatra": {
+
+    image:
+      "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg",
+
+    credit:
+      "Léodras, Wikimedia Commons, CC BY-SA 4.0.",
+
+    source:
+      "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg"
+
+  }
+
+};
+
+function texte(valeur, defaut = "") {
+
+  if (
+    valeur === undefined ||
+    valeur === null
+  ) {
+    return defaut;
+  }
+
+  const resultat = String(valeur).trim();
+
+  return resultat || defaut;
+
+}
+
+function urlValide(valeur) {
+
+  const adresse = texte(valeur);
+
+  if (!adresse) {
+    return "";
+  }
+
+  try {
+
+    const url = new URL(
+      adresse,
+      window.location.href
+    );
+
+    if (
+      url.protocol !== "https:" &&
+      url.protocol !== "http:"
+    ) {
+      return "";
+    }
+
+    return url.href;
+
+  } catch (erreur) {
+
+    return "";
+
+  }
+
+}
+
 async function chargerRegistre(nom) {
 
-  const reponse = await fetch(nom);
+  const reponse = await fetch(nom, {
+    cache: "no-store"
+  });
 
   if (!reponse.ok) {
-    throw new Error("Fichier indisponible : " + nom);
+
+    throw new Error(
+      "Impossible de charger " + nom
+    );
+
   }
 
   const donnees = await reponse.json();
 
   if (!Array.isArray(donnees)) {
-    throw new Error("Format incorrect : " + nom);
+
+    throw new Error(
+      "Format incorrect : " + nom
+    );
+
   }
 
   return donnees;
 
 }
 
+function creerElement(type, contenu, classe) {
+
+  const element = document.createElement(type);
+
+  if (contenu !== undefined) {
+    element.textContent = contenu;
+  }
+
+  if (classe) {
+    element.className = classe;
+  }
+
+  return element;
+
+}
+
 function creerCarte(animal) {
 
-  const carte = document.createElement("article");
-  carte.className = "carte";
+  const carte = creerElement(
+    "article",
+    undefined,
+    "carte"
+  );
 
-  const lienImage = document.createElement("a");
-  lienImage.href = animal.lienFiche;
+  const id = texte(animal.id);
 
-  lienImage.setAttribute(
+  const secours = photosSecours[id];
+
+  const destination = urlValide(
+    animal.lienFiche
+  );
+
+  /*
+    Si une photographie est absente
+    du registre, nous utilisons
+    la photographie de secours.
+  */
+
+  const photoRegistre = urlValide(
+    animal.image
+  );
+
+  const photoSecours = secours
+    ? urlValide(secours.image)
+    : "";
+
+  const photoFinale =
+    photoRegistre || photoSecours;
+
+  const lienPhoto = creerElement("a");
+
+  if (destination) {
+    lienPhoto.href = destination;
+  } else {
+    lienPhoto.href = "catalogue.html";
+  }
+
+  lienPhoto.setAttribute(
     "aria-label",
-    "Découvrir la fiche de " + animal.nom
+    "Découvrir la fiche de " +
+    texte(animal.nom, "cette espèce")
   );
 
-  const image = document.createElement("img");
-  image.src = animal.image;
-  image.alt = "Photographie de " + animal.nom;
-  image.loading = "lazy";
+  let zonePhoto;
 
-  lienImage.appendChild(image);
+  if (photoFinale) {
 
-  const contenu = document.createElement("div");
-  contenu.className = "contenu-carte";
+    const image = creerElement("img");
 
-  const titre = document.createElement("h3");
-  titre.textContent = animal.nom;
+    image.src = photoFinale;
 
-  const scientifique = document.createElement("p");
-  scientifique.className = "scientifique";
-  scientifique.textContent = animal.scientifique;
+    image.alt =
+      "Photographie de " +
+      texte(animal.nom, "l'animal");
 
-  const pays = document.createElement("p");
-  pays.textContent = "🌍 " + animal.pays;
+    image.loading = "lazy";
 
-  const statut = document.createElement("p");
-  statut.className = "statut";
-  statut.textContent = "🔴 " + animal.statut;
+    /*
+      Si l'image du registre échoue,
+      nous essayons l'image de secours.
+    */
 
-  const bouton = document.createElement("a");
-  bouton.className = "bouton";
-  bouton.href = animal.lienFiche;
-  bouton.textContent = "Découvrir sa fiche →";
+    image.onerror = function() {
 
-  contenu.append(
-    titre,
-    scientifique,
-    pays,
-    statut,
-    bouton
+      if (
+        photoSecours &&
+        image.src !== photoSecours
+      ) {
+
+        image.src = photoSecours;
+
+        return;
+
+      }
+
+      const remplacement = creerElement(
+        "div",
+        "Photographie temporairement indisponible",
+        "photo-absente"
+      );
+
+      image.replaceWith(remplacement);
+
+    };
+
+    zonePhoto = image;
+
+  } else {
+
+    zonePhoto = creerElement(
+      "div",
+      "Photographie non renseignée",
+      "photo-absente"
+    );
+
+  }
+
+  lienPhoto.appendChild(zonePhoto);
+
+  carte.appendChild(lienPhoto);
+
+  const contenu = creerElement(
+    "div",
+    undefined,
+    "contenu-carte"
   );
 
-  carte.append(lienImage, contenu);
+  contenu.appendChild(
+    creerElement(
+      "h3",
+      texte(animal.nom, "Espèce sans nom")
+    )
+  );
+
+  contenu.appendChild(
+    creerElement(
+      "p",
+      texte(animal.scientifique),
+      "scientifique"
+    )
+  );
+
+  contenu.appendChild(
+    creerElement(
+      "p",
+      "🌍 " + texte(
+        animal.pays,
+        "Pays non renseigné"
+      )
+    )
+  );
+
+  contenu.appendChild(
+    creerElement(
+      "p",
+      "🚨 " + texte(
+        animal.statut,
+        "Statut non renseigné"
+      ),
+      "statut"
+    )
+  );
+
+  /*
+    Crédit photographique.
+  */
+
+  const credit = texte(
+    animal.credit,
+    secours ? secours.credit : ""
+  );
+
+  if (credit) {
+
+    contenu.appendChild(
+      creerElement(
+        "p",
+        credit,
+        "credit"
+      )
+    );
+
+  }
+
+  const sourcePhoto = urlValide(
+    animal.photoSource ||
+    (secours ? secours.source : "")
+  );
+
+  if (sourcePhoto) {
+
+    const lienSource = creerElement(
+      "a",
+      "Source de la photographie"
+    );
+
+    lienSource.href = sourcePhoto;
+
+    lienSource.target = "_blank";
+
+    lienSource.rel = "noopener noreferrer";
+
+    contenu.appendChild(lienSource);
+
+  }
+
+  const bouton = creerElement(
+    "a",
+    "Découvrir sa fiche →",
+    "bouton"
+  );
+
+  bouton.href = destination ||
+    "catalogue.html";
+
+  contenu.appendChild(bouton);
+
+  carte.appendChild(contenu);
 
   return carte;
 
@@ -502,21 +837,28 @@ function creerCarte(animal) {
 async function afficherEspeces() {
 
   const resultats = await Promise.allSettled([
+
     chargerRegistre("especes.json"),
+
     chargerRegistre("fiches.json")
+
   ]);
 
-  const anciens = resultats[0].status === "fulfilled"
-    ? resultats[0].value
-    : [];
+  const anciens =
+    resultats[0].status === "fulfilled"
+      ? resultats[0].value
+      : [];
 
-  const nouveaux = resultats[1].status === "fulfilled"
-    ? resultats[1].value
-    : [];
+  const nouveaux =
+    resultats[1].status === "fulfilled"
+      ? resultats[1].value
+      : [];
 
-  if (resultats.every(function(resultat) {
-    return resultat.status === "rejected";
-  })) {
+  if (
+    resultats.every(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
 
     compteur.textContent =
       "Catalogue indisponible";
@@ -525,58 +867,109 @@ async function afficherEspeces() {
       "Impossible de charger les espèces.";
 
     return;
+
   }
 
-  const especesUniques = new Map();
+  const uniques = new Map();
+
+  /*
+    Premier registre :
+    tigre et éléphant de Sumatra.
+  */
 
   anciens.forEach(function(animal) {
 
-    if (!animal.id || !animal.fiche) {
+    if (!animal || !animal.id) {
       return;
     }
 
-    especesUniques.set(animal.id, {
+    uniques.set(animal.id, {
+
       ...animal,
-      lienFiche: animal.fiche
+
+      lienFiche:
+        animal.fiche ||
+        animal.lienFiche ||
+        ""
+
     });
 
   });
+
+  /*
+    Deuxième registre :
+    autres espèces scientifiques.
+  */
 
   nouveaux.forEach(function(animal) {
 
-    if (!animal.id || especesUniques.has(animal.id)) {
+    if (!animal || !animal.id) {
       return;
     }
 
-    especesUniques.set(animal.id, {
+    if (uniques.has(animal.id)) {
+      return;
+    }
+
+    uniques.set(animal.id, {
+
       ...animal,
+
       lienFiche:
-        "fiche.html?id=" + encodeURIComponent(animal.id)
+        animal.fiche ||
+        "fiche.html?id=" +
+        encodeURIComponent(animal.id)
+
     });
 
   });
 
+  /*
+    Affichage des six dernières
+    entrées du catalogue.
+  */
+
   const selection = Array.from(
-    especesUniques.values()
+    uniques.values()
   ).slice(-6).reverse();
 
   grille.replaceChildren();
 
+  const fragment =
+    document.createDocumentFragment();
+
   selection.forEach(function(animal) {
-    grille.appendChild(creerCarte(animal));
+
+    fragment.appendChild(
+      creerCarte(animal)
+    );
+
   });
 
+  grille.appendChild(fragment);
+
   compteur.textContent =
-    selection.length + " espèce(s) à découvrir";
+    selection.length +
+    " espèce(s) à découvrir";
 
   if (selection.length === 0) {
+
     message.textContent =
       "Aucune espèce disponible pour le moment.";
-  } else if (resultats.some(function(resultat) {
-    return resultat.status === "rejected";
-  })) {
+
+  } else if (
+    resultats.some(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
+
     message.textContent =
       "Attention : certaines données n'ont pas pu être chargées.";
+
+  } else {
+
+    message.textContent = "";
+
   }
 
 }

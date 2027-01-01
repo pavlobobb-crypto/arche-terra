@@ -2,23 +2,38 @@
 <html lang="fr">
 
 <head>
+
 <meta charset="UTF-8">
 
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
 
+<meta name="theme-color"
+content="#041a12">
+
 <meta name="description"
-content="ARCHE TERRA, encyclopédie mondiale du vivant. Découvrez les espèces animales menacées et explorez notre catalogue scientifique.">
+content="ARCHE TERRA, encyclopédie mondiale du vivant. Une création de Boban PAVLOVIC. Découvrez les espèces animales menacées et explorez notre catalogue scientifique.">
 
 <title>ARCHE TERRA | Le vivant est notre héritage</title>
 
 <style>
 
+/* ===================================
+   ARCHE TERRA
+   PAGE D'ACCUEIL OFFICIELLE
+   =================================== */
+
 :root {
   --fond: #041a12;
+  --vert: #08291c;
+  --vert-profond: #03130d;
   --or: #e5c77c;
+  --or-clair: #f4dda3;
   --texte: #f5f5ee;
+  --secondaire: #d3e0d6;
 }
+
+/* BASE */
 
 * {
   box-sizing: border-box;
@@ -33,21 +48,30 @@ body {
   min-height: 100vh;
   background: var(--fond);
   color: var(--texte);
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.6;
 }
 
-main {
+/* STRUCTURE */
+
+.page {
   min-height: 100vh;
   display: flex;
   flex-direction: column;
-  justify-content: center;
 }
+
+main {
+  flex: 1;
+}
+
+/* GRANDE IMAGE D'ACCUEIL */
 
 .affiche-lien {
   display: block;
   width: 100%;
   text-decoration: none;
   cursor: pointer;
+  background: var(--fond);
 }
 
 .affiche {
@@ -62,31 +86,41 @@ main {
   outline-offset: -5px;
 }
 
+/* BANDEAU D'INVITATION */
+
 .bandeau {
   text-align: center;
-  padding: 22px 15px 30px;
-  background: #08291c;
+  padding: 35px 20px 45px;
+  background: var(--vert);
+  border-top: 1px solid #426c54;
 }
 
 .bandeau p {
-  margin: 0 0 18px;
-  color: #d3e0d6;
-  font-size: 16px;
+  max-width: 850px;
+  margin: 0 auto 25px;
+  color: var(--secondaire);
+  font-size: 18px;
 }
+
+/* BOUTON PRINCIPAL */
 
 .bouton {
   display: inline-block;
   background: var(--or);
   color: var(--fond);
-  padding: 15px 25px;
-  border-radius: 10px;
+  padding: 16px 30px;
+  border-radius: 12px;
   text-decoration: none;
   font-weight: bold;
   font-size: 17px;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
 }
 
 .bouton:hover {
-  background: #f4dda3;
+  background: var(--or-clair);
+  transform: translateY(-2px);
 }
 
 .bouton:focus-visible {
@@ -94,25 +128,217 @@ main {
   outline-offset: 4px;
 }
 
-.credit {
-  margin-top: 18px;
-  color: #bdd0c3;
-  font-size: 12px;
+/* ===================================
+   SIGNATURE OFFICIELLE
+   =================================== */
+
+.signature {
+  background: linear-gradient(
+    180deg,
+    #08291c 0%,
+    #03130d 100%
+  );
+
+  text-align: center;
+  padding: 55px 25px 35px;
+  border-top: 2px solid var(--or);
 }
+
+/* LIGNE DECORATIVE */
+
+.signature-decoration {
+  width: 160px;
+  height: 1px;
+  background: var(--or);
+  margin: 0 auto 30px;
+}
+
+/* NOM DU PORTAIL */
+
+.signature-logo {
+  color: var(--or);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(25px, 4vw, 36px);
+  font-weight: bold;
+  letter-spacing: 4px;
+  margin: 0 0 15px;
+}
+
+/* DEVISE */
+
+.signature-devise {
+  color: var(--secondaire);
+  font-family: Georgia, "Times New Roman", serif;
+  font-style: italic;
+  font-size: clamp(15px, 2vw, 19px);
+  margin: 0 auto 35px;
+  max-width: 700px;
+}
+
+/* PRESENTATION DU CREATEUR */
+
+.signature-introduction {
+  color: var(--secondaire);
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+/* NOM DU FONDATEUR */
+
+.signature-createur {
+  color: var(--or);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(21px, 3vw, 29px);
+  font-weight: bold;
+  letter-spacing: 3px;
+  margin: 0 0 35px;
+}
+
+/* COPYRIGHT */
+
+.signature-copyright {
+  border-top: 1px solid #426c54;
+  padding-top: 22px;
+  margin: 0 auto;
+  max-width: 700px;
+  color: #aebfb3;
+  font-size: 13px;
+  letter-spacing: 1px;
+}
+
+/* CREDIT DE L'ILLUSTRATION */
+
+.signature-credit {
+  color: #aebfb3;
+  font-size: 12px;
+  margin: 15px auto 0;
+  max-width: 700px;
+}
+
+/* ===================================
+   TABLETTES
+   =================================== */
+
+@media (max-width: 1024px) {
+
+  .bandeau {
+    padding: 30px 25px 40px;
+  }
+
+  .bandeau p {
+    font-size: 17px;
+  }
+
+  .signature {
+    padding: 45px 25px 30px;
+  }
+
+  .signature-logo {
+    letter-spacing: 3px;
+  }
+
+  .signature-createur {
+    letter-spacing: 2px;
+  }
+
+}
+
+/* ===================================
+   IPHONE ET SMARTPHONES
+   =================================== */
 
 @media (max-width: 600px) {
 
   .bandeau {
-    padding: 25px 15px;
+    padding: 28px 18px 35px;
   }
 
   .bandeau p {
-    font-size: 15px;
+    font-size: 16px;
+    line-height: 1.7;
   }
 
   .bouton {
+    width: 100%;
+    max-width: 350px;
+    padding: 15px 18px;
     font-size: 15px;
-    padding: 13px 18px;
+  }
+
+  .signature {
+    padding: 40px 18px 25px;
+  }
+
+  .signature-decoration {
+    width: 100px;
+    margin-bottom: 25px;
+  }
+
+  .signature-logo {
+    font-size: 25px;
+    letter-spacing: 2px;
+    line-height: 1.4;
+  }
+
+  .signature-devise {
+    font-size: 15px;
+    line-height: 1.8;
+    margin-bottom: 28px;
+  }
+
+  .signature-introduction {
+    font-size: 12px;
+    letter-spacing: 1.5px;
+  }
+
+  .signature-createur {
+    font-size: 22px;
+    letter-spacing: 1.5px;
+    margin-bottom: 30px;
+  }
+
+  .signature-copyright {
+    font-size: 12px;
+    line-height: 1.8;
+  }
+
+  .signature-credit {
+    font-size: 11px;
+    line-height: 1.7;
+  }
+
+}
+
+/* TRES PETITS ECRANS */
+
+@media (max-width: 360px) {
+
+  .signature-logo {
+    font-size: 22px;
+  }
+
+  .signature-createur {
+    font-size: 19px;
+  }
+
+  .bouton {
+    font-size: 14px;
+  }
+
+}
+
+/* ACCESSIBILITE */
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .bouton {
+    transition: none;
   }
 
 }
@@ -123,7 +349,13 @@ main {
 
 <body>
 
+<div class="page">
+
 <main>
+
+<!-- ===================================
+     GRANDE IMAGE IMMERSIVE
+     =================================== -->
 
 <a
   href="catalogue.html"
@@ -131,33 +363,75 @@ main {
   aria-label="Explorer le catalogue mondial du vivant ARCHE TERRA">
 
   <img
-src="accueil-arche-terra.png.png"
-    alt="ARCHE TERRA. Le vivant est notre héritage. Une composition artistique présentant un tigre, un éléphant, des orangs-outans, un rhinocéros, un loup, des oiseaux et des animaux marins. Cliquez pour explorer le catalogue mondial du vivant."
+    src="accueil-arche-terra.png.png"
+    alt="ARCHE TERRA. Le vivant est notre héritage. Composition artistique présentant un tigre, un éléphant, des orangs-outans, un rhinocéros, un loup, des oiseaux et des animaux marins. Cliquez pour explorer le catalogue mondial du vivant."
     class="affiche"
     fetchpriority="high">
 
 </a>
 
-<div class="bandeau">
+<!-- ===================================
+     INVITATION A EXPLORER
+     =================================== -->
+
+<section class="bandeau">
 
 <p>
 Découvrez les espèces animales menacées,
-leurs histoires et les connaissances scientifiques
+leurs histoires, leurs habitats
+et les connaissances scientifiques
 réunies par ARCHE TERRA.
 </p>
 
-<a href="catalogue.html" class="bouton">
+<a
+  href="catalogue.html"
+  class="bouton">
+
 🌍 Explorer le catalogue mondial du vivant →
+
 </a>
 
-<p class="credit">
+</section>
+
+</main>
+
+<!-- ===================================
+     SIGNATURE OFFICIELLE
+     =================================== -->
+
+<footer class="signature">
+
+<div class="signature-decoration"></div>
+
+<h2 class="signature-logo">
+✦ ARCHE TERRA ✦
+</h2>
+
+<p class="signature-devise">
+Préserver la mémoire du vivant,
+protéger son avenir.
+</p>
+
+<p class="signature-introduction">
+Une création de
+</p>
+
+<p class="signature-createur">
+BOBAN PAVLOVIC
+</p>
+
+<p class="signature-copyright">
+© 2027 ARCHE TERRA
+</p>
+
+<p class="signature-credit">
 Visuel artistique généré avec Microsoft Copilot.
 Les animaux sont réunis dans une composition illustrative.
 </p>
 
-</div>
+</footer>
 
-</main>
+</div>
 
 </body>
 </html>

@@ -1,0 +1,13 @@
+[
+  {
+    "id": "tigre-sumatra",
+    "nom": "Tigre de Sumatra",
+    "scientifique": "Panthera tigris sondaica",
+    "categorie": "Mammifères",
+    "continent": "Asie",
+    "pays": "Indonésie",
+    "statut": "En danger critique",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg",
+    "fiche": "tigre-sumatra.html"
+  }
+]

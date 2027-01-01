@@ -181,7 +181,25 @@
         padding: 45px 18px;
       }
     }
+.lien-animal {
+  display: block;
+  color: #f5f5ee;
+  text-decoration: none;
+  transition: transform 0.2s ease;
+}
 
+.lien-animal:hover {
+  transform: translateY(-5px);
+  border-color: #e5c77c;
+}
+
+.lien-animal:focus-visible {
+  outline: 3px solid #e5c77c;
+}
+
+.carte[hidden] {
+  display: none;
+}
   </style>
 </head>
 
@@ -275,7 +293,41 @@
       </div>
 
       <div class="grille" id="grilleAnimaux">
+<a href="tigre-sumatra.html"
+   class="carte lien-animal"
+   data-nom="tigre sumatra mammifères">
 
+  <img
+    src="https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg"
+    alt="Tigre de Sumatra"
+    loading="lazy"
+    style="
+      width:100%;
+      height:200px;
+      object-fit:cover;
+      border-radius:10px;
+    "
+  >
+
+  <h3>🐅 Tigre de Sumatra</h3>
+
+  <p>
+    Panthera tigris sondaica
+  </p>
+
+  <p style="color:#ffaaaa">
+    🔴 En danger critique
+  </p>
+
+  <p>
+    🌍 Indonésie
+  </p>
+
+  <span class="bouton">
+    Découvrir sa fiche →
+  </span>
+
+</a>
         <article class="carte"
                  data-nom="mammifères">
 

@@ -2,18 +2,25 @@
 <html lang="fr">
 
 <head>
-
 <meta charset="UTF-8">
 
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-content="ARCHE TERRA, encyclopédie mondiale consacrée aux espèces animales menacées d'extinction.">
+content="ARCHE TERRA, encyclopédie mondiale des espèces animales menacées d'extinction.">
 
 <title>ARCHE TERRA | Le vivant est notre héritage</title>
 
 <style>
+
+:root {
+  --fond: #071b16;
+  --vert: #123629;
+  --vert-clair: #1b4936;
+  --or: #e5c77c;
+  --texte: #f5f5ee;
+}
 
 * {
   box-sizing: border-box;
@@ -25,32 +32,29 @@ html {
 
 body {
   margin: 0;
-  background: #071b16;
-  color: #f5f5ee;
+  background: var(--fond);
+  color: var(--texte);
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
-
-/* EN-TETE */
 
 header {
   background: #0b2920;
   padding: 25px 20px;
   text-align: center;
-  border-bottom: 2px solid #c9a75c;
+  border-bottom: 2px solid var(--or);
 }
 
 .logo {
-  color: #e5c77c;
-  font-size: clamp(26px, 5vw, 36px);
+  color: var(--or);
+  font-size: clamp(28px, 5vw, 38px);
   font-weight: bold;
   letter-spacing: 3px;
 }
 
 .devise {
-  color: #d3e0d6;
   font-style: italic;
-  margin-top: 10px;
+  color: #d3e0d6;
 }
 
 nav {
@@ -58,17 +62,15 @@ nav {
 }
 
 nav a {
-  display: inline-block;
-  margin: 8px 12px;
   color: white;
   text-decoration: none;
+  display: inline-block;
+  margin: 8px 12px;
 }
 
 nav a:hover {
-  color: #e5c77c;
+  color: var(--or);
 }
-
-/* GRANDE PRESENTATION */
 
 .hero {
   text-align: center;
@@ -81,42 +83,15 @@ nav a:hover {
 }
 
 .hero h1 {
-  color: #e5c77c;
+  color: var(--or);
   font-size: clamp(34px, 6vw, 60px);
-  margin-bottom: 25px;
 }
 
 .hero p {
-  max-width: 780px;
+  max-width: 800px;
   margin: 0 auto 35px;
   font-size: 19px;
 }
-
-/* BOUTONS */
-
-.bouton {
-  display: inline-block;
-  background: #c9a75c;
-  color: #071b16;
-  padding: 14px 24px;
-  border-radius: 9px;
-  text-decoration: none;
-  font-weight: bold;
-  transition: background 0.2s ease;
-}
-
-.bouton:hover {
-  background: #f0d795;
-}
-
-.bouton:focus-visible,
-.retour-haut:focus-visible,
-nav a:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 3px;
-}
-
-/* SECTIONS */
 
 section {
   max-width: 1200px;
@@ -125,24 +100,36 @@ section {
 }
 
 h2 {
-  color: #e5c77c;
-  text-align: center;
+  color: var(--or);
   font-size: clamp(28px, 4vw, 36px);
+  text-align: center;
 }
 
 .introduction {
-  text-align: center;
   max-width: 850px;
   margin: 20px auto 35px;
+  text-align: center;
 }
 
-/* CATALOGUE AUTOMATIQUE */
+.bouton {
+  display: inline-block;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px 22px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+}
 
-.compteur {
-  text-align: center;
-  color: #e5c77c;
-  font-size: 19px;
-  margin: 30px 0;
+.bouton:hover {
+  background: #f4dda3;
+}
+
+.bouton:focus-visible,
+nav a:focus-visible,
+.retour-haut:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
 }
 
 .grille {
@@ -154,24 +141,22 @@ h2 {
 }
 
 .carte {
-  background: #123629;
+  background: var(--vert);
   border: 1px solid #426c54;
   border-radius: 15px;
   overflow: hidden;
-  transition:
-    transform 0.2s ease,
-    border-color 0.2s ease;
+  transition: transform 0.2s ease;
 }
 
 .carte:hover {
   transform: translateY(-5px);
-  border-color: #e5c77c;
+  border-color: var(--or);
 }
 
 .carte img {
   display: block;
   width: 100%;
-  height: 220px;
+  height: 230px;
   object-fit: cover;
 }
 
@@ -180,13 +165,13 @@ h2 {
 }
 
 .contenu-carte h3 {
-  color: #e5c77c;
+  color: var(--or);
   margin-top: 0;
 }
 
-.nom-scientifique {
-  color: #d3e0d6;
+.scientifique {
   font-style: italic;
+  color: #d3e0d6;
 }
 
 .statut {
@@ -194,9 +179,15 @@ h2 {
   font-weight: bold;
 }
 
+.compteur {
+  text-align: center;
+  color: var(--or);
+  font-size: 19px;
+}
+
 .centre {
   text-align: center;
-  margin-top: 40px;
+  margin-top: 35px;
 }
 
 .message {
@@ -204,40 +195,30 @@ h2 {
   color: #d3e0d6;
 }
 
-/* BANDEAU FINAL */
-
-.appel {
-  text-align: center;
-  background: #123629;
+.mission {
+  background: var(--vert);
+  border: 1px solid #426c54;
   border-radius: 15px;
-  padding: 40px 25px;
+  padding: 30px;
 }
-
-.appel h2 {
-  margin-top: 0;
-}
-
-/* PIED DE PAGE */
 
 footer {
   background: #04110d;
   text-align: center;
   padding: 35px 20px;
-  border-top: 1px solid #c9a75c;
+  border-top: 1px solid var(--or);
 }
 
 footer strong {
-  color: #e5c77c;
+  color: var(--or);
 }
-
-/* RETOUR EN HAUT */
 
 .retour-haut {
   position: fixed;
-  right: 22px;
   bottom: 22px;
-  background: #e5c77c;
-  color: #071b16;
+  right: 22px;
+  background: var(--or);
+  color: var(--fond);
   padding: 13px;
   border-radius: 10px;
   text-decoration: none;
@@ -246,10 +227,7 @@ footer strong {
   z-index: 100;
 }
 
-/* TELEPHONES */
-
 @media (max-width: 600px) {
-
   .hero {
     padding: 65px 20px;
   }
@@ -261,7 +239,6 @@ footer strong {
   .hero p {
     font-size: 17px;
   }
-
 }
 
 </style>
@@ -282,155 +259,125 @@ protéger son avenir.
 </p>
 
 <nav>
-
 <a href="#accueil">Accueil</a>
-
 <a href="#mission">Notre mission</a>
-
-<a href="#especes">Nos espèces</a>
-
+<a href="#decouverte">Découvrir les espèces</a>
 <a href="catalogue.html">Catalogue mondial</a>
-
 </nav>
 
 </header>
 
 <main>
 
-<!-- ACCUEIL -->
-
 <div class="hero" id="accueil">
 
-<h1>
-Le vivant est notre héritage
-</h1>
+<h1>Le vivant est notre héritage</h1>
 
 <p>
 Bienvenue sur ARCHE TERRA,
-un portail mondial consacré
-à la découverte, à la connaissance
-et à la protection des espèces
-animales menacées de disparition
-sur notre planète.
+une encyclopédie mondiale consacrée
+aux espèces animales menacées
+de disparition.
+
+Découvrez leur histoire,
+leurs caractéristiques physiques,
+leur habitat naturel,
+leur alimentation,
+leur reproduction
+et les dangers qui menacent
+leur survie.
 </p>
 
 <a href="catalogue.html" class="bouton">
-🌍 Explorer le catalogue mondial
+🌍 Explorer le catalogue mondial du vivant
 </a>
 
 </div>
-
-<!-- NOTRE MISSION -->
 
 <section id="mission">
 
 <h2>🌿 Notre mission</h2>
 
+<div class="mission">
+
 <p class="introduction">
-
 Chaque espèce possède une histoire,
-un habitat, un rôle dans la nature
-et une place irremplaçable
-dans l'équilibre du vivant.
-
-<br><br>
-
-ARCHE TERRA a pour ambition
-de réunir les connaissances
-scientifiques sur les animaux
-menacés et de les rendre
-accessibles au plus grand nombre.
-
-<br><br>
-
-Notre objectif est de sensibiliser
-les visiteurs à la richesse
-de la biodiversité et à
-l'importance de sa protection.
-
+un rôle écologique et une place
+irremplaçable dans le monde vivant.
 </p>
+
+<p class="introduction">
+ARCHE TERRA a pour ambition
+de rassembler les connaissances
+scientifiques sur les animaux menacés
+et de les rendre accessibles à tous.
+</p>
+
+<p class="introduction">
+Nos fiches présentent les informations
+documentées sur chaque espèce,
+leurs sources scientifiques
+et les mesures nécessaires
+à leur conservation.
+</p>
+
+</div>
 
 </section>
 
-<!-- ESPECES AUTOMATIQUES -->
-
-<section id="especes">
+<section id="decouverte">
 
 <h2>🐾 Découvrez nos espèces</h2>
 
 <p class="introduction">
+Retrouvez ici une sélection
+des espèces enregistrées
+dans notre encyclopédie.
 
-Partez à la rencontre des animaux
-présents dans notre encyclopédie.
-
-<br><br>
-
-Découvrez une sélection de six espèces
-parmi celles enregistrées
-dans notre catalogue mondial.
-
-<br><br>
-
-Cliquez sur leur photographie
-ou sur le bouton
-« Découvrir sa fiche »
-pour explorer leur histoire.
-
+Chaque photographie permet
+d'accéder à une fiche scientifique
+consacrée à l'animal.
 </p>
 
-<p
-class="compteur"
+<p class="compteur"
 id="compteur"
 aria-live="polite">
-
 Chargement des espèces...
-
 </p>
 
-<div
-class="grille"
-id="grilleAnimaux">
-</div>
+<div class="grille" id="grilleAnimaux"></div>
 
-<p
-class="message"
+<p class="message"
 id="message"
-aria-live="polite">
-</p>
+aria-live="polite"></p>
 
 <div class="centre">
 
 <a href="catalogue.html" class="bouton">
-🔎 Voir toutes les espèces
+🔎 Découvrir toutes les espèces
 </a>
 
 </div>
 
 </section>
 
-<!-- APPEL A LA DECOUVERTE -->
-
 <section>
 
-<div class="appel">
+<h2>💚 Comprendre pour protéger</h2>
 
-<h2>🌍 Chaque espèce compte</h2>
+<p class="introduction">
+La disparition d'une espèce
+représente une perte pour
+la biodiversité de notre planète.
 
-<p>
-
-Derrière chaque animal menacé
-se cache une histoire unique.
-
-<br><br>
-
-Découvrir ces espèces,
-comprendre leurs besoins
-et connaître les dangers
-qui les menacent constitue
-une première étape
-vers leur protection.
-
+En découvrant les animaux menacés,
+leurs habitats et les pressions
+qu'ils subissent,
+nous pouvons mieux comprendre
+l'importance de leur protection.
 </p>
+
+<div class="centre">
 
 <a href="catalogue.html" class="bouton">
 🐾 Explorer le monde animal
@@ -442,8 +389,6 @@ vers leur protection.
 
 </main>
 
-<!-- PIED DE PAGE -->
-
 <footer>
 
 <strong>ARCHE TERRA</strong>
@@ -454,28 +399,17 @@ protéger son avenir.
 </p>
 
 <p>
-© ARCHE TERRA
-</p>
-
-<p>
-Encyclopédie mondiale
-des espèces animales menacées
+© ARCHE TERRA |
+Encyclopédie mondiale des espèces animales menacées
 </p>
 
 </footer>
 
-<!-- BOUTON RETOUR EN HAUT -->
-
-<a
-href="#haut"
+<a href="#haut"
 class="retour-haut"
 aria-label="Retour en haut de la page">
-
 ↑ Haut
-
 </a>
-
-<!-- CHARGEMENT AUTOMATIQUE -->
 
 <script>
 
@@ -491,22 +425,18 @@ const message = document.getElementById(
   "message"
 );
 
-async function chargerJSON(nomFichier) {
+async function chargerRegistre(nom) {
 
-  const reponse = await fetch(nomFichier);
+  const reponse = await fetch(nom);
 
   if (!reponse.ok) {
-    throw new Error(
-      "Impossible de charger " + nomFichier
-    );
+    throw new Error("Fichier indisponible : " + nom);
   }
 
   const donnees = await reponse.json();
 
   if (!Array.isArray(donnees)) {
-    throw new Error(
-      "Format incorrect dans " + nomFichier
-    );
+    throw new Error("Format incorrect : " + nom);
   }
 
   return donnees;
@@ -516,11 +446,9 @@ async function chargerJSON(nomFichier) {
 function creerCarte(animal) {
 
   const carte = document.createElement("article");
-
   carte.className = "carte";
 
   const lienImage = document.createElement("a");
-
   lienImage.href = animal.lienFiche;
 
   lienImage.setAttribute(
@@ -529,45 +457,32 @@ function creerCarte(animal) {
   );
 
   const image = document.createElement("img");
-
   image.src = animal.image;
-
   image.alt = "Photographie de " + animal.nom;
-
   image.loading = "lazy";
 
   lienImage.appendChild(image);
 
   const contenu = document.createElement("div");
-
   contenu.className = "contenu-carte";
 
   const titre = document.createElement("h3");
-
   titre.textContent = animal.nom;
 
   const scientifique = document.createElement("p");
-
-  scientifique.className = "nom-scientifique";
-
+  scientifique.className = "scientifique";
   scientifique.textContent = animal.scientifique;
 
   const pays = document.createElement("p");
-
   pays.textContent = "🌍 " + animal.pays;
 
   const statut = document.createElement("p");
-
   statut.className = "statut";
-
   statut.textContent = "🔴 " + animal.statut;
 
   const bouton = document.createElement("a");
-
   bouton.className = "bouton";
-
   bouton.href = animal.lienFiche;
-
   bouton.textContent = "Découvrir sa fiche →";
 
   contenu.append(
@@ -578,134 +493,90 @@ function creerCarte(animal) {
     bouton
   );
 
-  carte.append(
-    lienImage,
-    contenu
-  );
+  carte.append(lienImage, contenu);
 
-  grille.appendChild(carte);
+  return carte;
 
 }
 
 async function afficherEspeces() {
 
   const resultats = await Promise.allSettled([
-
-    chargerJSON("especes.json"),
-
-    chargerJSON("fiches.json")
-
+    chargerRegistre("especes.json"),
+    chargerRegistre("fiches.json")
   ]);
 
-  const registre =
-    resultats[0].status === "fulfilled"
-      ? resultats[0].value
-      : [];
+  const anciens = resultats[0].status === "fulfilled"
+    ? resultats[0].value
+    : [];
 
-  const fiches =
-    resultats[1].status === "fulfilled"
-      ? resultats[1].value
-      : [];
+  const nouveaux = resultats[1].status === "fulfilled"
+    ? resultats[1].value
+    : [];
 
-  if (
-    resultats.every(function(resultat) {
-      return resultat.status === "rejected";
-    })
-  ) {
+  if (resultats.every(function(resultat) {
+    return resultat.status === "rejected";
+  })) {
 
     compteur.textContent =
-      "Espèces indisponibles";
+      "Catalogue indisponible";
 
     message.textContent =
-      "Impossible de charger les données.";
+      "Impossible de charger les espèces.";
 
     return;
-
   }
 
-  const uniques = new Map();
+  const especesUniques = new Map();
 
-  registre.forEach(function(animal) {
+  anciens.forEach(function(animal) {
 
     if (!animal.id || !animal.fiche) {
       return;
     }
 
-    uniques.set(animal.id, {
-
+    especesUniques.set(animal.id, {
       ...animal,
-
       lienFiche: animal.fiche
-
     });
 
   });
 
-  fiches.forEach(function(animal) {
+  nouveaux.forEach(function(animal) {
 
-    if (!animal.id) {
+    if (!animal.id || especesUniques.has(animal.id)) {
       return;
     }
 
-    if (!uniques.has(animal.id)) {
-
-      uniques.set(animal.id, {
-
-        ...animal,
-
-        lienFiche:
-          "fiche.html?id=" +
-          encodeURIComponent(animal.id)
-
-      });
-
-    }
+    especesUniques.set(animal.id, {
+      ...animal,
+      lienFiche:
+        "fiche.html?id=" + encodeURIComponent(animal.id)
+    });
 
   });
 
-  const animaux = Array.from(
-    uniques.values()
-  );
-
-  /*
-    Les dernières entrées du registre
-    sont affichées en premier.
-
-    Pour une véritable chronologie,
-    nous ajouterons plus tard
-    une date de publication.
-  */
-
-  const selection = animaux
-    .reverse()
-    .slice(0, 6);
+  const selection = Array.from(
+    especesUniques.values()
+  ).slice(-6).reverse();
 
   grille.replaceChildren();
 
   selection.forEach(function(animal) {
-
-    creerCarte(animal);
-
+    grille.appendChild(creerCarte(animal));
   });
 
   compteur.textContent =
-    selection.length +
-    " espèce(s) à découvrir";
+    selection.length + " espèce(s) à découvrir";
 
   if (selection.length === 0) {
-
     message.textContent =
       "Aucune espèce disponible pour le moment.";
-
-  } else if (
-    resultats.some(function(resultat) {
-      return resultat.status === "rejected";
-    })
-  ) {
-
+  } else if (resultats.some(function(resultat) {
+    return resultat.status === "rejected";
+  })) {
     message.textContent =
-      "Une partie des données n'a pas pu être chargée.";
-
+      "Attention : certaines données n'ont pas pu être chargées.";
   }
 
 }

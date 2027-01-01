@@ -3,101 +3,219 @@
     "id": "orang-outan-sumatra",
     "nom": "Orang-outan de Sumatra",
     "scientifique": "Pongo abelii",
-    "statut": "En danger critique",
     "categorie": "Mammifères",
+    "classe": "Mammalia",
     "ordre": "Primates",
     "famille": "Hominidae",
+    "genre": "Pongo",
+    "statut": "En danger critique d'extinction (CR)",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orang_utan_Sumatra_Pongo_abelii.jpg",
+    "credit": "Photographie : Miljuner, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg",
+
+    "description": "L'orang-outan de Sumatra est un grand primate arboricole au pelage roux. Ses bras puissants et ses mains préhensiles lui permettent de se déplacer dans la canopée. Les mâles adultes peuvent développer de larges bourrelets sur les joues. Cette espèce présente des capacités remarquables d'apprentissage et d'utilisation d'outils.",
+
+    "poids": "Environ 30 à 90 kg selon le sexe et l'individu.",
+    "poidsMale": "Environ 50 à 90 kg.",
+    "poidsFemelle": "Environ 30 à 50 kg.",
+    "poidsNaissance": "Environ 1,5 à 2,3 kg, valeur indicative pour les orangs-outans.",
+    "taille": "Jusqu'à environ 1,8 m chez certains mâles ; les femelles sont généralement plus petites.",
+    "longueur": "Envergure des bras importante, pouvant dépasser 2 m chez les grands mâles.",
+    "longevite": "Plusieurs décennies. Certains individus peuvent atteindre environ 50 ans ; la longévité varie selon les conditions de vie.",
+
     "continent": "Asie",
     "pays": "Indonésie",
-    "region": "Nord de Sumatra, notamment Aceh et Sumatra du Nord",
-    "habitat": "Forêts tropicales humides, forêts marécageuses et canopée forestière.",
-    "description": "Grand primate arboricole au pelage roux, aux bras puissants et aux mains préhensiles. Il passe presque toute sa vie dans les arbres.",
-    "alimentation": "Principalement des fruits, notamment des figues. Il consomme également des feuilles, des insectes et d'autres ressources végétales.",
-    "comportement": "Les mâles adultes sont généralement solitaires. Les femelles vivent accompagnées de leurs jeunes. L'espèce construit des nids dans les arbres.",
-    "reproduction": "La femelle donne généralement naissance à un seul petit. Les naissances sont espacées d'environ huit à neuf ans. Le jeune reste longtemps dépendant de sa mère.",
-    "population": "Le WWF présente une estimation d'environ 13 846 individus. Cette estimation ne constitue pas un recensement réalisé en 2027.",
-    "menaces": "Déforestation, fragmentation de l'habitat, exploitation forestière, chasse et capture illégale.",
-    "conservation": "Protection des forêts, lutte contre le trafic d'animaux, surveillance des populations et restauration des corridors forestiers.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orang_utan_Sumatra_Pongo_abelii.jpg",
-    "credit": "Miljuner, Wikimedia Commons, CC BY-SA 4.0",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg",
-    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-0.5%2C101.5%2C6.5&layer=mapnik",
+    "region": "Nord de Sumatra, notamment Aceh et Sumatra du Nord.",
+    "localisation": "Forêts tropicales du nord de l'île de Sumatra.",
+    "habitat": "Forêts tropicales humides, forêts de plaine, forêts marécageuses et certains habitats forestiers de montagne. L'espèce dépend fortement de la continuité de la canopée.",
+    "climatAltitude": "Climat tropical humide. L'occupation des différentes altitudes dépend de la disponibilité des ressources alimentaires et de la qualité des forêts.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C1.5%2C99.5%2C6.5&layer=mapnik",
+
+    "alimentation": "Principalement frugivore. Consomme des figues et de nombreux autres fruits, ainsi que des feuilles, de jeunes pousses, de l'écorce et des insectes. L'alimentation change avec les saisons et la disponibilité des fruits. L'espèce peut utiliser des outils pour accéder à certaines ressources alimentaires.",
+
+    "comportement": "Espèce essentiellement arboricole et diurne. Les adultes vivent souvent seuls ou en associations temporaires. Les femelles accompagnent leurs petits pendant plusieurs années. Les mâles adultes peuvent émettre de longs appels audibles à distance. Des comportements d'apprentissage social et d'utilisation d'outils ont été documentés.",
+
+    "predateurs": "Les jeunes sont plus vulnérables que les adultes. La prédation naturelle existe, mais les données permettant de quantifier précisément son importance sont limitées. Les activités humaines constituent les principales menaces actuelles.",
+
+    "roleEcologique": "L'orang-outan disperse les graines de nombreuses plantes forestières. Il contribue ainsi à la régénération et à la diversité des forêts tropicales.",
+
+    "accouplement": "La reproduction n'est pas limitée à une saison annuelle unique. Les femelles ont des intervalles très longs entre les naissances. Le choix du partenaire et les interactions reproductrices dépendent notamment de l'âge et du statut des individus.",
+
+    "reproduction": "Gestation d'environ huit à neuf mois.",
+    "naissances": "Généralement un seul petit par naissance. L'intervalle entre deux naissances est souvent d'environ huit à neuf ans.",
+    "developpement": "Le nouveau-né dépend entièrement de sa mère. Il reste à son contact, apprend progressivement à se déplacer dans les arbres et à reconnaître les aliments. L'apprentissage et la dépendance maternelle se prolongent pendant plusieurs années.",
+    "maturiteSexuelle": "La maturité reproductive est progressive. Les femelles peuvent commencer à se reproduire vers l'adolescence ; les mâles atteignent généralement leur pleine maturité plus tard.",
+
+    "menaces": "Destruction et fragmentation des forêts, expansion agricole, exploitation forestière, infrastructures, chasse et captures illégales. La reproduction très lente rend les populations particulièrement vulnérables.",
+
+    "historique": "L'espèce occupait autrefois une aire géographique plus étendue. Sa répartition actuelle est principalement limitée au nord de Sumatra. Le développement agricole, l'exploitation des forêts et les captures ont contribué à son déclin. Malgré la protection légale en Indonésie depuis 1931, les pressions humaines persistent.",
+
+    "population": "Le WWF présente une estimation d'environ 13 846 individus sauvages. Ce chiffre doit être considéré comme une estimation de référence publiée, et non comme un recensement effectué en 2027. Les populations sont fragmentées et leur avenir dépend de la protection des forêts.",
+
+    "conservation": "Protection des forêts de Sumatra, surveillance des populations, lutte contre le trafic d'animaux, sauvegarde des corridors écologiques et programmes de réhabilitation. Les actions de conservation cherchent également à réduire les conflits entre les humains et les orangs-outans.",
+
     "sources": [
       {
-        "nom": "WWF : Orang-outan de Sumatra",
+        "nom": "WWF - Orang-outan de Sumatra",
         "url": "https://www.worldwildlife.org/species/orangutan/sumatran-orangutan/"
       },
       {
-        "nom": "Animal Diversity Web : Pongo abelii",
-        "url": "https://animaldiversity.org/accounts/Pongo_abelii/"
+        "nom": "WWF - Conservation des orangs-outans",
+        "url": "https://www.worldwildlife.org/species/orangutan/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg"
       }
     ]
   },
+
   {
     "id": "orang-outan-borneo",
     "nom": "Orang-outan de Bornéo",
     "scientifique": "Pongo pygmaeus",
-    "statut": "En danger critique",
     "categorie": "Mammifères",
+    "classe": "Mammalia",
     "ordre": "Primates",
     "famille": "Hominidae",
+    "genre": "Pongo",
+    "statut": "En danger critique d'extinction (CR)",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
+    "credit": "Photographie : Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
+
+    "description": "L'orang-outan de Bornéo est un grand singe au pelage roux à brun-roux. Il possède de longs bras, des mains puissantes et des pieds adaptés à la préhension. Les mâles adultes peuvent présenter de larges bourrelets faciaux. Son visage est généralement plus large que celui de l'orang-outan de Sumatra.",
+
+    "poids": "Environ 30 à 100 kg selon le sexe et l'individu.",
+    "poidsMale": "Les grands mâles peuvent atteindre environ 85 à 100 kg.",
+    "poidsFemelle": "Souvent autour de 35 à 50 kg.",
+    "poidsNaissance": "Environ 1,5 à 2,3 kg, valeur indicative pour les orangs-outans.",
+    "taille": "Environ 1 à 1,4 m selon le sexe et l'individu.",
+    "longueur": "Les bras sont particulièrement longs par rapport au corps. Les dimensions varient fortement avec l'âge et le sexe.",
+    "longevite": "Plusieurs décennies, parfois autour de 50 ans. La longévité dépend des conditions de vie.",
+
     "continent": "Asie",
     "pays": "Indonésie et Malaisie",
-    "region": "Île de Bornéo, notamment Kalimantan, Sabah et Sarawak",
-    "habitat": "Forêts tropicales de basse altitude, forêts marécageuses et forêts de montagne.",
-    "description": "Grand primate arboricole au pelage roux. Les mâles adultes peuvent développer de larges bourrelets sur les joues.",
-    "alimentation": "Principalement des fruits, complétés par des feuilles, des écorces, des graines et d'autres ressources végétales.",
-    "comportement": "Espèce principalement arboricole. Les individus adultes vivent souvent seuls, tandis que les femelles accompagnent leurs petits.",
-    "reproduction": "La femelle donne généralement naissance à un seul petit. La reproduction est lente et les jeunes restent longtemps auprès de leur mère.",
-    "population": "Le WWF présente une estimation d'environ 104 700 individus. Cette valeur est une estimation publiée, et non un comptage actuel.",
-    "menaces": "Déforestation, plantations agricoles, exploitation forestière, incendies, chasse et commerce illégal d'animaux.",
-    "conservation": "Protection des habitats, surveillance des populations, restauration forestière et lutte contre le trafic d'animaux.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bornean_orangutan_%28Pongo_pygmaeus%29%2C_Tanjung_Putting_National_Park_07.jpg",
-    "credit": "Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
-    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=108%2C-5%2C119.5%2C7.5&layer=mapnik",
+    "region": "Île de Bornéo : Kalimantan en Indonésie, Sabah et Sarawak en Malaisie.",
+    "localisation": "Forêts tropicales de Bornéo.",
+    "habitat": "Forêts tropicales de plaine, forêts marécageuses, tourbières boisées et certaines forêts de montagne. La disponibilité des arbres fruitiers est essentielle.",
+
+    "climatAltitude": "Climat équatorial humide. Présence principalement dans les milieux forestiers, avec des variations locales d'altitude.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=108.0%2C-4.5%2C119.5%2C7.5&layer=mapnik",
+
+    "alimentation": "Principalement des fruits, notamment des figues, complétés par des feuilles, des pousses, des fleurs, de l'écorce et des insectes. Plus de 500 espèces végétales ont été recensées dans son alimentation selon le WWF. Les ressources consommées varient selon les saisons.",
+
+    "comportement": "Primate diurne, principalement arboricole. Il construit des nids de repos dans les arbres. Les adultes sont souvent solitaires, tandis que les femelles vivent avec leurs jeunes dépendants. L'espèce peut descendre au sol plus fréquemment que l'orang-outan de Sumatra.",
+
+    "predateurs": "Les jeunes peuvent être exposés à des prédateurs naturels. Leur importance varie selon les régions et reste insuffisamment quantifiée. Les menaces liées aux activités humaines sont particulièrement importantes.",
+
+    "roleEcologique": "La consommation de fruits et la dispersion des graines contribuent à la régénération des forêts. L'orang-outan participe au maintien de la diversité végétale.",
+
+    "accouplement": "La reproduction peut avoir lieu au cours de l'année. Les interactions entre mâles et femelles sont généralement temporaires. Les femelles investissent plusieurs années dans l'élevage d'un seul jeune.",
+
+    "reproduction": "Gestation d'environ huit à neuf mois.",
+    "naissances": "Généralement un petit par naissance. Les intervalles entre naissances sont très longs, souvent de plusieurs années.",
+    "developpement": "Le petit reste longtemps dépendant de sa mère. Il apprend à se nourrir, à construire des nids et à se déplacer dans les arbres. Cette longue période d'apprentissage limite la fréquence des naissances.",
+    "maturiteSexuelle": "La maturité sexuelle intervient progressivement au cours de l'adolescence. Les mâles peuvent développer leurs caractéristiques physiques adultes plus tardivement.",
+
+    "menaces": "Déforestation, exploitation forestière, conversion des forêts en plantations agricoles, incendies, mines, chasse, commerce illégal et conflits avec les populations humaines.",
+
+    "historique": "Les populations et leur aire de répartition ont fortement diminué depuis le milieu du XXe siècle. Le WWF indique une baisse de plus de 50 % des populations sur une période d'environ 60 ans. Les incendies de 1997-1998 à Kalimantan ont également provoqué une mortalité importante.",
+
+    "population": "Le WWF présente une estimation d'environ 104 700 orangs-outans de Bornéo. Cette valeur correspond à une estimation de référence et ne doit pas être interprétée comme un comptage réalisé en 2027. Les populations restent fragmentées.",
+
+    "conservation": "Protection et restauration des forêts, lutte contre la déforestation illégale, amélioration de la gestion forestière, protection des corridors écologiques, surveillance des populations et lutte contre le trafic d'animaux.",
+
     "sources": [
       {
-        "nom": "WWF : Orang-outan de Bornéo",
+        "nom": "WWF - Orang-outan de Bornéo",
         "url": "https://www.worldwildlife.org/species/orangutan/bornean-orangutan/"
       },
       {
-        "nom": "WWF Malaisie : Conservation de l'orang-outan",
-        "url": "https://www.wwf.org.my/sabahlandscapes/our_work/species/borneanorangutan/"
+        "nom": "WWF - Conservation des orangs-outans",
+        "url": "https://www.worldwildlife.org/species/orangutan/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg"
       }
     ]
   },
+
   {
     "id": "rhinoceros-sumatra",
     "nom": "Rhinocéros de Sumatra",
     "scientifique": "Dicerorhinus sumatrensis",
-    "statut": "En danger critique",
     "categorie": "Mammifères",
+    "classe": "Mammalia",
     "ordre": "Perissodactyla",
     "famille": "Rhinocerotidae",
+    "genre": "Dicerorhinus",
+    "statut": "En danger critique d'extinction (CR)",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratu,_Menatap_Lensa.jpg",
+    "credit": "Photographie : Digedrun, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg",
+
+    "description": "Le rhinocéros de Sumatra est le plus petit rhinocéros vivant. Il possède deux cornes et une pilosité brun-roux caractéristique. Son corps robuste est adapté aux déplacements dans les forêts tropicales denses. Il représente une lignée évolutive ancienne parmi les rhinocéros.",
+
+    "poids": "Environ 500 à 1 000 kg selon les individus.",
+    "poidsMale": "Données insuffisantes pour établir ici une fourchette fiable propre aux mâles.",
+    "poidsFemelle": "Données insuffisantes pour établir ici une fourchette fiable propre aux femelles.",
+    "poidsNaissance": "Environ 40 à 50 kg selon les données zoologiques publiées.",
+    "taille": "Environ 1,2 à 1,5 m au garrot.",
+    "longueur": "Environ 2,4 à 3,2 m pour la tête et le corps.",
+    "longevite": "Environ 35 à 40 ans.",
+
     "continent": "Asie",
     "pays": "Indonésie",
-    "region": "Populations fragmentées à Sumatra et présence signalée dans le Kalimantan indonésien",
-    "habitat": "Forêts tropicales humides, forêts de basse altitude et régions forestières montagneuses.",
-    "description": "Le plus petit rhinocéros vivant. Il possède deux cornes et un pelage brun rougeâtre, particulièrement visible chez les jeunes.",
-    "alimentation": "Herbivore consommant des feuilles, des jeunes pousses, des rameaux et des fruits tombés au sol.",
-    "comportement": "Animal généralement solitaire. Il utilise des bains de boue et communique notamment par des vocalisations et des marques olfactives.",
-    "reproduction": "La femelle donne généralement naissance à un seul petit. La reproduction est particulièrement difficile lorsque les individus sont isolés.",
-    "population": "Les estimations récentes restent incertaines. Le WWF évoque environ 40 individus. Les méthodes et dates des estimations doivent être prises en compte.",
-    "menaces": "Braconnage, disparition des forêts, fragmentation des populations et difficultés de reproduction.",
-    "conservation": "Protection des habitats, lutte contre le braconnage, suivi scientifique et programmes spécialisés de reproduction.",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratu%2C_Menatap_Lensa.jpg",
-    "credit": "Digedrun, Wikimedia Commons, CC BY-SA 4.0",
-    "photoSource": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg",
-    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-6.5%2C118%2C7.5&layer=mapnik",
+    "region": "Populations résiduelles très fragmentées dans certaines régions de Sumatra et de Bornéo indonésien.",
+    "localisation": "Forêts tropicales indonésiennes. Les emplacements précis des derniers individus ne sont volontairement pas publiés pour leur sécurité.",
+    "habitat": "Forêts tropicales humides de plaine et de montagne, végétation dense, secteurs marécageux et milieux forestiers offrant nourriture, eau et zones de repos.",
+
+    "climatAltitude": "Climat tropical humide. L'espèce fréquente différents reliefs forestiers et utilise des zones boueuses pour se rafraîchir.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.0%2C-6.5%2C120.0%2C7.0&layer=mapnik",
+
+    "alimentation": "Herbivore consommant des feuilles, des rameaux, de jeunes pousses, des arbustes et des fruits tombés au sol. Son alimentation est variée et peut comprendre de nombreuses espèces végétales. Il recherche également des ressources minérales.",
+
+    "comportement": "Animal généralement solitaire, sauf pendant les interactions reproductrices et les périodes où une femelle accompagne son petit. Il utilise des bains de boue et communique notamment par vocalisations et marquages olfactifs.",
+
+    "predateurs": "Les rhinocéros adultes possèdent peu de prédateurs naturels. Les jeunes peuvent être plus vulnérables. Les principales causes actuelles de disparition sont liées aux activités humaines et à l'isolement des populations.",
+
+    "roleEcologique": "La consommation de végétaux, les déplacements dans les sous-bois et la dispersion de certaines graines contribuent au fonctionnement des écosystèmes forestiers.",
+
+    "accouplement": "Les rencontres entre individus reproducteurs sont rares dans les populations fragmentées. L'isolement peut empêcher les partenaires de se rencontrer et réduire les possibilités de reproduction. Les difficultés reproductrices constituent aujourd'hui un enjeu majeur de conservation.",
+
+    "reproduction": "Gestation d'environ 15 à 16 mois.",
+    "naissances": "Généralement un seul petit. Une femelle peut donner naissance à un jeune environ tous les trois ans dans des conditions favorables.",
+    "developpement": "Le jeune dépend de sa mère après la naissance et l'accompagne pendant une longue période. Sa croissance et son apprentissage se déroulent dans un environnement forestier dense.",
+    "maturiteSexuelle": "La maturité reproductive est relativement tardive. Les données varient selon les individus et les conditions d'observation ; aucune valeur unique n'est retenue ici.",
+
+    "menaces": "Effectifs extrêmement faibles, fragmentation des habitats, isolement reproducteur, difficultés de reproduction, destruction historique des forêts et braconnage. La faible taille des populations augmente les risques démographiques et génétiques.",
+
+    "historique": "Autrefois présent dans une vaste partie de l'Asie du Sud-Est, le rhinocéros de Sumatra a subi une réduction majeure de son aire de répartition. L'espèce est classée en danger critique d'extinction depuis 1996. La disparition de populations locales et l'isolement des survivants rendent son rétablissement particulièrement difficile.",
+
+    "population": "L'International Rhino Foundation et le groupe de spécialistes des rhinocéros asiatiques de l'UICN présentent une estimation de 34 à 47 individus sauvages. Cette estimation demeure incertaine en raison de la difficulté des observations et de l'extrême fragmentation des populations.",
+
+    "conservation": "Protection des derniers habitats, surveillance scientifique, gestion des petites populations et reproduction encadrée. Le Sumatran Rhino Sanctuary constitue un élément important des efforts de reproduction et de sauvegarde de l'espèce. Les localisations précises des animaux sauvages doivent rester confidentielles.",
+
     "sources": [
       {
-        "nom": "WWF : Rhinocéros de Sumatra",
-        "url": "https://www.worldwildlife.org/species/rhino/sumatran-rhino/"
+        "nom": "International Rhino Foundation - Rhinocéros de Sumatra",
+        "url": "https://rhinos.org/about-rhinos/rhino-species/sumatran-rhino/"
       },
       {
-        "nom": "WWF Royaume-Uni : Rhinocéros asiatiques",
-        "url": "https://www.wwf.org.uk/learn/wildlife/asian-rhinos"
+        "nom": "UICN - Groupe de spécialistes des rhinocéros asiatiques",
+        "url": "https://asianrhinos.group/rhinos/sumatran/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg"
       }
     ]
   }

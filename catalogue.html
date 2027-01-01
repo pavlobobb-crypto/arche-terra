@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Catalogue mondial | ARCHE TERRA</title>
+
+<style>
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #071b16;
+  color: #f5f5ee;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+}
+
+header {
+  background: #0b2920;
+  text-align: center;
+  padding: 35px 20px;
+  border-bottom: 2px solid #c9a75c;
+}
+
+header h1 {
+  color: #e5c77c;
+  letter-spacing: 3px;
+}
+
+header p {
+  font-style: italic;
+}
+
+nav a {
+  color: #e5c77c;
+  text-decoration: none;
+  margin: 12px;
+}
+
+main {
+  max-width: 1250px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+h2 {
+  color: #e5c77c;
+  text-align: center;
+  font-size: 34px;
+}
+
+.introduction {
+  text-align: center;
+  max-width: 800px;
+  margin: 20px auto 40px;
+}
+
+.filtres {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  background: #123629;
+  padding: 25px;
+  border-radius: 14px;
+}
+
+.filtres label {
+  display: block;
+  margin-bottom: 8px;
+  color: #e5c77c;
+}
+
+input, select {
+  width: 100%;
+  padding: 13px;
+  border-radius: 8px;
+  border: 1px solid #c9a75c;
+  background: #ffffff;
+  color: #14251c;
+  font-size: 15px;
+}
+
+.compteur {
+  text-align: center;
+  margin: 30px 0;
+  color: #e5c77c;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+}
+
+.carte {
+  background: #123629;
+  border: 1px solid #426c54;
+  border-radius: 15px;
+  overflow: hidden;
+  transition: transform 0.2s ease;
+}
+
+.carte:hover {
+  transform: translateY(-5px);
+  border-color: #e5c77c;
+}
+
+.carte img {
+  width: 100%;
+  height: 230px;
+  object-fit: cover;
+  display: block;
+}
+
+.contenu {
+  padding: 22px;
+}
+
+.contenu h3 {
+  color: #e5c77c;
+  margin-top: 0;
+}
+
+.scientifique {
+  font-style: italic;
+  color: #d3e0d6;
+}
+
+.statut {
+  color: #ffaaaa;
+  font-weight: bold;
+}
+
+.bouton {
+  display: inline-block;
+  background: #c9a75c;
+  color: #071b16;
+  padding: 12px 18px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.bouton:hover {
+  background: #f0d795;
+}
+
+.bouton:focus-visible,
+.retour-haut:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+.message {
+  text-align: center;
+  padding: 30px;
+}
+
+footer {
+  background: #04110d;
+  text-align: center;
+  padding: 30px;
+  margin-top: 60px;
+}
+
+.retour-haut {
+  position: fixed;
+  bottom: 22px;
+  right: 22px;
+  background: #e5c77c;
+  color: #071b16;
+  padding: 13px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #0008;
+}
+
+</style>
+
+</head>
+
+<body id="haut">
+
+<header>
+
+<h1>🐾 ARCHE TERRA</h1>
+
+<p>
+Préserver la mémoire du vivant,
+protéger son avenir.
+</p>
+
+<nav>
+<a href="index.html">Accueil</a>
+<a href="catalogue.html">Catalogue mondial</a>
+</nav>
+
+</header>
+
+<main>
+
+<h2>🌍 Le catalogue mondial du vivant</h2>
+
+<p class="introduction">
+Explorez notre encyclopédie des espèces
+animales menacées de disparition.
+
+Découvrez leur histoire, leur habitat,
+leur alimentation, leur reproduction
+et les actions nécessaires
+à leur protection.
+</p>
+
+<div class="filtres">
+
+<div>
+
+<label for="recherche">
+🔎 Rechercher un animal
+</label>
+
+<input
+type="search"
+id="recherche"
+placeholder="Nom de l'animal"
+>
+
+</div>
+
+<div>
+
+<label for="continent">
+🌍 Continent
+</label>
+
+<select id="continent">
+
+<option value="">Tous les continents</option>
+<option value="Afrique">Afrique</option>
+<option value="Amérique">Amérique</option>
+<option value="Asie">Asie</option>
+<option value="Europe">Europe</option>
+<option value="Océanie">Océanie</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label for="categorie">
+🐾 Catégorie
+</label>
+
+<select id="categorie">
+
+<option value="">Toutes les catégories</option>
+<option value="Mammifères">Mammifères</option>
+<option value="Oiseaux">Oiseaux</option>
+<option value="Reptiles">Reptiles</option>
+<option value="Amphibiens">Amphibiens</option>
+<option value="Poissons">Poissons</option>
+<option value="Invertébrés">Invertébrés</option>
+
+</select>
+
+</div>
+
+<div>
+
+<label for="statut">
+🚨 Niveau de menace
+</label>
+
+<select id="statut">
+
+<option value="">Tous les statuts</option>
+<option value="En danger critique">En danger critique</option>
+<option value="En danger">En danger</option>
+<option value="Vulnérable">Vulnérable</option>
+<option value="Quasi menacée">Quasi menacée</option>
+
+</select>
+
+</div>
+
+</div>
+
+<p class="compteur" id="compteur" aria-live="polite">
+Chargement du catalogue...
+</p>
+
+<div class="grille" id="catalogue"></div>
+
+<p class="message" id="message" aria-live="polite"></p>
+
+</main>
+
+<footer>
+
+<strong>ARCHE TERRA</strong>
+
+<p>
+Préserver la mémoire du vivant,
+protéger son avenir.
+</p>
+
+</footer>
+
+<a href="#haut"
+class="retour-haut"
+aria-label="Retour en haut">
+↑ Haut
+</a>
+
+<script>
+
+let especes = [];
+
+const catalogue = document.getElementById("catalogue");
+const compteur = document.getElementById("compteur");
+const message = document.getElementById("message");
+
+const recherche = document.getElementById("recherche");
+const continent = document.getElementById("continent");
+const categorie = document.getElementById("categorie");
+const statut = document.getElementById("statut");
+
+function afficherCatalogue() {
+
+  catalogue.replaceChildren();
+  message.textContent = "";
+
+  const texte = recherche.value.toLocaleLowerCase("fr").trim();
+
+  const resultats = especes.filter(function(animal) {
+
+    const nom = String(animal.nom || "").toLocaleLowerCase("fr");
+    const scientifique = String(animal.scientifique || "").toLocaleLowerCase("fr");
+    const pays = String(animal.pays || "").toLocaleLowerCase("fr");
+
+    const correspondRecherche =
+      nom.includes(texte) ||
+      scientifique.includes(texte) ||
+      pays.includes(texte);
+
+    const correspondContinent =
+      !continent.value ||
+      animal.continent === continent.value;
+
+    const correspondCategorie =
+      !categorie.value ||
+      animal.categorie === categorie.value;
+
+    const correspondStatut =
+      !statut.value ||
+      animal.statut === statut.value;
+
+    return correspondRecherche &&
+      correspondContinent &&
+      correspondCategorie &&
+      correspondStatut;
+
+  });
+
+  compteur.textContent =
+    resultats.length + " espèce(s) trouvée(s)";
+
+  if (resultats.length === 0) {
+    message.textContent =
+      "Aucune espèce ne correspond à votre recherche.";
+  }
+
+  resultats.forEach(function(animal) {
+
+    const carte = document.createElement("article");
+    carte.className = "carte";
+
+    const image = document.createElement("img");
+    image.src = animal.image;
+    image.alt = "Photographie : " + animal.nom;
+    image.loading = "lazy";
+
+    const contenu = document.createElement("div");
+    contenu.className = "contenu";
+
+    const titre = document.createElement("h3");
+    titre.textContent = animal.nom;
+
+    const scientifique = document.createElement("p");
+    scientifique.className = "scientifique";
+    scientifique.textContent = animal.scientifique;
+
+    const pays = document.createElement("p");
+    pays.textContent = "🌍 " + animal.pays;
+
+    const etat = document.createElement("p");
+    etat.className = "statut";
+    etat.textContent = "🔴 " + animal.statut;
+
+    const lien = document.createElement("a");
+    lien.className = "bouton";
+    lien.href = animal.fiche;
+    lien.textContent = "Découvrir sa fiche →";
+
+    contenu.append(
+      titre,
+      scientifique,
+      pays,
+      etat,
+      lien
+    );
+
+    carte.append(image, contenu);
+    catalogue.appendChild(carte);
+
+  });
+
+}
+
+fetch("especes.json")
+  .then(function(reponse) {
+
+    if (!reponse.ok) {
+      throw new Error("Registre introuvable");
+    }
+
+    return reponse.json();
+
+  })
+  .then(function(donnees) {
+
+    if (!Array.isArray(donnees)) {
+      throw new Error("Format du registre incorrect");
+    }
+
+    especes = donnees;
+    afficherCatalogue();
+
+  })
+  .catch(function(erreur) {
+
+    compteur.textContent = "Catalogue indisponible";
+
+    message.textContent =
+      "Impossible de charger les espèces pour le moment.";
+
+    console.error(erreur);
+
+  });
+
+[recherche, continent, categorie, statut]
+  .forEach(function(element) {
+
+    element.addEventListener(
+      "input",
+      afficherCatalogue
+    );
+
+  });
+
+</script>
+
+</body>
+</html>

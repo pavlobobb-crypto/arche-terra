@@ -254,6 +254,11 @@ a:focus-visible {
   font-weight: bold;
 }
 
+.credit {
+  color: var(--secondaire);
+  font-size: 12px;
+}
+
 .contenu-carte .bouton {
   margin-top: auto;
   text-align: center;
@@ -264,6 +269,29 @@ a:focus-visible {
   color: var(--secondaire);
   font-size: 18px;
   padding: 25px;
+}
+
+.message-vide {
+  background: var(--vert);
+  border: 1px solid var(--or);
+  border-radius: 15px;
+  padding: 35px 20px;
+  margin: 25px auto;
+  max-width: 750px;
+}
+
+.message-vide h3 {
+  color: var(--or);
+  font-size: 26px;
+  margin-top: 0;
+}
+
+.message-vide p {
+  color: var(--texte);
+}
+
+.message-vide button {
+  margin-top: 15px;
 }
 
 footer {
@@ -361,6 +389,8 @@ qui pèsent sur leur survie.
 
 <div class="grille-filtres">
 
+<!-- RECHERCHE -->
+
 <div class="champ">
 
 <label for="recherche">
@@ -370,10 +400,12 @@ Nom de l'animal
 <input
 type="search"
 id="recherche"
-placeholder="Ex. : rhinocéros, Pongo..."
+placeholder="Ex. : tigre, éléphant, Pongo..."
 autocomplete="off">
 
 </div>
+
+<!-- CONTINENTS -->
 
 <div class="champ">
 
@@ -382,10 +414,44 @@ Continent
 </label>
 
 <select id="continent">
-<option value="">Tous les continents</option>
+
+<option value="">
+Tous les continents
+</option>
+
+<option value="Afrique">
+Afrique
+</option>
+
+<option value="Amérique du Nord">
+Amérique du Nord
+</option>
+
+<option value="Amérique du Sud">
+Amérique du Sud
+</option>
+
+<option value="Antarctique">
+Antarctique
+</option>
+
+<option value="Asie">
+Asie
+</option>
+
+<option value="Europe">
+Europe
+</option>
+
+<option value="Océanie">
+Océanie
+</option>
+
 </select>
 
 </div>
+
+<!-- CATEGORIES -->
 
 <div class="champ">
 
@@ -398,6 +464,8 @@ Catégorie
 </select>
 
 </div>
+
+<!-- STATUTS -->
 
 <div class="champ">
 
@@ -442,11 +510,12 @@ class="grille"
 id="grilleAnimaux">
 </div>
 
-<p
-class="message"
+<div
 id="message"
-role="status">
-</p>
+class="message"
+role="status"
+aria-live="polite">
+</div>
 
 </main>
 
@@ -482,11 +551,12 @@ aria-label="Retour en haut de la page">
   ARCHE TERRA
   Catalogue mondial automatique
 
-  Sources temporaires :
-  - especes.json
-  - fiches.json
+  Registres :
+  especes.json
+  fiches.json
 
-  Les doublons sont regroupés par identifiant.
+  Tous les continents sont disponibles.
+  Les espèces sont chargées automatiquement.
 */
 
 const grille = document.getElementById(
@@ -522,6 +592,20 @@ const boutonReinitialiser = document.getElementById(
 );
 
 let toutesLesEspeces = [];
+
+/*
+  PHOTOGRAPHIES DE SECOURS
+*/
+
+const photosSecours = {
+
+  "tigre-sumatra":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Felidae_Panthera_tigris_sumatrae_3.jpg",
+
+  "elephant-sumatra":
+    "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg"
+
+};
 
 function texte(valeur, defaut = "") {
 
@@ -629,14 +713,6 @@ function preparerAnimal(animal, source) {
     ...animal
   };
 
-  /*
-    Pour les anciennes espèces,
-    le lien peut pointer vers une page HTML.
-
-    Pour les nouvelles fiches,
-    le modèle universel utilise un identifiant.
-  */
-
   const lienAncien = texte(
     animal.fiche || animal.lienFiche
   );
@@ -705,11 +781,6 @@ function fusionnerRegistres(anciens, fiches) {
 
       const ancien = uniques.get(cle);
 
-      /*
-        Les informations scientifiques
-        du registre fiches.json sont prioritaires.
-      */
-
       uniques.set(cle, {
         ...ancien,
         ...nouveau,
@@ -765,12 +836,13 @@ function remplirSelect(selecteur, valeurs) {
 
 function initialiserFiltres() {
 
-  remplirSelect(
-    filtreContinent,
-    toutesLesEspeces.map(function(animal) {
-      return animal.continent;
-    })
-  );
+  /*
+    Le filtre des continents est déjà
+    rempli dans le HTML.
+
+    Nous remplissons automatiquement
+    les catégories et les statuts.
+  */
 
   remplirSelect(
     filtreCategorie,
@@ -837,9 +909,13 @@ function creerCarte(animal) {
     animal.lienFiche
   );
 
+  const photoSecours = lienValide(
+    photosSecours[texte(animal.id)]
+  );
+
   const imageURL = lienValide(
     animal.image
-  );
+  ) || photoSecours;
 
   let zonePhoto;
 
@@ -850,12 +926,22 @@ function creerCarte(animal) {
     image.src = imageURL;
 
     image.alt =
-      "Représentation de " +
+      "Photographie de " +
       texte(animal.nom, "l'espèce");
 
     image.loading = "lazy";
 
     image.onerror = function() {
+
+      if (
+        photoSecours &&
+        image.src !== photoSecours
+      ) {
+
+        image.src = photoSecours;
+        return;
+
+      }
 
       const remplacement = creerElement(
         "div",
@@ -863,9 +949,7 @@ function creerCarte(animal) {
         "photo-absente"
       );
 
-      if (zonePhoto.parentNode) {
-        zonePhoto.replaceWith(remplacement);
-      }
+      image.replaceWith(remplacement);
 
     };
 
@@ -948,18 +1032,30 @@ function creerCarte(animal) {
     animal.taille
   );
 
-  const statut = creerElement(
-    "p",
-    "🚨 " + texte(
-      animal.statut,
-      "Statut non renseigné"
-    ),
-    "statut"
+  details.appendChild(
+    creerElement(
+      "p",
+      "🚨 " + texte(
+        animal.statut,
+        "Statut non renseigné"
+      ),
+      "statut"
+    )
   );
 
-  details.appendChild(statut);
-
   contenu.appendChild(details);
+
+  if (animal.credit) {
+
+    contenu.appendChild(
+      creerElement(
+        "p",
+        animal.credit,
+        "credit"
+      )
+    );
+
+  }
 
   if (destination) {
 
@@ -1022,7 +1118,8 @@ function filtrerEspeces() {
 
       const correspondContinent =
         !continent ||
-        texte(animal.continent) === continent;
+        normaliser(animal.continent) ===
+        normaliser(continent);
 
       const correspondCategorie =
         !categorie ||
@@ -1044,11 +1141,90 @@ function filtrerEspeces() {
 
 }
 
+function afficherMessageVide() {
+
+  message.replaceChildren();
+
+  const boite = creerElement(
+    "div",
+    undefined,
+    "message-vide"
+  );
+
+  boite.appendChild(
+    creerElement(
+      "h3",
+      "🐾 Aucune espèce trouvée"
+    )
+  );
+
+  let explication;
+
+  if (toutesLesEspeces.length === 0) {
+
+    explication =
+      "Aucune espèce n'est encore enregistrée " +
+      "dans notre catalogue mondial.";
+
+  } else if (
+    filtreContinent.value &&
+    !recherche.value &&
+    !filtreCategorie.value &&
+    !filtreStatut.value
+  ) {
+
+    explication =
+      "Aucune espèce du continent " +
+      filtreContinent.value +
+      " n'est actuellement enregistrée " +
+      "dans notre encyclopédie.";
+
+  } else {
+
+    explication =
+      "Aucune espèce ne correspond " +
+      "à votre recherche ou aux filtres sélectionnés.";
+
+  }
+
+  boite.appendChild(
+    creerElement("p", explication)
+  );
+
+  boite.appendChild(
+    creerElement(
+      "p",
+      "Essayez un autre nom, un autre continent " +
+      "ou réinitialisez les filtres."
+    )
+  );
+
+  const bouton = creerElement(
+    "button",
+    "🔄 Afficher toutes les espèces",
+    "bouton"
+  );
+
+  bouton.type = "button";
+
+  bouton.addEventListener(
+    "click",
+    reinitialiserFiltres
+  );
+
+  boite.appendChild(bouton);
+
+  message.appendChild(boite);
+
+}
+
 function afficherCatalogue() {
 
   const resultats = filtrerEspeces();
 
   grille.replaceChildren();
+
+  message.replaceChildren();
 
   const fragment = document.createDocumentFragment();
 
@@ -1069,12 +1245,7 @@ function afficherCatalogue() {
 
   if (resultats.length === 0) {
 
-    message.textContent =
-      "Aucune espèce ne correspond à votre recherche.";
-
-  } else {
-
-    message.textContent = "";
+    afficherMessageVide();
 
   }
 
@@ -1124,7 +1295,7 @@ async function initialiserCatalogue() {
       "Impossible de charger les données du catalogue.";
 
     console.error(
-      "Échec du chargement des deux registres.",
+      "Échec du chargement des registres.",
       resultats
     );
 
@@ -1156,9 +1327,13 @@ async function initialiserCatalogue() {
     })
   ) {
 
-    message.textContent =
+    const avertissement = creerElement(
+      "p",
       "Attention : un registre n'a pas pu être chargé. " +
-      "Le catalogue peut être incomplet.";
+      "Le catalogue peut être incomplet."
+    );
+
+    message.prepend(avertissement);
 
     console.warn(
       "Chargement partiel des données.",

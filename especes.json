@@ -9,5 +9,16 @@
     "statut": "En danger critique",
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg",
     "fiche": "tigre-sumatra.html"
+  },
+  {
+    "id": "elephant-sumatra",
+    "nom": "Éléphant de Sumatra",
+    "scientifique": "Elephas maximus sumatranus",
+    "categorie": "Mammifères",
+    "continent": "Asie",
+    "pays": "Indonésie",
+    "statut": "En danger critique",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg",
+    "fiche": "elephant-sumatra.html"
   }
 ]

@@ -13,11 +13,12 @@
     "statut": "En danger critique d'extinction (CR), évaluation historique de la sous-espèce",
 
     "fiche": "tigre-sumatra.html",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et créditer.",
-    "photoSource": "",
 
-    "description": "Le tigre de Sumatra est le dernier représentant sauvage des tigres des îles de la Sonde. Il possède un pelage orangé marqué de rayures noires relativement rapprochées. Les mâles présentent souvent une pilosité plus développée autour des joues. Sa morphologie est généralement plus petite que celle des grands tigres continentaux. C'est un prédateur carnivore spécialisé dans la chasse de mammifères forestiers.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Felidae_Panthera_tigris_sumatrae_3.jpg",
+    "credit": "Photographie : NasserHalaweh, Wikimedia Commons, CC BY-SA 4.0. Tigre de Sumatra photographié au zoo de Francfort.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Felidae_Panthera_tigris_sumatrae_3.jpg",
+
+    "description": "Le tigre de Sumatra est le dernier représentant sauvage des tigres des îles de la Sonde. Il possède un pelage orangé marqué de rayures noires rapprochées. Les mâles présentent souvent une pilosité plus développée autour des joues. Sa morphologie est généralement plus petite que celle des grands tigres continentaux. C'est un prédateur carnivore spécialisé dans la chasse de mammifères forestiers.",
 
     "poids": "Environ 75 à 140 kg selon le sexe et l'individu.",
     "poidsMale": "Environ 100 à 140 kg.",
@@ -75,6 +76,10 @@
       {
         "nom": "Bioparco di Roma - Tigre de Sumatra",
         "url": "https://www.bioparco.it/en/animals/sumatran-tiger/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Felidae_Panthera_tigris_sumatrae_3.jpg"
       }
     ]
   },
@@ -93,9 +98,10 @@
     "statut": "En danger critique d'extinction (CR), évaluation de la sous-espèce",
 
     "fiche": "elephant-sumatra.html",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et créditer.",
-    "photoSource": "",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg",
+    "credit": "Photographie : Léodras, Wikimedia Commons, CC BY-SA 4.0. Éléphant de Sumatra photographié à Aceh.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg",
 
     "description": "L'éléphant de Sumatra est une sous-espèce de l'éléphant d'Asie vivant naturellement sur l'île indonésienne de Sumatra. Il possède une trompe préhensile, de grandes oreilles et un corps massif soutenu par quatre membres puissants. Les mâles sont généralement plus grands que les femelles. Il joue un rôle majeur dans les écosystèmes forestiers grâce à ses déplacements et à sa consommation de végétaux.",
 
@@ -151,6 +157,10 @@
       {
         "nom": "Animal Diversity Web - Éléphant d'Asie",
         "url": "https://animaldiversity.org/accounts/Elephas_maximus/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Elephant_Sumatra_ProfilG.jpg"
       }
     ]
   }

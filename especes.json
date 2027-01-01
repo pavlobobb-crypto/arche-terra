@@ -2,23 +2,156 @@
   {
     "id": "tigre-sumatra",
     "nom": "Tigre de Sumatra",
-    "scientifique": "Panthera tigris sondaica",
+    "scientifique": "Panthera tigris sumatrae",
     "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Carnivora",
+    "famille": "Felidae",
+    "genre": "Panthera",
+    "espece": "Panthera tigris",
+    "sousEspece": "Panthera tigris sumatrae",
+    "statut": "En danger critique d'extinction (CR), évaluation historique de la sous-espèce",
+
+    "fiche": "tigre-sumatra.html",
+    "image": "",
+    "credit": "Photographie authentique à sélectionner et créditer.",
+    "photoSource": "",
+
+    "description": "Le tigre de Sumatra est le dernier représentant sauvage des tigres des îles de la Sonde. Il possède un pelage orangé marqué de rayures noires relativement rapprochées. Les mâles présentent souvent une pilosité plus développée autour des joues. Sa morphologie est généralement plus petite que celle des grands tigres continentaux. C'est un prédateur carnivore spécialisé dans la chasse de mammifères forestiers.",
+
+    "poids": "Environ 75 à 140 kg selon le sexe et l'individu.",
+    "poidsMale": "Environ 100 à 140 kg.",
+    "poidsFemelle": "Environ 75 à 110 kg.",
+    "poidsNaissance": "Environ 1 kg par tigreau, valeur indicative.",
+    "taille": "La hauteur au garrot varie selon les individus ; donnée spécifique suffisamment documentée à compléter.",
+    "longueur": "Environ 2 à 2,5 m, queue comprise, selon le sexe et l'individu.",
+    "longevite": "Environ 10 à 15 ans dans la nature. Certains tigres peuvent vivre davantage en captivité.",
+
     "continent": "Asie",
     "pays": "Indonésie",
-    "statut": "En danger critique",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg",
-    "fiche": "tigre-sumatra.html"
+    "region": "Île de Sumatra.",
+    "localisation": "Massifs forestiers encore occupés sur l'île de Sumatra. Les principales zones de conservation comprennent notamment les paysages de Leuser, Kerinci Seblat et Bukit Barisan Selatan.",
+    "habitat": "Forêts tropicales humides de plaine et de montagne, forêts marécageuses et autres habitats forestiers disposant de proies et de couvert végétal. La fragmentation des forêts réduit les possibilités de déplacement et de reproduction.",
+    "climatAltitude": "Climat tropical humide. L'espèce occupe différents niveaux d'altitude, depuis les forêts basses jusqu'aux reliefs montagneux.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.0%2C-6.5%2C107.0%2C6.5&layer=mapnik",
+
+    "alimentation": "Carnivore. Ses proies comprennent notamment les sangliers, les cerfs et d'autres mammifères forestiers. Il peut également capturer des animaux plus petits. Il chasse principalement à l'affût, en utilisant la végétation pour s'approcher discrètement. La disponibilité des proies constitue un facteur essentiel pour sa survie.",
+
+    "comportement": "Animal généralement solitaire et territorial. Les individus communiquent par vocalisations, odeurs et marques laissées sur la végétation. Les mâles et les femelles se rencontrent notamment pendant les périodes reproductrices. Le tigre est un bon nageur. Ses déplacements dépendent de la disponibilité des proies, de l'eau et de la continuité des habitats.",
+
+    "predateurs": "Le tigre adulte est un superprédateur. Il possède peu de prédateurs naturels. Les jeunes peuvent être vulnérables à d'autres grands carnivores ou à des tigres adultes. Les principales menaces actuelles proviennent des activités humaines.",
+
+    "roleEcologique": "Prédateur situé au sommet de la chaîne alimentaire, il contribue à réguler certaines populations de mammifères herbivores et omnivores. Sa présence participe au fonctionnement des écosystèmes forestiers.",
+
+    "accouplement": "L'accouplement peut avoir lieu tout au long de l'année. Les partenaires se rencontrent temporairement pendant la période de réceptivité de la femelle. Après l'accouplement, le mâle ne participe généralement pas à l'élevage des petits.",
+
+    "reproduction": "Gestation d'environ 100 à 110 jours.",
+    "naissances": "Généralement deux à trois tigreaux par portée, avec des variations possibles.",
+    "developpement": "Les tigreaux naissent aveugles et entièrement dépendants de leur mère. Ils sont allaités durant leurs premiers mois. Ils commencent ensuite à consommer de la viande et accompagnent progressivement leur mère dans ses déplacements. L'apprentissage de la chasse se poursuit pendant une longue période avant leur indépendance.",
+    "maturiteSexuelle": "Environ trois à quatre ans chez les femelles et quatre à cinq ans chez les mâles.",
+
+    "menaces": "Destruction et fragmentation des forêts, expansion des plantations agricoles, exploitation forestière, braconnage, pièges, raréfaction des proies et conflits entre humains et tigres. L'isolement des populations constitue également un risque pour leur viabilité.",
+
+    "historique": "Les tigres étaient autrefois présents sur plusieurs îles de la Sonde. Les populations de Java et de Bali ont disparu au cours du XXe siècle. Le tigre de Sumatra demeure le dernier représentant sauvage de cet ensemble insulaire. La conversion des forêts en terres agricoles et les prélèvements illégaux ont contribué à réduire son aire de répartition. Le classement en danger critique correspond à une ancienne évaluation de la sous-espèce, tandis que l'UICN évalue aujourd'hui également le tigre à l'échelle de l'espèce.",
+
+    "population": "Les estimations publiées diffèrent selon les études, les périodes et les méthodes de recensement. L'International Tiger Project mentionne environ 400 tigres de Sumatra sauvages. Ce chiffre ne constitue pas un comptage exhaustif réalisé en 2027. La population demeure fragmentée.",
+
+    "conservation": "Protection des paysages forestiers, patrouilles contre le braconnage, suivi par pièges photographiques, préservation des populations de proies, réduction des conflits avec les communautés locales et maintien des corridors écologiques. La conservation nécessite une coopération durable entre autorités, scientifiques et populations locales.",
+
+    "sources": [
+      {
+        "nom": "WWF - Informations scientifiques sur les tigres",
+        "url": "https://www.worldwildlife.org/resources/facts/where-do-tigers-live-and-other-tiger-facts/"
+      },
+      {
+        "nom": "International Tiger Project - Tigre de Sumatra",
+        "url": "https://www.internationaltigerproject.org/tigers/?nocountryredirect=true"
+      },
+      {
+        "nom": "Louisville Zoo - Tigre de Sumatra",
+        "url": "https://louisvillezoo.org/animalsandplants/sumatran-tiger/"
+      },
+      {
+        "nom": "Bioparco di Roma - Tigre de Sumatra",
+        "url": "https://www.bioparco.it/en/animals/sumatran-tiger/"
+      }
+    ]
   },
+
   {
     "id": "elephant-sumatra",
     "nom": "Éléphant de Sumatra",
     "scientifique": "Elephas maximus sumatranus",
     "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Proboscidea",
+    "famille": "Elephantidae",
+    "genre": "Elephas",
+    "espece": "Elephas maximus",
+    "sousEspece": "Elephas maximus sumatranus",
+    "statut": "En danger critique d'extinction (CR), évaluation de la sous-espèce",
+
+    "fiche": "elephant-sumatra.html",
+    "image": "",
+    "credit": "Photographie authentique à sélectionner et créditer.",
+    "photoSource": "",
+
+    "description": "L'éléphant de Sumatra est une sous-espèce de l'éléphant d'Asie vivant naturellement sur l'île indonésienne de Sumatra. Il possède une trompe préhensile, de grandes oreilles et un corps massif soutenu par quatre membres puissants. Les mâles sont généralement plus grands que les femelles. Il joue un rôle majeur dans les écosystèmes forestiers grâce à ses déplacements et à sa consommation de végétaux.",
+
+    "poids": "Environ 2 000 à 4 000 kg pour les éléphants de Sumatra selon les données générales publiées.",
+    "poidsMale": "Les mâles sont généralement plus lourds que les femelles. Une fourchette précise propre aux mâles de Sumatra reste à documenter.",
+    "poidsFemelle": "Les femelles sont généralement plus petites. Une fourchette précise propre aux femelles de Sumatra reste à documenter.",
+    "poidsNaissance": "Le poids précis à la naissance pour la sous-espèce de Sumatra reste à documenter.",
+    "taille": "Environ 2 à 3,2 m au garrot.",
+    "longueur": "Le WWF indique une longueur pouvant atteindre environ 6 m.",
+    "longevite": "Les éléphants d'Asie peuvent vivre plusieurs décennies, parfois 60 à 70 ans. Les estimations précises de longévité moyenne des éléphants sauvages de Sumatra restent limitées.",
+
     "continent": "Asie",
     "pays": "Indonésie",
-    "statut": "En danger critique",
-    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Elephant_Sumatra_ProfilG.jpg",
-    "fiche": "elephant-sumatra.html"
+    "region": "Île de Sumatra, dans plusieurs ensembles forestiers aujourd'hui fragmentés.",
+    "localisation": "Forêts de Sumatra, notamment dans certaines régions de conservation de l'île.",
+    "habitat": "Forêts tropicales humides de plaine, forêts marécageuses, tourbières boisées et mosaïques de végétation forestière. L'espèce a besoin de vastes espaces permettant les déplacements saisonniers et l'accès à l'eau et à la nourriture.",
+    "climatAltitude": "Climat tropical humide. Les forêts de basse altitude jouent un rôle particulièrement important dans l'écologie de la sous-espèce.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.0%2C-6.5%2C107.0%2C6.5&layer=mapnik",
+
+    "alimentation": "Herbivore consommant une grande diversité de végétaux : herbes, feuilles, jeunes pousses, fruits, écorces et autres parties de plantes. Les éléphants passent une grande partie de leur temps à se nourrir. Leur régime varie selon les saisons et les milieux forestiers. Les déplacements leur permettent d'accéder à différentes ressources alimentaires.",
+
+    "comportement": "Espèce sociale. Les femelles et leurs petits vivent généralement en groupes familiaux. Les mâles adultes peuvent vivre seuls ou former des associations temporaires. Les éléphants communiquent par vocalisations, contacts physiques, odeurs et signaux de basse fréquence. Leur mémoire et leurs capacités d'apprentissage jouent un rôle important dans leurs déplacements.",
+
+    "predateurs": "Les éléphants adultes en bonne santé possèdent peu de prédateurs naturels. Les jeunes peuvent être vulnérables, notamment face aux tigres. Les menaces humaines représentent aujourd'hui un danger beaucoup plus important pour la conservation de la sous-espèce.",
+
+    "roleEcologique": "L'éléphant contribue à la dispersion des graines sur de grandes distances. Ses déplacements peuvent modifier la végétation, ouvrir des passages et favoriser certains processus de régénération forestière. Il participe ainsi au fonctionnement des écosystèmes tropicaux.",
+
+    "accouplement": "La reproduction peut se produire au cours de l'année. Les mâles recherchent les femelles réceptives. Chez les éléphants d'Asie, les mâles adultes peuvent traverser une période physiologique appelée musth, associée à des changements hormonaux et comportementaux.",
+
+    "reproduction": "Gestation d'environ 22 mois.",
+    "naissances": "Généralement un seul éléphanteau par naissance. Les naissances gémellaires sont rares.",
+    "developpement": "L'éléphanteau dépend de sa mère pendant plusieurs années. Il bénéficie également des interactions avec les autres membres du groupe familial. Il apprend progressivement à reconnaître les ressources alimentaires, les chemins de déplacement et les comportements sociaux.",
+    "maturiteSexuelle": "Chez les éléphants d'Asie, la maturité sexuelle peut commencer vers 10 à 15 ans, mais l'âge de première reproduction varie selon le sexe et les conditions de vie.",
+
+    "menaces": "Déforestation, conversion des forêts en plantations agricoles, fragmentation des habitats, conflits entre humains et éléphants, braconnage et isolement des groupes. La disparition des corridors forestiers augmente les difficultés de déplacement et les contacts avec les zones cultivées.",
+
+    "historique": "Autrefois largement réparti dans les forêts de Sumatra, l'éléphant a connu un déclin majeur avec la transformation des paysages. Le WWF indique qu'environ 70 % de son habitat a été détruit en une génération. La sous-espèce a été reclassée en danger critique d'extinction en 2012 selon la présentation historique du WWF, à la suite d'une forte diminution de ses effectifs.",
+
+    "population": "Les estimations dépendent de leur période et de leur méthode. Le WWF présente une estimation historique de 2 400 à 2 800 individus. Une stratégie indonésienne de conservation pour 2026-2036 mentionne une estimation plus récente de 1 320 à 1 635 individus sauvages. Ces chiffres ne sont pas directement interchangeables et ne constituent pas un nouveau recensement réalisé par ARCHE TERRA.",
+
+    "conservation": "Protection et restauration des habitats, préservation des corridors forestiers, surveillance des populations, prévention des conflits entre humains et éléphants, lutte contre le braconnage et coopération avec les communautés locales. Les programmes de conservation visent à maintenir des populations viables dans des paysages suffisamment connectés.",
+
+    "sources": [
+      {
+        "nom": "WWF - Éléphant de Sumatra",
+        "url": "https://www.worldwildlife.org/species/elephant/asian-elephant/sumatran-elephant/"
+      },
+      {
+        "nom": "Sumatran Orangutan Society - Éléphants de Sumatra",
+        "url": "https://orangutansociety.org/insights-stories/discover/about-sumatran-elephants/"
+      },
+      {
+        "nom": "Animal Diversity Web - Éléphant d'Asie",
+        "url": "https://animaldiversity.org/accounts/Elephas_maximus/"
+      }
+    ]
   }
 ]

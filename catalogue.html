@@ -8,8 +8,11 @@
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
 
+<meta name="theme-color"
+content="#071b16">
+
 <meta name="description"
-content="Explorez le catalogue mondial des espèces animales menacées d'extinction d'ARCHE TERRA.">
+content="Explorez le catalogue mondial des espèces animales menacées d'ARCHE TERRA. Recherche scientifique, continents, pays, familles et conservation.">
 
 <title>Catalogue mondial du vivant | ARCHE TERRA</title>
 
@@ -21,6 +24,7 @@ content="Explorez le catalogue mondial des espèces animales menacées d'extinct
   --vert-fonce: #0b2920;
   --vert-clair: #1b4936;
   --or: #e5c77c;
+  --or-clair: #f4dda3;
   --texte: #f5f5ee;
   --secondaire: #d3e0d6;
 }
@@ -35,9 +39,10 @@ html {
 
 body {
   margin: 0;
+  min-height: 100vh;
   background: var(--fond);
   color: var(--texte);
-  font-family: Arial, sans-serif;
+  font-family: Arial, Helvetica, sans-serif;
   line-height: 1.7;
 }
 
@@ -77,7 +82,7 @@ nav a:hover {
 
 .hero {
   text-align: center;
-  padding: 75px 20px;
+  padding: 70px 20px;
   background: linear-gradient(
     135deg,
     #164531,
@@ -88,6 +93,7 @@ nav a:hover {
 .hero h1 {
   color: var(--or);
   font-size: clamp(32px, 5vw, 52px);
+  margin-top: 0;
 }
 
 .hero p {
@@ -97,7 +103,7 @@ nav a:hover {
 }
 
 main {
-  max-width: 1250px;
+  max-width: 1300px;
   margin: auto;
   padding: 35px 20px 75px;
 }
@@ -111,7 +117,7 @@ h2 {
   background: var(--vert);
   border: 1px solid #426c54;
   border-radius: 16px;
-  padding: 25px;
+  padding: 28px;
   margin-bottom: 30px;
 }
 
@@ -166,11 +172,15 @@ a:focus-visible {
 }
 
 .bouton:hover {
-  background: #f4dda3;
+  background: var(--or-clair);
 }
 
 .actions {
-  margin-top: 20px;
+  margin-top: 25px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 15px;
+  align-items: center;
 }
 
 .compteur {
@@ -294,15 +304,57 @@ a:focus-visible {
   margin-top: 15px;
 }
 
+/* SIGNATURE OFFICIELLE */
+
 footer {
-  background: #04110d;
-  border-top: 1px solid var(--or);
-  padding: 35px 20px;
+  background: linear-gradient(
+    180deg,
+    #08291c,
+    #03130d
+  );
+  border-top: 2px solid var(--or);
+  padding: 45px 20px 30px;
   text-align: center;
 }
 
-footer strong {
+.signature-logo {
   color: var(--or);
+  font-family: Georgia, serif;
+  font-size: clamp(25px, 4vw, 34px);
+  letter-spacing: 3px;
+  margin: 0 0 12px;
+}
+
+.signature-devise {
+  color: var(--secondaire);
+  font-family: Georgia, serif;
+  font-style: italic;
+  margin: 0 0 25px;
+}
+
+.signature-introduction {
+  color: var(--secondaire);
+  font-size: 13px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  margin-bottom: 8px;
+}
+
+.signature-createur {
+  color: var(--or);
+  font-family: Georgia, serif;
+  font-size: clamp(20px, 3vw, 27px);
+  letter-spacing: 2px;
+  margin: 0 0 25px;
+}
+
+.signature-copyright {
+  color: #aebfb3;
+  border-top: 1px solid #426c54;
+  padding-top: 20px;
+  max-width: 700px;
+  margin: auto;
+  font-size: 13px;
 }
 
 .retour-haut {
@@ -319,22 +371,62 @@ footer strong {
   z-index: 100;
 }
 
-@media (max-width: 600px) {
-
-  .hero {
-    padding: 55px 20px;
-  }
+@media (max-width: 768px) {
 
   main {
     padding: 25px 15px 65px;
   }
 
   .filtres {
-    padding: 18px;
+    padding: 20px;
   }
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  footer {
+    padding: 40px 18px 25px;
+  }
+
+}
+
+@media (max-width: 600px) {
 
   .grille {
     grid-template-columns: 1fr;
+  }
+
+  .grille-filtres {
+    grid-template-columns: 1fr;
+  }
+
+  .actions .bouton {
+    width: 100%;
+  }
+
+  .signature-logo {
+    font-size: 24px;
+  }
+
+  .signature-createur {
+    font-size: 21px;
+  }
+
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+  html {
+    scroll-behavior: auto;
+  }
+
+  .carte {
+    transition: none;
   }
 
 }
@@ -357,10 +449,13 @@ protéger son avenir.
 </p>
 
 <nav>
+
 <a href="index.html">Accueil</a>
+
 <a href="catalogue.html" aria-current="page">
 Catalogue mondial
 </a>
+
 </nav>
 
 </header>
@@ -385,11 +480,13 @@ qui pèsent sur leur survie.
 
 <section class="filtres" aria-labelledby="titreFiltres">
 
-<h2 id="titreFiltres">🔎 Rechercher une espèce</h2>
+<h2 id="titreFiltres">
+🔎 Rechercher une espèce
+</h2>
 
 <div class="grille-filtres">
 
-<!-- RECHERCHE -->
+<!-- NOM -->
 
 <div class="champ">
 
@@ -400,12 +497,12 @@ Nom de l'animal
 <input
 type="search"
 id="recherche"
-placeholder="Ex. : tigre, éléphant, Pongo..."
+placeholder="Tigre, éléphant, Pongo..."
 autocomplete="off">
 
 </div>
 
-<!-- CONTINENTS -->
+<!-- CONTINENT -->
 
 <div class="champ">
 
@@ -415,48 +512,39 @@ Continent
 
 <select id="continent">
 
-<option value="">
-Tous les continents
-</option>
-
-<option value="Afrique">
-Afrique
-</option>
-
-<option value="Amérique du Nord">
-Amérique du Nord
-</option>
-
-<option value="Amérique du Sud">
-Amérique du Sud
-</option>
-
-<option value="Antarctique">
-Antarctique
-</option>
-
-<option value="Asie">
-Asie
-</option>
-
-<option value="Europe">
-Europe
-</option>
-
-<option value="Océanie">
-Océanie
-</option>
+<option value="">Tous les continents</option>
+<option value="Afrique">Afrique</option>
+<option value="Amérique du Nord">Amérique du Nord</option>
+<option value="Amérique du Sud">Amérique du Sud</option>
+<option value="Antarctique">Antarctique</option>
+<option value="Asie">Asie</option>
+<option value="Europe">Europe</option>
+<option value="Océanie">Océanie</option>
 
 </select>
 
 </div>
 
-<!-- CATEGORIES -->
+<!-- PAYS -->
+
+<div class="champ">
+
+<label for="pays">
+Pays
+</label>
+
+<select id="pays">
+<option value="">Tous les pays</option>
+</select>
+
+</div>
+
+<!-- CATEGORIE -->
 
 <div class="champ">
 
 <label for="categorie">
-Catégorie
+Catégorie animale
 </label>
 
 <select id="categorie">
@@ -465,7 +553,49 @@ Catégorie
 
 </div>
 
-<!-- STATUTS -->
+<!-- ORDRE -->
+
+<div class="champ">
+
+<label for="ordre">
+Ordre scientifique
+</label>
+
+<select id="ordre">
+<option value="">Tous les ordres</option>
+</select>
+
+</div>
+
+<!-- FAMILLE -->
+
+<div class="champ">
+
+<label for="famille">
+Famille scientifique
+</label>
+
+<select id="famille">
+<option value="">Toutes les familles</option>
+</select>
+
+</div>
+
+<!-- ALIMENTATION -->
+
+<div class="champ">
+
+<label for="regime">
+Régime alimentaire
+</label>
+
+<select id="regime">
+<option value="">Tous les régimes</option>
+</select>
+
+</div>
+
+<!-- STATUT -->
 
 <div class="champ">
 
@@ -479,6 +609,32 @@ Statut de conservation
 
 </div>
 
+<!-- TRI -->
+
+<div class="champ">
+
+<label for="tri">
+Classement
+</label>
+
+<select id="tri">
+
+<option value="az">
+Nom français : A à Z
+</option>
+
+<option value="za">
+Nom français : Z à A
+</option>
+
+<option value="scientifique">
+Nom scientifique : A à Z
+</option>
+
+</select>
+
+</div>
+
 </div>
 
 <div class="actions">
@@ -488,7 +644,7 @@ type="button"
 class="bouton"
 id="reinitialiser">
 
-Réinitialiser les filtres
+🔄 Réinitialiser les filtres
 
 </button>
 
@@ -521,15 +677,25 @@ aria-live="polite">
 
 <footer>
 
-<strong>ARCHE TERRA</strong>
+<h2 class="signature-logo">
+✦ ARCHE TERRA ✦
+</h2>
 
-<p>
+<p class="signature-devise">
 Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
 
-<p>
-Encyclopédie mondiale des espèces animales menacées
+<p class="signature-introduction">
+Une création de
+</p>
+
+<p class="signature-createur">
+BOBAN PAVLOVIC
+</p>
+
+<p class="signature-copyright">
+© 2027 ARCHE TERRA
 </p>
 
 </footer>
@@ -549,53 +715,37 @@ aria-label="Retour en haut de la page">
 
 /*
   ARCHE TERRA
-  Catalogue mondial automatique
+  Catalogue mondial scientifique
 
-  Registres :
+  Chargement automatique :
   especes.json
   fiches.json
 
-  Tous les continents sont disponibles.
-  Les espèces sont chargées automatiquement.
+  Filtres avancés et tri.
 */
 
-const grille = document.getElementById(
-  "grilleAnimaux"
-);
+const grille = document.getElementById("grilleAnimaux");
+const compteur = document.getElementById("compteur");
+const message = document.getElementById("message");
 
-const compteur = document.getElementById(
-  "compteur"
-);
+const champs = {
 
-const message = document.getElementById(
-  "message"
-);
+  recherche: document.getElementById("recherche"),
+  continent: document.getElementById("continent"),
+  pays: document.getElementById("pays"),
+  categorie: document.getElementById("categorie"),
+  ordre: document.getElementById("ordre"),
+  famille: document.getElementById("famille"),
+  regime: document.getElementById("regime"),
+  statut: document.getElementById("statut"),
+  tri: document.getElementById("tri")
 
-const recherche = document.getElementById(
-  "recherche"
-);
+};
 
-const filtreContinent = document.getElementById(
-  "continent"
-);
-
-const filtreCategorie = document.getElementById(
-  "categorie"
-);
-
-const filtreStatut = document.getElementById(
-  "statut"
-);
-
-const boutonReinitialiser = document.getElementById(
-  "reinitialiser"
-);
+const boutonReinitialiser =
+  document.getElementById("reinitialiser");
 
 let toutesLesEspeces = [];
-
-/*
-  PHOTOGRAPHIES DE SECOURS
-*/
 
 const photosSecours = {
 
@@ -609,10 +759,7 @@ const photosSecours = {
 
 function texte(valeur, defaut = "") {
 
-  if (
-    valeur === undefined ||
-    valeur === null
-  ) {
+  if (valeur === null || valeur === undefined) {
     return defaut;
   }
 
@@ -697,8 +844,8 @@ async function chargerJSON(chemin) {
   if (!Array.isArray(donnees)) {
 
     throw new Error(
-      "Le fichier " + chemin +
-      " doit contenir une liste d'espèces."
+      "Le fichier doit contenir une liste : " +
+      chemin
     );
 
   }
@@ -713,19 +860,19 @@ function preparerAnimal(animal, source) {
     ...animal
   };
 
-  const lienAncien = texte(
+  const lien = texte(
     animal.fiche || animal.lienFiche
   );
 
-  if (lienAncien) {
+  if (lien) {
 
-    resultat.lienFiche = lienAncien;
+    resultat.lienFiche = lien;
 
-  } else if (source === "fiches") {
+  } else if (source === "fiches" && animal.id) {
 
     resultat.lienFiche =
       "fiche.html?id=" +
-      encodeURIComponent(texte(animal.id));
+      encodeURIComponent(animal.id);
 
   } else {
 
@@ -801,13 +948,54 @@ function fusionnerRegistres(anciens, fiches) {
 
 }
 
+/*
+  Certains champs, comme pays,
+  peuvent contenir plusieurs valeurs
+  séparées par des virgules ou "et".
+*/
+
+function valeursMultiples(valeur) {
+
+  if (Array.isArray(valeur)) {
+
+    return valeur
+      .map(function(v) {
+        return texte(v);
+      })
+      .filter(Boolean);
+
+  }
+
+  return texte(valeur)
+    .split(/\s*,\s*|\s+et\s+/i)
+    .map(function(v) {
+      return v.trim();
+    })
+    .filter(Boolean);
+
+}
+
+function valeursDuChamp(animal, nom) {
+
+  if (nom === "pays" || nom === "continent") {
+
+    return valeursMultiples(animal[nom]);
+
+  }
+
+  return texte(animal[nom])
+    ? [texte(animal[nom])]
+    : [];
+
+}
+
 function remplirSelect(selecteur, valeurs) {
 
   const options = Array.from(
     new Set(
       valeurs
-        .map(function(valeur) {
-          return texte(valeur);
+        .map(function(v) {
+          return texte(v);
         })
         .filter(Boolean)
     )
@@ -821,9 +1009,7 @@ function remplirSelect(selecteur, valeurs) {
 
   options.forEach(function(valeur) {
 
-    const option = document.createElement(
-      "option"
-    );
+    const option = document.createElement("option");
 
     option.value = valeur;
     option.textContent = valeur;
@@ -836,27 +1022,26 @@ function remplirSelect(selecteur, valeurs) {
 
 function initialiserFiltres() {
 
-  /*
-    Le filtre des continents est déjà
-    rempli dans le HTML.
+  const filtresAutomatiques = [
+    "pays",
+    "categorie",
+    "ordre",
+    "famille",
+    "regime",
+    "statut"
+  ];
 
-    Nous remplissons automatiquement
-    les catégories et les statuts.
-  */
+  filtresAutomatiques.forEach(function(nom) {
 
-  remplirSelect(
-    filtreCategorie,
-    toutesLesEspeces.map(function(animal) {
-      return animal.categorie;
-    })
-  );
+    const valeurs = toutesLesEspeces.flatMap(
+      function(animal) {
+        return valeursDuChamp(animal, nom);
+      }
+    );
 
-  remplirSelect(
-    filtreStatut,
-    toutesLesEspeces.map(function(animal) {
-      return animal.statut;
-    })
-  );
+    remplirSelect(champs[nom], valeurs);
+
+  });
 
 }
 
@@ -880,12 +1065,12 @@ function ajouterDetail(parent, etiquette, valeur) {
 
   const ligne = creerElement("p");
 
-  const titre = creerElement(
-    "strong",
-    etiquette + " "
+  ligne.appendChild(
+    creerElement(
+      "strong",
+      etiquette + " "
+    )
   );
-
-  ligne.appendChild(titre);
 
   ligne.appendChild(
     document.createTextNode(
@@ -909,13 +1094,12 @@ function creerCarte(animal) {
     animal.lienFiche
   );
 
-  const photoSecours = lienValide(
+  const secours = lienValide(
     photosSecours[texte(animal.id)]
   );
 
-  const imageURL = lienValide(
-    animal.image
-  ) || photoSecours;
+  const imageURL =
+    lienValide(animal.image) || secours;
 
   let zonePhoto;
 
@@ -934,22 +1118,22 @@ function creerCarte(animal) {
     image.onerror = function() {
 
       if (
-        photoSecours &&
-        image.src !== photoSecours
+        secours &&
+        image.src !== secours
       ) {
 
-        image.src = photoSecours;
+        image.src = secours;
         return;
 
       }
 
-      const remplacement = creerElement(
-        "div",
-        "Photographie indisponible",
-        "photo-absente"
+      image.replaceWith(
+        creerElement(
+          "div",
+          "Photographie indisponible",
+          "photo-absente"
+        )
       );
-
-      image.replaceWith(remplacement);
 
     };
 
@@ -1032,6 +1216,12 @@ function creerCarte(animal) {
     animal.taille
   );
 
+  ajouterDetail(
+    details,
+    "🍃 Régime :",
+    animal.regime
+  );
+
   details.appendChild(
     creerElement(
       "p",
@@ -1086,17 +1276,37 @@ function creerCarte(animal) {
 
 }
 
+function correspondFiltre(animal, nom, choix) {
+
+  if (!choix) {
+    return true;
+  }
+
+  const valeurs = valeursDuChamp(animal, nom);
+
+  return valeurs.some(function(valeur) {
+
+    return normaliser(valeur) === normaliser(choix);
+
+  });
+
+}
+
 function filtrerEspeces() {
 
   const terme = normaliser(
-    recherche.value
+    champs.recherche.value
   );
 
-  const continent = filtreContinent.value;
-
-  const categorie = filtreCategorie.value;
-
-  const statut = filtreStatut.value;
+  const filtres = [
+    "continent",
+    "pays",
+    "categorie",
+    "ordre",
+    "famille",
+    "regime",
+    "statut"
+  ];
 
   return toutesLesEspeces.filter(
     function(animal) {
@@ -1106,38 +1316,65 @@ function filtrerEspeces() {
           animal.nom,
           animal.scientifique,
           animal.pays,
-          animal.region
+          animal.region,
+          animal.famille,
+          animal.ordre
         ].map(function(valeur) {
           return texte(valeur);
         }).join(" ")
       );
 
-      const correspondRecherche =
-        !terme ||
-        rechercheTexte.includes(terme);
+      if (
+        terme &&
+        !rechercheTexte.includes(terme)
+      ) {
+        return false;
+      }
 
-      const correspondContinent =
-        !continent ||
-        normaliser(animal.continent) ===
-        normaliser(continent);
+      return filtres.every(function(nom) {
 
-      const correspondCategorie =
-        !categorie ||
-        texte(animal.categorie) === categorie;
+        return correspondFiltre(
+          animal,
+          nom,
+          champs[nom].value
+        );
 
-      const correspondStatut =
-        !statut ||
-        texte(animal.statut) === statut;
-
-      return (
-        correspondRecherche &&
-        correspondContinent &&
-        correspondCategorie &&
-        correspondStatut
-      );
+      });
 
     }
   );
+
+}
+
+function trierEspeces(animaux) {
+
+  const mode = champs.tri.value;
+
+  const resultat = [...animaux];
+
+  resultat.sort(function(a, b) {
+
+    if (mode === "scientifique") {
+
+      return texte(a.scientifique).localeCompare(
+        texte(b.scientifique),
+        "fr"
+      );
+
+    }
+
+    const comparaison = texte(a.nom).localeCompare(
+      texte(b.nom),
+      "fr"
+    );
+
+    return mode === "za"
+      ? -comparaison
+      : comparaison;
+
+  });
+
+  return resultat;
 
 }
 
@@ -1160,30 +1397,41 @@ function afficherMessageVide() {
 
   let explication;
 
+  const continent = champs.continent.value;
+
+  const autresFiltresActifs = [
+    "recherche",
+    "pays",
+    "categorie",
+    "ordre",
+    "famille",
+    "regime",
+    "statut"
+  ].some(function(nom) {
+
+    return Boolean(champs[nom].value);
+
+  });
+
   if (toutesLesEspeces.length === 0) {
 
     explication =
       "Aucune espèce n'est encore enregistrée " +
       "dans notre catalogue mondial.";
 
-  } else if (
-    filtreContinent.value &&
-    !recherche.value &&
-    !filtreCategorie.value &&
-    !filtreStatut.value
-  ) {
+  } else if (continent && !autresFiltresActifs) {
 
     explication =
       "Aucune espèce du continent " +
-      filtreContinent.value +
+      continent +
       " n'est actuellement enregistrée " +
       "dans notre encyclopédie.";
 
   } else {
 
     explication =
-      "Aucune espèce ne correspond " +
-      "à votre recherche ou aux filtres sélectionnés.";
+      "Aucune espèce ne correspond à votre recherche " +
+      "ou aux filtres sélectionnés.";
 
   }
 
@@ -1194,8 +1442,8 @@ function afficherMessageVide() {
   boite.appendChild(
     creerElement(
       "p",
-      "Essayez un autre nom, un autre continent " +
-      "ou réinitialisez les filtres."
+      "Essayez d'autres critères ou affichez " +
+      "de nouveau toutes les espèces."
     )
   );
 
@@ -1220,7 +1468,9 @@ function afficherMessageVide() {
 
 function afficherCatalogue() {
 
-  const resultats = filtrerEspeces();
+  const resultats = trierEspeces(
+    filtrerEspeces()
+  );
 
   grille.replaceChildren();
 
@@ -1253,13 +1503,23 @@ function afficherCatalogue() {
 
 function reinitialiserFiltres() {
 
-  recherche.value = "";
+  champs.recherche.value = "";
 
-  filtreContinent.value = "";
+  [
+    "continent",
+    "pays",
+    "categorie",
+    "ordre",
+    "famille",
+    "regime",
+    "statut"
+  ].forEach(function(nom) {
 
-  filtreCategorie.value = "";
+    champs[nom].value = "";
 
-  filtreStatut.value = "";
+  });
+
+  champs.tri.value = "az";
 
   afficherCatalogue();
 
@@ -1308,15 +1568,6 @@ async function initialiserCatalogue() {
     fiches
   );
 
-  toutesLesEspeces.sort(function(a, b) {
-
-    return texte(a.nom).localeCompare(
-      texte(b.nom),
-      "fr"
-    );
-
-  });
-
   initialiserFiltres();
 
   afficherCatalogue();
@@ -1344,25 +1595,28 @@ async function initialiserCatalogue() {
 
 }
 
-recherche.addEventListener(
+champs.recherche.addEventListener(
   "input",
   afficherCatalogue
 );
 
-filtreContinent.addEventListener(
-  "change",
-  afficherCatalogue
-);
+[
+  "continent",
+  "pays",
+  "categorie",
+  "ordre",
+  "famille",
+  "regime",
+  "statut",
+  "tri"
+].forEach(function(nom) {
 
-filtreCategorie.addEventListener(
-  "change",
-  afficherCatalogue
-);
+  champs[nom].addEventListener(
+    "change",
+    afficherCatalogue
+  );
 
-filtreStatut.addEventListener(
-  "change",
-  afficherCatalogue
-);
+});
 
 boutonReinitialiser.addEventListener(
   "click",

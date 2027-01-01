@@ -2,487 +2,717 @@
 <html lang="fr">
 
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport"
-        content="width=device-width, initial-scale=1.0">
 
-  <meta name="description"
-        content="ARCHE TERRA, portail mondial consacré aux espèces animales menacées.">
+<meta charset="UTF-8">
 
-  <title>ARCHE TERRA | Le vivant en héritage</title>
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
 
-  <style>
+<meta name="description"
+content="ARCHE TERRA, encyclopédie mondiale consacrée aux espèces animales menacées d'extinction.">
 
-    * {
-      box-sizing: border-box;
-    }
+<title>ARCHE TERRA | Le vivant est notre héritage</title>
 
-    html {
-      scroll-behavior: smooth;
-    }
+<style>
 
-    body {
-      margin: 0;
-      font-family: Arial, sans-serif;
-      background: #071b16;
-      color: #f5f5ee;
-      line-height: 1.7;
-    }
-
-    header {
-      background: #0b2920;
-      padding: 22px;
-      text-align: center;
-      border-bottom: 2px solid #c9a75c;
-    }
-
-    .logo {
-      color: #e5c77c;
-      font-size: 30px;
-      font-weight: bold;
-      letter-spacing: 3px;
-    }
-
-    .devise {
-      color: #d3e0d6;
-      font-style: italic;
-    }
-
-    nav {
-      margin-top: 20px;
-    }
-
-    nav a {
-      color: white;
-      text-decoration: none;
-      margin: 10px;
-      display: inline-block;
-    }
-
-    nav a:hover {
-      color: #e5c77c;
-    }
-
-    .hero {
-      min-height: 430px;
-      padding: 100px 20px;
-      text-align: center;
-      background:
-        linear-gradient(
-          135deg,
-          #123d2d,
-          #071b16
-        );
-    }
-
-    .hero h1 {
-      font-size: clamp(32px, 6vw, 58px);
-      color: #e5c77c;
-      margin-bottom: 20px;
-    }
-
-    .hero p {
-      max-width: 750px;
-      margin: 0 auto 30px;
-      font-size: 19px;
-    }
-
-    .bouton {
-      display: inline-block;
-      background: #c9a75c;
-      color: #071b16;
-      padding: 14px 28px;
-      border-radius: 8px;
-      text-decoration: none;
-      font-weight: bold;
-    }
-
-    .bouton:hover {
-      background: #f0d795;
-    }
-
-    section {
-      padding: 65px 20px;
-      max-width: 1150px;
-      margin: auto;
-    }
-
-    h2 {
-      color: #e5c77c;
-      text-align: center;
-      font-size: 32px;
-    }
-
-    .introduction {
-      text-align: center;
-      max-width: 850px;
-      margin: auto;
-    }
-
-    .recherche {
-      text-align: center;
-      margin-top: 35px;
-    }
-
-    input {
-      width: min(100%, 500px);
-      padding: 16px;
-      border-radius: 8px;
-      border: 2px solid #c9a75c;
-      font-size: 16px;
-    }
-
-    .grille {
-      display: grid;
-      grid-template-columns:
-        repeat(auto-fit, minmax(240px, 1fr));
-      gap: 25px;
-      margin-top: 40px;
-    }
-
-    .carte {
-      background: #123629;
-      border: 1px solid #426c54;
-      border-radius: 14px;
-      padding: 30px;
-      text-align: center;
-    }
-
-    .carte h3 {
-      color: #e5c77c;
-    }
-
-    .icone {
-      font-size: 55px;
-    }
-
-    .message {
-      text-align: center;
-      color: #c5d8ca;
-    }
-
-    footer {
-      background: #04110d;
-      text-align: center;
-      padding: 35px 20px;
-      border-top: 1px solid #c9a75c;
-    }
-
-    footer strong {
-      color: #e5c77c;
-    }
-
-    @media (max-width: 600px) {
-      .hero {
-        padding: 65px 20px;
-      }
-
-      section {
-        padding: 45px 18px;
-      }
-    }
-.lien-animal {
-  display: block;
-  color: #f5f5ee;
-  text-decoration: none;
-  transition: transform 0.2s ease;
+* {
+  box-sizing: border-box;
 }
 
-.lien-animal:hover {
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  background: #071b16;
+  color: #f5f5ee;
+  font-family: Arial, sans-serif;
+  line-height: 1.7;
+}
+
+/* EN-TETE */
+
+header {
+  background: #0b2920;
+  padding: 25px 20px;
+  text-align: center;
+  border-bottom: 2px solid #c9a75c;
+}
+
+.logo {
+  color: #e5c77c;
+  font-size: clamp(26px, 5vw, 36px);
+  font-weight: bold;
+  letter-spacing: 3px;
+}
+
+.devise {
+  color: #d3e0d6;
+  font-style: italic;
+  margin-top: 10px;
+}
+
+nav {
+  margin-top: 20px;
+}
+
+nav a {
+  display: inline-block;
+  margin: 8px 12px;
+  color: white;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #e5c77c;
+}
+
+/* GRANDE PRESENTATION */
+
+.hero {
+  text-align: center;
+  padding: 100px 20px;
+  background: linear-gradient(
+    135deg,
+    #164531,
+    #071b16
+  );
+}
+
+.hero h1 {
+  color: #e5c77c;
+  font-size: clamp(34px, 6vw, 60px);
+  margin-bottom: 25px;
+}
+
+.hero p {
+  max-width: 780px;
+  margin: 0 auto 35px;
+  font-size: 19px;
+}
+
+/* BOUTONS */
+
+.bouton {
+  display: inline-block;
+  background: #c9a75c;
+  color: #071b16;
+  padding: 14px 24px;
+  border-radius: 9px;
+  text-decoration: none;
+  font-weight: bold;
+  transition: background 0.2s ease;
+}
+
+.bouton:hover {
+  background: #f0d795;
+}
+
+.bouton:focus-visible,
+.retour-haut:focus-visible,
+nav a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+/* SECTIONS */
+
+section {
+  max-width: 1200px;
+  margin: auto;
+  padding: 65px 20px;
+}
+
+h2 {
+  color: #e5c77c;
+  text-align: center;
+  font-size: clamp(28px, 4vw, 36px);
+}
+
+.introduction {
+  text-align: center;
+  max-width: 850px;
+  margin: 20px auto 35px;
+}
+
+/* CATALOGUE AUTOMATIQUE */
+
+.compteur {
+  text-align: center;
+  color: #e5c77c;
+  font-size: 19px;
+  margin: 30px 0;
+}
+
+.grille {
+  display: grid;
+  grid-template-columns:
+    repeat(auto-fit, minmax(250px, 1fr));
+  gap: 25px;
+  margin-top: 35px;
+}
+
+.carte {
+  background: #123629;
+  border: 1px solid #426c54;
+  border-radius: 15px;
+  overflow: hidden;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
+}
+
+.carte:hover {
   transform: translateY(-5px);
   border-color: #e5c77c;
 }
 
-.lien-animal:focus-visible {
-  outline: 3px solid #e5c77c;
+.carte img {
+  display: block;
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
 }
 
-.carte[hidden] {
-  display: none;
+.contenu-carte {
+  padding: 22px;
 }
-  </style>
-</head>
 
-<body>
-
-  <header>
-
-    <div class="logo">
-      🐾 ARCHE TERRA
-    </div>
-
-    <div class="devise">
-      Préserver la mémoire du vivant,
-      protéger son avenir.
-    </div>
-
-    <nav>
-      <a href="#accueil">Accueil</a>
-      <a href="#mission">Notre mission</a>
-      <a href="#catalogue">Catalogue</a>
-    </nav>
-
-  </header>
-
-  <main>
-
-    <div class="hero" id="accueil">
-
-      <h1>
-        Le vivant est notre héritage
-      </h1>
-
-      <p>
-        Bienvenue sur ARCHE TERRA,
-        un portail dédié à la découverte,
-        à la connaissance et à la protection
-        des espèces animales menacées
-        de disparition sur notre planète.
-      </p>
-
-     <a href="catalogue.html" class="bouton">
-       🌍 Explorer le catalogue mondial
-     </a> 
-
-    </div>
-
-    <section id="mission">
-
-      <h2>🌍 Notre mission</h2>
-
-      <p class="introduction">
-        Chaque espèce possède une histoire,
-        un habitat, un rôle dans la nature
-        et une place irremplaçable
-        dans l'équilibre du vivant.
-
-        ARCHE TERRA a pour ambition
-        de réunir les connaissances
-        scientifiques sur les animaux
-        menacés et de les rendre
-        accessibles au plus grand nombre.
-      </p>
-
-    </section>
-
-    <section id="catalogue">
-
-      <h2>🐾 Le catalogue du vivant</h2>
-
-      <p class="introduction">
-        Découvrez prochainement les espèces
-        animales menacées, leurs habitats,
-        leur alimentation, leur reproduction
-        et les dangers qui pèsent sur elles.
-      </p>
-
-      <div class="recherche">
-
-        <label for="rechercheAnimal">
-          Rechercher une catégorie :
-        </label>
-
-        <br><br>
-
-        <input
-          type="search"
-          id="rechercheAnimal"
-          placeholder="Exemple : mammifères"
-        >
-
-      </div>
-
-      <div class="grille" id="grilleAnimaux">
-<a href="tigre-sumatra.html"
-   class="carte lien-animal"
-   data-nom="tigre sumatra mammifères">
-
-  <img
-    src="https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg"
-    alt="Tigre de Sumatra"
-    loading="lazy"
-    style="
-      width:100%;
-      height:200px;
-      object-fit:cover;
-      border-radius:10px;
-    "
-  >
-
-  <h3>🐅 Tigre de Sumatra</h3>
-
-  <p>
-    Panthera tigris sondaica
-  </p>
-
-  <p style="color:#ffaaaa">
-    🔴 En danger critique
-  </p>
-
-  <p>
-    🌍 Indonésie
-  </p>
-
-  <span class="bouton">
-    Découvrir sa fiche →
-  </span>
-
-</a>
-        <article class="carte"
-                 data-nom="mammifères">
-
-          <div class="icone">🐅</div>
-
-          <h3>Mammifères</h3>
-
-          <p>
-            Découvrez les mammifères
-            menacés de notre planète.
-          </p>
-
-        </article>
-
-        <article class="carte"
-                 data-nom="oiseaux">
-
-          <div class="icone">🦜</div>
-
-          <h3>Oiseaux</h3>
-
-          <p>
-            Explorez la diversité
-            des oiseaux en danger.
-          </p>
-
-        </article>
-
-        <article class="carte"
-                 data-nom="reptiles">
-
-          <div class="icone">🐢</div>
-
-          <h3>Reptiles</h3>
-
-          <p>
-            Découvrez les reptiles
-            et leurs milieux naturels.
-          </p>
-
-        </article>
-
-        <article class="carte"
-                 data-nom="espèces marines poissons">
-
-          <div class="icone">🐬</div>
-
-          <h3>Espèces marines</h3>
-
-          <p>
-            Explorez les animaux
-            menacés des océans.
-          </p>
-
-        </article>
-
-      </div>
-
-      <p class="message" id="messageRecherche"
-         aria-live="polite"></p>
-
-      <p class="message">
-        Les fiches scientifiques détaillées
-        seront ajoutées lors des prochaines étapes.
-      </p>
-
-    </section>
-
-  </main>
-
-  <footer>
-
-    <strong>ARCHE TERRA</strong>
-
-    <p>
-      Préserver la mémoire du vivant,
-      protéger son avenir.
-    </p>
-
-    <p>
-      © ARCHE TERRA | Projet de sensibilisation
-      à la biodiversité
-    </p>
-
-  </footer>
-
-  <script>
-
-    const recherche = document.getElementById(
-      "rechercheAnimal"
-    );
-
-    const cartes = document.querySelectorAll(
-      ".carte"
-    );
-
-    const message = document.getElementById(
-      "messageRecherche"
-    );
-
-    recherche.addEventListener("input", function() {
-
-      const texte = recherche.value
-        .toLowerCase()
-        .trim();
-
-      let visibles = 0;
-
-      cartes.forEach(function(carte) {
-
-        const nom = carte.dataset.nom;
-
-        const correspond = nom.includes(texte);
-
-        carte.hidden = !correspond;
-
-        if (correspond) {
-          visibles++;
-        }
-
-      });
-
-      message.textContent = visibles === 0
-        ? "Aucune catégorie trouvée."
-        : "";
-
-    });
-
-  </script>
-<a href="#"
-   class="retour-vers-haut"
-   aria-label="Retour en haut de la page">
-  ↑ Haut
-</a>
-
-<style>
-
-.retour-vers-haut {
+.contenu-carte h3 {
+  color: #e5c77c;
+  margin-top: 0;
+}
+
+.nom-scientifique {
+  color: #d3e0d6;
+  font-style: italic;
+}
+
+.statut {
+  color: #ffaaaa;
+  font-weight: bold;
+}
+
+.centre {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.message {
+  text-align: center;
+  color: #d3e0d6;
+}
+
+/* BANDEAU FINAL */
+
+.appel {
+  text-align: center;
+  background: #123629;
+  border-radius: 15px;
+  padding: 40px 25px;
+}
+
+.appel h2 {
+  margin-top: 0;
+}
+
+/* PIED DE PAGE */
+
+footer {
+  background: #04110d;
+  text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid #c9a75c;
+}
+
+footer strong {
+  color: #e5c77c;
+}
+
+/* RETOUR EN HAUT */
+
+.retour-haut {
   position: fixed;
-  bottom: 25px;
-  right: 25px;
+  right: 22px;
+  bottom: 22px;
   background: #e5c77c;
   color: #071b16;
-  padding: 14px;
-  border-radius: 12px;
+  padding: 13px;
+  border-radius: 10px;
   text-decoration: none;
   font-weight: bold;
-  box-shadow: 0 4px 15px #0008;
-  z-index: 1000;
+  box-shadow: 0 3px 12px #0008;
+  z-index: 100;
 }
 
-.retour-vers-haut:hover {
-  background: #ffffff;
+/* TELEPHONES */
+
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 65px 20px;
+  }
+
+  section {
+    padding: 45px 18px;
+  }
+
+  .hero p {
+    font-size: 17px;
+  }
+
 }
 
 </style>
+
+</head>
+
+<body id="haut">
+
+<header>
+
+<div class="logo">
+🐾 ARCHE TERRA
+</div>
+
+<p class="devise">
+Préserver la mémoire du vivant,
+protéger son avenir.
+</p>
+
+<nav>
+
+<a href="#accueil">Accueil</a>
+
+<a href="#mission">Notre mission</a>
+
+<a href="#especes">Nos espèces</a>
+
+<a href="catalogue.html">Catalogue mondial</a>
+
+</nav>
+
+</header>
+
+<main>
+
+<!-- ACCUEIL -->
+
+<div class="hero" id="accueil">
+
+<h1>
+Le vivant est notre héritage
+</h1>
+
+<p>
+Bienvenue sur ARCHE TERRA,
+un portail mondial consacré
+à la découverte, à la connaissance
+et à la protection des espèces
+animales menacées de disparition
+sur notre planète.
+</p>
+
+<a href="catalogue.html" class="bouton">
+🌍 Explorer le catalogue mondial
+</a>
+
+</div>
+
+<!-- NOTRE MISSION -->
+
+<section id="mission">
+
+<h2>🌿 Notre mission</h2>
+
+<p class="introduction">
+
+Chaque espèce possède une histoire,
+un habitat, un rôle dans la nature
+et une place irremplaçable
+dans l'équilibre du vivant.
+
+<br><br>
+
+ARCHE TERRA a pour ambition
+de réunir les connaissances
+scientifiques sur les animaux
+menacés et de les rendre
+accessibles au plus grand nombre.
+
+<br><br>
+
+Notre objectif est de sensibiliser
+les visiteurs à la richesse
+de la biodiversité et à
+l'importance de sa protection.
+
+</p>
+
+</section>
+
+<!-- ESPECES AUTOMATIQUES -->
+
+<section id="especes">
+
+<h2>🐾 Découvrez nos espèces</h2>
+
+<p class="introduction">
+
+Partez à la rencontre des animaux
+présents dans notre encyclopédie.
+
+<br><br>
+
+Découvrez une sélection de six espèces
+parmi celles enregistrées
+dans notre catalogue mondial.
+
+<br><br>
+
+Cliquez sur leur photographie
+ou sur le bouton
+« Découvrir sa fiche »
+pour explorer leur histoire.
+
+</p>
+
+<p
+class="compteur"
+id="compteur"
+aria-live="polite">
+
+Chargement des espèces...
+
+</p>
+
+<div
+class="grille"
+id="grilleAnimaux">
+</div>
+
+<p
+class="message"
+id="message"
+aria-live="polite">
+</p>
+
+<div class="centre">
+
+<a href="catalogue.html" class="bouton">
+🔎 Voir toutes les espèces
+</a>
+
+</div>
+
+</section>
+
+<!-- APPEL A LA DECOUVERTE -->
+
+<section>
+
+<div class="appel">
+
+<h2>🌍 Chaque espèce compte</h2>
+
+<p>
+
+Derrière chaque animal menacé
+se cache une histoire unique.
+
+<br><br>
+
+Découvrir ces espèces,
+comprendre leurs besoins
+et connaître les dangers
+qui les menacent constitue
+une première étape
+vers leur protection.
+
+</p>
+
+<a href="catalogue.html" class="bouton">
+🐾 Explorer le monde animal
+</a>
+
+</div>
+
+</section>
+
+</main>
+
+<!-- PIED DE PAGE -->
+
+<footer>
+
+<strong>ARCHE TERRA</strong>
+
+<p>
+Préserver la mémoire du vivant,
+protéger son avenir.
+</p>
+
+<p>
+© ARCHE TERRA
+</p>
+
+<p>
+Encyclopédie mondiale
+des espèces animales menacées
+</p>
+
+</footer>
+
+<!-- BOUTON RETOUR EN HAUT -->
+
+<a
+href="#haut"
+class="retour-haut"
+aria-label="Retour en haut de la page">
+
+↑ Haut
+
+</a>
+
+<!-- CHARGEMENT AUTOMATIQUE -->
+
+<script>
+
+const grille = document.getElementById(
+  "grilleAnimaux"
+);
+
+const compteur = document.getElementById(
+  "compteur"
+);
+
+const message = document.getElementById(
+  "message"
+);
+
+async function chargerJSON(nomFichier) {
+
+  const reponse = await fetch(nomFichier);
+
+  if (!reponse.ok) {
+    throw new Error(
+      "Impossible de charger " + nomFichier
+    );
+  }
+
+  const donnees = await reponse.json();
+
+  if (!Array.isArray(donnees)) {
+    throw new Error(
+      "Format incorrect dans " + nomFichier
+    );
+  }
+
+  return donnees;
+
+}
+
+function creerCarte(animal) {
+
+  const carte = document.createElement("article");
+
+  carte.className = "carte";
+
+  const lienImage = document.createElement("a");
+
+  lienImage.href = animal.lienFiche;
+
+  lienImage.setAttribute(
+    "aria-label",
+    "Découvrir la fiche de " + animal.nom
+  );
+
+  const image = document.createElement("img");
+
+  image.src = animal.image;
+
+  image.alt = "Photographie de " + animal.nom;
+
+  image.loading = "lazy";
+
+  lienImage.appendChild(image);
+
+  const contenu = document.createElement("div");
+
+  contenu.className = "contenu-carte";
+
+  const titre = document.createElement("h3");
+
+  titre.textContent = animal.nom;
+
+  const scientifique = document.createElement("p");
+
+  scientifique.className = "nom-scientifique";
+
+  scientifique.textContent = animal.scientifique;
+
+  const pays = document.createElement("p");
+
+  pays.textContent = "🌍 " + animal.pays;
+
+  const statut = document.createElement("p");
+
+  statut.className = "statut";
+
+  statut.textContent = "🔴 " + animal.statut;
+
+  const bouton = document.createElement("a");
+
+  bouton.className = "bouton";
+
+  bouton.href = animal.lienFiche;
+
+  bouton.textContent = "Découvrir sa fiche →";
+
+  contenu.append(
+    titre,
+    scientifique,
+    pays,
+    statut,
+    bouton
+  );
+
+  carte.append(
+    lienImage,
+    contenu
+  );
+
+  grille.appendChild(carte);
+
+}
+
+async function afficherEspeces() {
+
+  const resultats = await Promise.allSettled([
+
+    chargerJSON("especes.json"),
+
+    chargerJSON("fiches.json")
+
+  ]);
+
+  const registre =
+    resultats[0].status === "fulfilled"
+      ? resultats[0].value
+      : [];
+
+  const fiches =
+    resultats[1].status === "fulfilled"
+      ? resultats[1].value
+      : [];
+
+  if (
+    resultats.every(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
+
+    compteur.textContent =
+      "Espèces indisponibles";
+
+    message.textContent =
+      "Impossible de charger les données.";
+
+    return;
+
+  }
+
+  const uniques = new Map();
+
+  registre.forEach(function(animal) {
+
+    if (!animal.id || !animal.fiche) {
+      return;
+    }
+
+    uniques.set(animal.id, {
+
+      ...animal,
+
+      lienFiche: animal.fiche
+
+    });
+
+  });
+
+  fiches.forEach(function(animal) {
+
+    if (!animal.id) {
+      return;
+    }
+
+    if (!uniques.has(animal.id)) {
+
+      uniques.set(animal.id, {
+
+        ...animal,
+
+        lienFiche:
+          "fiche.html?id=" +
+          encodeURIComponent(animal.id)
+
+      });
+
+    }
+
+  });
+
+  const animaux = Array.from(
+    uniques.values()
+  );
+
+  /*
+    Les dernières entrées du registre
+    sont affichées en premier.
+
+    Pour une véritable chronologie,
+    nous ajouterons plus tard
+    une date de publication.
+  */
+
+  const selection = animaux
+    .reverse()
+    .slice(0, 6);
+
+  grille.replaceChildren();
+
+  selection.forEach(function(animal) {
+
+    creerCarte(animal);
+
+  });
+
+  compteur.textContent =
+    selection.length +
+    " espèce(s) à découvrir";
+
+  if (selection.length === 0) {
+
+    message.textContent =
+      "Aucune espèce disponible pour le moment.";
+
+  } else if (
+    resultats.some(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
+
+    message.textContent =
+      "Une partie des données n'a pas pu être chargée.";
+
+  }
+
+}
+
+afficherEspeces();
+
+</script>
+
 </body>
 </html>

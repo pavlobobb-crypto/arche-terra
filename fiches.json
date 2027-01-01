@@ -1,0 +1,104 @@
+[
+  {
+    "id": "orang-outan-sumatra",
+    "nom": "Orang-outan de Sumatra",
+    "scientifique": "Pongo abelii",
+    "statut": "En danger critique",
+    "categorie": "Mammifères",
+    "ordre": "Primates",
+    "famille": "Hominidae",
+    "continent": "Asie",
+    "pays": "Indonésie",
+    "region": "Nord de Sumatra, notamment Aceh et Sumatra du Nord",
+    "habitat": "Forêts tropicales humides, forêts marécageuses et canopée forestière.",
+    "description": "Grand primate arboricole au pelage roux, aux bras puissants et aux mains préhensiles. Il passe presque toute sa vie dans les arbres.",
+    "alimentation": "Principalement des fruits, notamment des figues. Il consomme également des feuilles, des insectes et d'autres ressources végétales.",
+    "comportement": "Les mâles adultes sont généralement solitaires. Les femelles vivent accompagnées de leurs jeunes. L'espèce construit des nids dans les arbres.",
+    "reproduction": "La femelle donne généralement naissance à un seul petit. Les naissances sont espacées d'environ huit à neuf ans. Le jeune reste longtemps dépendant de sa mère.",
+    "population": "Le WWF présente une estimation d'environ 13 846 individus. Cette estimation ne constitue pas un recensement réalisé en 2027.",
+    "menaces": "Déforestation, fragmentation de l'habitat, exploitation forestière, chasse et capture illégale.",
+    "conservation": "Protection des forêts, lutte contre le trafic d'animaux, surveillance des populations et restauration des corridors forestiers.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orang_utan_Sumatra_Pongo_abelii.jpg",
+    "credit": "Miljuner, Wikimedia Commons, CC BY-SA 4.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg",
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-0.5%2C101.5%2C6.5&layer=mapnik",
+    "sources": [
+      {
+        "nom": "WWF : Orang-outan de Sumatra",
+        "url": "https://www.worldwildlife.org/species/orangutan/sumatran-orangutan/"
+      },
+      {
+        "nom": "Animal Diversity Web : Pongo abelii",
+        "url": "https://animaldiversity.org/accounts/Pongo_abelii/"
+      }
+    ]
+  },
+  {
+    "id": "orang-outan-borneo",
+    "nom": "Orang-outan de Bornéo",
+    "scientifique": "Pongo pygmaeus",
+    "statut": "En danger critique",
+    "categorie": "Mammifères",
+    "ordre": "Primates",
+    "famille": "Hominidae",
+    "continent": "Asie",
+    "pays": "Indonésie et Malaisie",
+    "region": "Île de Bornéo, notamment Kalimantan, Sabah et Sarawak",
+    "habitat": "Forêts tropicales de basse altitude, forêts marécageuses et forêts de montagne.",
+    "description": "Grand primate arboricole au pelage roux. Les mâles adultes peuvent développer de larges bourrelets sur les joues.",
+    "alimentation": "Principalement des fruits, complétés par des feuilles, des écorces, des graines et d'autres ressources végétales.",
+    "comportement": "Espèce principalement arboricole. Les individus adultes vivent souvent seuls, tandis que les femelles accompagnent leurs petits.",
+    "reproduction": "La femelle donne généralement naissance à un seul petit. La reproduction est lente et les jeunes restent longtemps auprès de leur mère.",
+    "population": "Le WWF présente une estimation d'environ 104 700 individus. Cette valeur est une estimation publiée, et non un comptage actuel.",
+    "menaces": "Déforestation, plantations agricoles, exploitation forestière, incendies, chasse et commerce illégal d'animaux.",
+    "conservation": "Protection des habitats, surveillance des populations, restauration forestière et lutte contre le trafic d'animaux.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bornean_orangutan_%28Pongo_pygmaeus%29%2C_Tanjung_Putting_National_Park_07.jpg",
+    "credit": "Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=108%2C-5%2C119.5%2C7.5&layer=mapnik",
+    "sources": [
+      {
+        "nom": "WWF : Orang-outan de Bornéo",
+        "url": "https://www.worldwildlife.org/species/orangutan/bornean-orangutan/"
+      },
+      {
+        "nom": "WWF Malaisie : Conservation de l'orang-outan",
+        "url": "https://www.wwf.org.my/sabahlandscapes/our_work/species/borneanorangutan/"
+      }
+    ]
+  },
+  {
+    "id": "rhinoceros-sumatra",
+    "nom": "Rhinocéros de Sumatra",
+    "scientifique": "Dicerorhinus sumatrensis",
+    "statut": "En danger critique",
+    "categorie": "Mammifères",
+    "ordre": "Perissodactyla",
+    "famille": "Rhinocerotidae",
+    "continent": "Asie",
+    "pays": "Indonésie",
+    "region": "Populations fragmentées à Sumatra et présence signalée dans le Kalimantan indonésien",
+    "habitat": "Forêts tropicales humides, forêts de basse altitude et régions forestières montagneuses.",
+    "description": "Le plus petit rhinocéros vivant. Il possède deux cornes et un pelage brun rougeâtre, particulièrement visible chez les jeunes.",
+    "alimentation": "Herbivore consommant des feuilles, des jeunes pousses, des rameaux et des fruits tombés au sol.",
+    "comportement": "Animal généralement solitaire. Il utilise des bains de boue et communique notamment par des vocalisations et des marques olfactives.",
+    "reproduction": "La femelle donne généralement naissance à un seul petit. La reproduction est particulièrement difficile lorsque les individus sont isolés.",
+    "population": "Les estimations récentes restent incertaines. Le WWF évoque environ 40 individus. Les méthodes et dates des estimations doivent être prises en compte.",
+    "menaces": "Braconnage, disparition des forêts, fragmentation des populations et difficultés de reproduction.",
+    "conservation": "Protection des habitats, lutte contre le braconnage, suivi scientifique et programmes spécialisés de reproduction.",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratu%2C_Menatap_Lensa.jpg",
+    "credit": "Digedrun, Wikimedia Commons, CC BY-SA 4.0",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg",
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-6.5%2C118%2C7.5&layer=mapnik",
+    "sources": [
+      {
+        "nom": "WWF : Rhinocéros de Sumatra",
+        "url": "https://www.worldwildlife.org/species/rhino/sumatran-rhino/"
+      },
+      {
+        "nom": "WWF Royaume-Uni : Rhinocéros asiatiques",
+        "url": "https://www.wwf.org.uk/learn/wildlife/asian-rhinos"
+      }
+    ]
+  }
+]

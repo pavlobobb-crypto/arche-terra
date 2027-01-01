@@ -482,9 +482,9 @@
     "genre": "Panthera",
     "statut": "Quasi menacé (NT)",
     "regime": "Carnivore",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et licence à vérifier.",
-    "photoSource": "https://commons.wikimedia.org/wiki/Category:Panthera_onca",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Panthera_onca.jpg",
+    "credit": "Lea Maimone, Wikimedia Commons, CC BY-SA 2.5.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Panthera_onca.jpg",
     "description": "Le jaguar est le plus grand félin des Amériques. Son pelage présente des rosettes sombres. Il est adapté à la chasse dans les forêts, les zones humides et d'autres milieux naturels.",
     "poids": "Environ 45 à 120 kg, avec des variations régionales.",
     "poidsMale": "Généralement plus élevé que celui des femelles.",
@@ -521,6 +521,10 @@
       {
         "nom": "WWF - Biodiversité terrestre au Pérou",
         "url": "https://www.wwf.org.pe/en/our_work_/wildlife/terrestrial_biodiversity_conservation_/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Panthera_onca.jpg"
       }
     ]
   },
@@ -535,9 +539,9 @@
     "genre": "Pteronura",
     "statut": "En danger (EN)",
     "regime": "Carnivore",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et licence à vérifier.",
-    "photoSource": "https://commons.wikimedia.org/wiki/Category:Pteronura_brasiliensis",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Giant_otters_(Pteronura_brasiliensis).jpg",
+    "credit": "Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg",
     "description": "La loutre géante est un grand mammifère semi-aquatique d'Amérique du Sud. Elle possède un corps allongé, des pattes palmées et une queue puissante.",
     "poids": "Environ 22 à 32 kg.",
     "poidsMale": "Généralement plus lourd que la femelle.",
@@ -570,6 +574,10 @@
       {
         "nom": "UICN - Pteronura brasiliensis",
         "url": "https://www.iucnredlist.org/species/18711/302977055"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Giant_otters_(Pteronura_brasiliensis).jpg"
       }
     ]
   },
@@ -584,9 +592,9 @@
     "genre": "Tremarctos",
     "statut": "Vulnérable (VU)",
     "regime": "Omnivore",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et licence à vérifier.",
-    "photoSource": "https://commons.wikimedia.org/wiki/Category:Tremarctos_ornatus",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Tremarctos_ornatus_25.jpg",
+    "credit": "Greg Hume, Wikimedia Commons, CC BY-SA 3.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Tremarctos_ornatus_25.jpg",
     "description": "L'ours à lunettes est le seul ours vivant naturellement en Amérique du Sud. Son pelage sombre présente souvent des marques claires autour des yeux et sur le museau.",
     "poids": "Environ 35 à 175 kg selon le sexe et l'individu.",
     "poidsMale": "Généralement nettement supérieur à celui des femelles.",
@@ -619,6 +627,10 @@
       {
         "nom": "WWF Pérou - Conservation de la biodiversité",
         "url": "https://www.wwf.org.pe/en/our_work_/wildlife/terrestrial_biodiversity_conservation_/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Tremarctos_ornatus_25.jpg"
       }
     ]
   },
@@ -633,9 +645,9 @@
     "genre": "Inia",
     "statut": "En danger (EN)",
     "regime": "Carnivore",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et licence à vérifier.",
-    "photoSource": "https://commons.wikimedia.org/wiki/Category:Inia_geoffrensis",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Boto-cor-de-rosa_(Inia_geoffrensis).jpg",
+    "credit": "Nortondefeis, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Boto-cor-de-rosa_(Inia_geoffrensis).jpg",
     "description": "Le dauphin rose de l'Amazone est un cétacé d'eau douce. Sa coloration varie du gris au rose selon les individus.",
     "poids": "Jusqu'à environ 185 kg chez de grands individus.",
     "poidsMale": "Généralement supérieur à celui des femelles.",
@@ -672,6 +684,10 @@
       {
         "nom": "WWF - Corridors écologiques de l'Amazone",
         "url": "https://www.worldwildlife.org/news/stories/protecting-the-amazons-critical-wildlife-corridors/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Boto-cor-de-rosa_(Inia_geoffrensis).jpg"
       }
     ]
   },
@@ -686,9 +702,9 @@
     "genre": "Vultur",
     "statut": "Vulnérable (VU)",
     "regime": "Charognard",
-    "image": "",
-    "credit": "Photographie authentique à sélectionner et licence à vérifier.",
-    "photoSource": "https://commons.wikimedia.org/wiki/Category:Vultur_gryphus",
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Andean_condor_(Vultur_gryphus)_male_in_flight_Torres_del_Paine_(cropped).jpg",
+    "credit": "Charles J. Sharp, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_in_flight_Torres_del_Paine_(cropped).jpg",
     "description": "Le condor des Andes est un très grand oiseau planeur au plumage principalement noir et doté d'une collerette blanche. Il utilise les courants ascendants pour parcourir de grandes distances.",
     "poids": "Environ 8 à 15 kg.",
     "poidsMale": "Généralement supérieur à celui des femelles.",
@@ -721,6 +737,10 @@
       {
         "nom": "UICN - Recherche Vultur gryphus",
         "url": "https://www.iucnredlist.org/search?query=Vultur%20gryphus&searchType=species"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Andean_condor_(Vultur_gryphus)_male_in_flight_Torres_del_Paine_(cropped).jpg"
       }
     ]
   }

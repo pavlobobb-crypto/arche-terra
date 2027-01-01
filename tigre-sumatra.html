@@ -2,13 +2,27 @@
 <html lang="fr">
 
 <head>
+
 <meta charset="UTF-8">
+
 <meta name="viewport"
 content="width=device-width, initial-scale=1.0">
+
+<meta name="description"
+content="Découvrez le tigre de Sumatra : poids, dimensions, habitat, alimentation, reproduction, population et conservation.">
 
 <title>Tigre de Sumatra | ARCHE TERRA</title>
 
 <style>
+
+:root {
+  --fond: #071b16;
+  --vert: #123629;
+  --vert-fonce: #0b2920;
+  --or: #e5c77c;
+  --texte: #f5f5ee;
+  --secondaire: #d3e0d6;
+}
 
 * {
   box-sizing: border-box;
@@ -20,38 +34,50 @@ html {
 
 body {
   margin: 0;
-  background: #071b16;
-  color: #f5f5ee;
+  background: var(--fond);
+  color: var(--texte);
   font-family: Arial, sans-serif;
   line-height: 1.7;
 }
 
 header {
-  background: #0b2920;
-  padding: 25px;
+  background: var(--vert-fonce);
+  padding: 25px 20px;
   text-align: center;
-  border-bottom: 2px solid #c9a75c;
+  border-bottom: 2px solid var(--or);
 }
 
-header h1 {
-  color: #e5c77c;
+.logo {
+  color: var(--or);
+  font-size: clamp(28px, 5vw, 38px);
+  font-weight: bold;
   letter-spacing: 3px;
 }
 
-a {
-  color: #e5c77c;
+.devise {
+  color: var(--secondaire);
+  font-style: italic;
+}
+
+nav {
+  margin-top: 20px;
 }
 
 nav a {
   display: inline-block;
-  margin: 10px;
+  margin: 8px 12px;
+  color: white;
   text-decoration: none;
 }
 
+nav a:hover {
+  color: var(--or);
+}
+
 main {
-  max-width: 1100px;
+  max-width: 1150px;
   margin: auto;
-  padding: 25px;
+  padding: 30px 20px 70px;
 }
 
 .hero {
@@ -59,398 +85,193 @@ main {
   padding: 35px 0;
 }
 
-.hero h2 {
-  font-size: clamp(30px, 5vw, 48px);
-  color: #e5c77c;
+.hero h1 {
+  color: var(--or);
+  font-size: clamp(32px, 5vw, 52px);
+  margin-bottom: 10px;
 }
 
-.photo {
-  width: 100%;
-  max-height: 570px;
-  object-fit: cover;
-  border-radius: 16px;
-  border: 2px solid #c9a75c;
-}
-
-.credit {
-  font-size: 13px;
-  color: #d4ded5;
+.nom-scientifique {
+  font-style: italic;
+  color: var(--secondaire);
+  font-size: 22px;
 }
 
 .badge {
   display: inline-block;
   background: #842c2c;
+  color: white;
   padding: 10px 20px;
   border-radius: 25px;
   font-weight: bold;
 }
 
-section {
-  background: #123629;
-  margin: 28px 0;
-  padding: 28px;
-  border-radius: 14px;
-  border: 1px solid #426c54;
+.photo {
+  display: block;
+  width: 100%;
+  max-height: 600px;
+  object-fit: cover;
+  border: 2px solid var(--or);
+  border-radius: 16px;
+  margin-top: 30px;
 }
 
-h3 {
-  color: #e5c77c;
-  font-size: 25px;
+.photo-absente {
+  background: var(--vert-fonce);
+  border: 1px solid #426c54;
+  border-radius: 15px;
+  padding: 60px 20px;
+  margin-top: 30px;
+  color: var(--secondaire);
+}
+
+.credit {
+  color: var(--secondaire);
+  font-size: 13px;
+}
+
+section {
+  background: var(--vert);
+  border: 1px solid #426c54;
+  border-radius: 14px;
+  padding: 28px;
+  margin: 25px 0;
+}
+
+h2 {
+  color: var(--or);
+  font-size: 27px;
+  margin-top: 0;
 }
 
 .grille {
   display: grid;
   grid-template-columns:
-  repeat(auto-fit, minmax(220px, 1fr));
-  gap: 16px;
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
 }
 
 .info {
-  background: #0b2920;
-  padding: 18px;
+  background: var(--vert-fonce);
   border-radius: 10px;
+  padding: 18px;
 }
 
 .info strong {
-  color: #e5c77c;
+  color: var(--or);
 }
 
-iframe {
-  width: 100%;
-  height: 390px;
-  border: 0;
-  border-radius: 12px;
+.info p {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--or);
 }
 
 .bouton {
   display: inline-block;
-  background: #c9a75c;
-  color: #071b16;
-  padding: 12px 20px;
-  border-radius: 8px;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px 22px;
+  border-radius: 9px;
   text-decoration: none;
   font-weight: bold;
 }
 
-.retour-haut {
-  position: fixed;
-  bottom: 22px;
-  right: 22px;
-  background: #e5c77c;
-  color: #071b16;
-  padding: 12px;
-  border-radius: 10px;
-  text-decoration: none;
-  font-weight: bold;
-  box-shadow: 0 3px 12px #0008;
+.bouton:hover {
+  background: #f4dda3;
+}
+
+a:focus-visible {
+  outline: 3px solid white;
+  outline-offset: 3px;
+}
+
+iframe {
+  width: 100%;
+  height: 400px;
+  border: 0;
+  border-radius: 12px;
+}
+
+.avertissement {
+  color: #f4dda3;
+  font-size: 14px;
+}
+
+.centre {
+  text-align: center;
 }
 
 footer {
   background: #04110d;
-  padding: 30px;
   text-align: center;
+  padding: 35px 20px;
+  border-top: 1px solid var(--or);
+}
+
+footer strong {
+  color: var(--or);
+}
+
+.retour-haut {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  background: var(--or);
+  color: var(--fond);
+  padding: 13px;
+  border-radius: 10px;
+  text-decoration: none;
+  font-weight: bold;
+  box-shadow: 0 3px 12px #0008;
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+
+  main {
+    padding: 15px;
+  }
+
+  section {
+    padding: 20px;
+  }
+
+  iframe {
+    height: 300px;
+  }
+
 }
 
 </style>
+
 </head>
 
 <body id="haut">
 
 <header>
 
-<h1>🐾 ARCHE TERRA</h1>
+<div class="logo">
+🐾 ARCHE TERRA
+</div>
 
-<p>
+<p class="devise">
 Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
 
 <nav>
 <a href="index.html">Accueil</a>
-<a href="index.html#catalogue">Catalogue</a>
+<a href="catalogue.html">Catalogue mondial</a>
 </nav>
 
 </header>
 
-<main>
+<main id="fiche">
 
-<div class="hero">
-
-<h2>🐅 Le tigre de Sumatra</h2>
-
-<p><em>Panthera tigris sondaica</em></p>
-
-<p>
-<span class="badge">
-🔴 EN DANGER CRITIQUE
-</span>
-</p>
-
-<img
-class="photo"
-src="https://commons.wikimedia.org/wiki/Special:FilePath/Male_Sumatran_Tiger.jpg"
-alt="Photographie authentique d'un tigre de Sumatra"
->
-
-<p class="credit">
-Photographie : Seasoned Wedge,
-Wikimedia Commons, licence CC BY-SA 4.0.
-<a href="https://commons.wikimedia.org/wiki/File:Male_Sumatran_Tiger.jpg">
-Voir la photographie originale et sa licence
-</a>.
-</p>
-
-</div>
-
-<section>
-
-<h3>🔬 Carte d'identité</h3>
-
-<div class="grille">
-
-<div class="info">
-<strong>Nom commun</strong>
-<p>Tigre de Sumatra</p>
-</div>
-
-<div class="info">
-<strong>Nom scientifique actuel</strong>
-<p>Panthera tigris sondaica</p>
-</div>
-
-<div class="info">
-<strong>Ancien nom scientifique</strong>
-<p>Panthera tigris sumatrae</p>
-</div>
-
-<div class="info">
-<strong>Famille</strong>
-<p>Félidés</p>
-</div>
-
-<div class="info">
-<strong>Ordre</strong>
-<p>Carnivores</p>
-</div>
-
-<div class="info">
-<strong>Répartition</strong>
-<p>Indonésie, île de Sumatra</p>
-</div>
-
-</div>
-
-</section>
-
-<section>
-
-<h3>🌍 Où vit-il ?</h3>
-
-<p>
-Le tigre de Sumatra vit naturellement
-sur l'île de Sumatra, en Indonésie.
-</p>
-
-<p>
-Il fréquente les forêts tropicales,
-les forêts montagneuses et certaines
-zones marécageuses.
-</p>
-
-<p>
-Parmi ses territoires importants
-figurent les paysages forestiers
-de Kerinci Seblat et de Leuser.
-</p>
-
-<h3>🗺️ Carte de son habitat</h3>
-
-<iframe
-title="Carte de l'île de Sumatra en Indonésie"
-loading="lazy"
-src="https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C-6.5%2C107.0%2C6.5&amp;layer=mapnik">
-</iframe>
-
-<p class="credit">
-Carte géographique : OpenStreetMap et ses contributeurs.
-Cette carte situe l'île de Sumatra.
-Elle ne représente pas les limites exactes
-des populations de tigres.
-</p>
-
-<p>
-<a href="https://www.openstreetmap.org/#map=6/-0.6/101">
-Ouvrir la carte en grand
-</a>
-</p>
-
-</section>
-
-<section>
-
-<h3>🥩 Alimentation</h3>
-
-<p>
-Le tigre de Sumatra est carnivore.
-Il chasse notamment :
-</p>
-
-<ul>
-<li>Les sangliers sauvages</li>
-<li>Les cerfs sambars</li>
-<li>D'autres cervidés</li>
-<li>Certains primates</li>
-<li>Occasionnellement des oiseaux et des poissons</li>
-</ul>
-
-<p>
-Il chasse généralement seul
-et utilise la discrétion pour
-approcher ses proies.
-</p>
-
-</section>
-
-<section>
-
-<h3>💕 Reproduction</h3>
-
-<div class="grille">
-
-<div class="info">
-<strong>Gestation</strong>
-<p>Environ 100 à 108 jours</p>
-</div>
-
-<div class="info">
-<strong>Nombre de petits</strong>
-<p>Généralement 2 à 3 par portée</p>
-</div>
-
-<div class="info">
-<strong>Accouplement</strong>
-<p>Possible toute l'année</p>
-</div>
-
-<div class="info">
-<strong>Élevage des petits</strong>
-<p>Assuré principalement par la mère</p>
-</div>
-
-</div>
-
-<p>
-Le tigre est généralement solitaire.
-Le mâle et la femelle se rencontrent
-notamment pendant la reproduction.
-</p>
-
-</section>
-
-<section>
-
-<h3>🚨 Pourquoi est-il menacé ?</h3>
-
-<ul>
-<li>Destruction des forêts tropicales</li>
-<li>Fragmentation de son habitat</li>
-<li>Développement des plantations agricoles</li>
-<li>Braconnage</li>
-<li>Diminution des proies sauvages</li>
-<li>Conflits entre humains et tigres</li>
-</ul>
-
-<p>
-L'ancienne évaluation de l'UICN,
-réalisée en 2008 pour
-Panthera tigris sumatrae,
-le classait en danger critique
-d'extinction.
-</p>
-
-<p>
-Cette classification taxonomique
-a ensuite été révisée.
-La population de Sumatra
-demeure gravement menacée.
-</p>
-
-</section>
-
-<section>
-
-<h3>📉 Population et conservation</h3>
-
-<p>
-Une étude portant sur l'ensemble
-de l'île estimait environ 600 tigres
-à l'état sauvage en 2012.
-</p>
-
-<p>
-Il ne s'agit pas d'un recensement actuel.
-L'effectif exact aujourd'hui
-reste incertain.
-</p>
-
-<p>
-La protection de cette population
-nécessite notamment :
-</p>
-
-<ul>
-<li>La préservation des forêts</li>
-<li>La lutte contre le braconnage</li>
-<li>La protection des proies naturelles</li>
-<li>La réduction des conflits avec les populations humaines</li>
-<li>Le maintien de corridors écologiques</li>
-</ul>
-
-</section>
-
-<section>
-
-<h3>📚 Sources scientifiques</h3>
-
-<ul>
-
-<li>
-<a href="https://www.iucnredlist.org/species/15966/5334836">
-UICN : ancienne évaluation de 2008
-</a>
-</li>
-
-<li>
-<a href="https://www.fauna-flora.org/species/sumatran-tiger/">
-Fauna & Flora : tigre de Sumatra
-</a>
-</li>
-
-<li>
-<a href="https://orangutansociety.org/insights-stories/discover/about-sumatran-tigers/">
-Sumatran Orangutan Society
-</a>
-</li>
-
-<li>
-<a href="https://conservewildcats.org/resources/sumatran-tiger-facts/">
-WildCats Conservation Alliance
-</a>
-</li>
-
-</ul>
-
-</section>
-
-<section style="text-align:center">
-
-<h3>🐾 Continuer l'exploration</h3>
-
-<a class="bouton" href="index.html#catalogue">
-← Retour au catalogue
-</a>
-
-</section>
+<p>Chargement de la fiche scientifique du tigre de Sumatra...</p>
 
 </main>
 
@@ -465,11 +286,577 @@ protéger son avenir.
 
 </footer>
 
-<a class="retour-haut"
+<a
 href="#haut"
-aria-label="Retour en haut de page">
+class="retour-haut"
+aria-label="Retour en haut de la page">
+
 ↑ Haut
+
 </a>
+
+<script>
+
+"use strict";
+
+const zone = document.getElementById("fiche");
+
+const IDENTIFIANT = "tigre-sumatra";
+
+const INCONNU =
+  "Donnée scientifique non renseignée ou non vérifiée.";
+
+function creer(type, contenu, classe) {
+
+  const element = document.createElement(type);
+
+  if (
+    contenu !== undefined &&
+    contenu !== null
+  ) {
+    element.textContent = contenu;
+  }
+
+  if (classe) {
+    element.className = classe;
+  }
+
+  return element;
+
+}
+
+function valeur(animal, champ) {
+
+  const resultat = animal[champ];
+
+  if (
+    resultat === undefined ||
+    resultat === null ||
+    resultat === ""
+  ) {
+    return INCONNU;
+  }
+
+  if (Array.isArray(resultat)) {
+    return resultat.join(", ");
+  }
+
+  return String(resultat);
+
+}
+
+function ajouterSection(titre, texte) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", titre)
+  );
+
+  section.appendChild(
+    creer("p", texte || INCONNU)
+  );
+
+  zone.appendChild(section);
+
+}
+
+function ajouterChamp(titre, animal, champ) {
+
+  ajouterSection(
+    titre,
+    valeur(animal, champ)
+  );
+
+}
+
+function ajouterInformation(parent, titre, texte) {
+
+  const boite = creer(
+    "div",
+    undefined,
+    "info"
+  );
+
+  boite.appendChild(
+    creer("strong", titre)
+  );
+
+  boite.appendChild(
+    creer("p", texte || INCONNU)
+  );
+
+  parent.appendChild(boite);
+
+}
+
+function ajouterGrille(titre, animal, champs) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", titre)
+  );
+
+  const grille = creer(
+    "div",
+    undefined,
+    "grille"
+  );
+
+  champs.forEach(function(champ) {
+
+    ajouterInformation(
+      grille,
+      champ[0],
+      valeur(animal, champ[1])
+    );
+
+  });
+
+  section.appendChild(grille);
+
+  zone.appendChild(section);
+
+}
+
+function ajouterCarte(animal) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", "🗺️ Carte géographique")
+  );
+
+  if (animal.carte) {
+
+    const carte = creer("iframe");
+
+    carte.src = animal.carte;
+
+    carte.title =
+      "Carte géographique du tigre de Sumatra";
+
+    carte.loading = "lazy";
+
+    section.appendChild(carte);
+
+    section.appendChild(
+      creer(
+        "p",
+        "Cette carte présente une région générale. " +
+        "Elle ne représente pas les limites exactes " +
+        "de répartition des tigres.",
+        "avertissement"
+      )
+    );
+
+  } else {
+
+    section.appendChild(
+      creer("p", "Carte non disponible.")
+    );
+
+  }
+
+  zone.appendChild(section);
+
+}
+
+function ajouterSources(animal) {
+
+  const section = creer("section");
+
+  section.appendChild(
+    creer("h2", "📚 Références scientifiques")
+  );
+
+  const liste = creer("ul");
+
+  const sources = Array.isArray(animal.sources)
+    ? animal.sources
+    : [];
+
+  sources.forEach(function(source) {
+
+    if (!source.nom || !source.url) {
+      return;
+    }
+
+    const ligne = creer("li");
+
+    const lien = creer("a", source.nom);
+
+    lien.href = source.url;
+    lien.target = "_blank";
+    lien.rel = "noopener noreferrer";
+
+    ligne.appendChild(lien);
+    liste.appendChild(ligne);
+
+  });
+
+  if (liste.children.length === 0) {
+
+    section.appendChild(
+      creer(
+        "p",
+        "Références scientifiques à compléter."
+      )
+    );
+
+  } else {
+
+    section.appendChild(liste);
+
+  }
+
+  zone.appendChild(section);
+
+}
+
+function afficherFiche(animal) {
+
+  zone.replaceChildren();
+
+  document.title =
+    animal.nom + " | ARCHE TERRA";
+
+  /* PRÉSENTATION */
+
+  const hero = creer(
+    "div",
+    undefined,
+    "hero"
+  );
+
+  hero.appendChild(
+    creer("h1", animal.nom)
+  );
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.scientifique,
+      "nom-scientifique"
+    )
+  );
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.statut,
+      "badge"
+    )
+  );
+
+  if (animal.image) {
+
+    const image = creer(
+      "img",
+      undefined,
+      "photo"
+    );
+
+    image.src = animal.image;
+    image.alt =
+      "Photographie du tigre de Sumatra";
+
+    image.onerror = function() {
+
+      const remplacement = creer(
+        "div",
+        "Photographie indisponible.",
+        "photo-absente"
+      );
+
+      image.replaceWith(remplacement);
+
+    };
+
+    hero.appendChild(image);
+
+  } else {
+
+    hero.appendChild(
+      creer(
+        "div",
+        "Photographie authentique en cours de sélection.",
+        "photo-absente"
+      )
+    );
+
+  }
+
+  hero.appendChild(
+    creer(
+      "p",
+      animal.credit ||
+      "Crédit photographique à compléter.",
+      "credit"
+    )
+  );
+
+  if (animal.photoSource) {
+
+    const lien = creer(
+      "a",
+      "Voir la photographie originale et sa licence"
+    );
+
+    lien.href = animal.photoSource;
+    lien.target = "_blank";
+    lien.rel = "noopener noreferrer";
+
+    hero.appendChild(lien);
+
+  }
+
+  zone.appendChild(hero);
+
+  /* IDENTIFICATION */
+
+  ajouterGrille(
+    "🔬 Identification scientifique",
+    animal,
+    [
+      ["Nom français", "nom"],
+      ["Nom scientifique", "scientifique"],
+      ["Catégorie", "categorie"],
+      ["Classe", "classe"],
+      ["Ordre", "ordre"],
+      ["Famille", "famille"],
+      ["Genre", "genre"],
+      ["Espèce", "espece"],
+      ["Sous-espèce", "sousEspece"],
+      ["Statut", "statut"]
+    ]
+  );
+
+  /* MORPHOLOGIE */
+
+  ajouterChamp(
+    "🐅 Description générale",
+    animal,
+    "description"
+  );
+
+  ajouterGrille(
+    "⚖️ Poids et dimensions",
+    animal,
+    [
+      ["Poids général", "poids"],
+      ["Poids du mâle", "poidsMale"],
+      ["Poids de la femelle", "poidsFemelle"],
+      ["Poids à la naissance", "poidsNaissance"],
+      ["Taille", "taille"],
+      ["Longueur", "longueur"]
+    ]
+  );
+
+  ajouterChamp(
+    "⏳ Espérance de vie",
+    animal,
+    "longevite"
+  );
+
+  /* GÉOGRAPHIE */
+
+  ajouterGrille(
+    "🌍 Répartition géographique",
+    animal,
+    [
+      ["Continent", "continent"],
+      ["Pays", "pays"],
+      ["Région", "region"],
+      ["Localisation", "localisation"]
+    ]
+  );
+
+  ajouterChamp(
+    "🌳 Habitat naturel",
+    animal,
+    "habitat"
+  );
+
+  ajouterChamp(
+    "🌡️ Climat et altitude",
+    animal,
+    "climatAltitude"
+  );
+
+  ajouterCarte(animal);
+
+  /* ÉCOLOGIE */
+
+  ajouterChamp(
+    "🍃 Alimentation détaillée",
+    animal,
+    "alimentation"
+  );
+
+  ajouterChamp(
+    "🐾 Comportement et vie sociale",
+    animal,
+    "comportement"
+  );
+
+  ajouterChamp(
+    "🦁 Prédateurs naturels",
+    animal,
+    "predateurs"
+  );
+
+  ajouterChamp(
+    "🌱 Rôle écologique",
+    animal,
+    "roleEcologique"
+  );
+
+  /* REPRODUCTION */
+
+  ajouterChamp(
+    "💕 Accouplement",
+    animal,
+    "accouplement"
+  );
+
+  ajouterChamp(
+    "🐣 Gestation",
+    animal,
+    "reproduction"
+  );
+
+  ajouterChamp(
+    "👶 Naissances",
+    animal,
+    "naissances"
+  );
+
+  ajouterChamp(
+    "🌿 Développement des petits",
+    animal,
+    "developpement"
+  );
+
+  ajouterChamp(
+    "⏳ Maturité sexuelle",
+    animal,
+    "maturiteSexuelle"
+  );
+
+  /* CONSERVATION */
+
+  ajouterChamp(
+    "🚨 Principales menaces",
+    animal,
+    "menaces"
+  );
+
+  ajouterChamp(
+    "📅 Historique des menaces",
+    animal,
+    "historique"
+  );
+
+  ajouterChamp(
+    "📉 Population et évolution",
+    animal,
+    "population"
+  );
+
+  ajouterChamp(
+    "💚 Programmes de conservation",
+    animal,
+    "conservation"
+  );
+
+  ajouterSources(animal);
+
+  /* RETOUR AU CATALOGUE */
+
+  const retour = creer(
+    "section",
+    undefined,
+    "centre"
+  );
+
+  const bouton = creer(
+    "a",
+    "← Retour au catalogue mondial",
+    "bouton"
+  );
+
+  bouton.href = "catalogue.html";
+
+  retour.appendChild(bouton);
+
+  zone.appendChild(retour);
+
+}
+
+async function chargerFiche() {
+
+  try {
+
+    const reponse = await fetch(
+      "especes.json",
+      {
+        cache: "no-store"
+      }
+    );
+
+    if (!reponse.ok) {
+
+      throw new Error(
+        "Impossible de charger especes.json"
+      );
+
+    }
+
+    const especes = await reponse.json();
+
+    if (!Array.isArray(especes)) {
+
+      throw new Error(
+        "Le registre doit contenir une liste."
+      );
+
+    }
+
+    const animal = especes.find(
+      function(espece) {
+
+        return espece.id === IDENTIFIANT;
+
+      }
+    );
+
+    if (!animal) {
+
+      zone.textContent =
+        "La fiche du tigre de Sumatra est introuvable.";
+
+      return;
+
+    }
+
+    afficherFiche(animal);
+
+  } catch (erreur) {
+
+    zone.textContent =
+      "Impossible de charger la fiche scientifique.";
+
+    console.error(erreur);
+
+  }
+
+}
+
+chargerFiche();
+
+</script>
 
 </body>
 </html>

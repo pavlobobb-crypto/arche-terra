@@ -9,52 +9,46 @@
     "famille": "Hominidae",
     "genre": "Pongo",
     "statut": "En danger critique d'extinction (CR)",
+    "regime": "Omnivore",
 
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Orang_utan_Sumatra_Pongo_abelii.jpg",
-    "credit": "Photographie : Miljuner, Wikimedia Commons, CC BY-SA 4.0.",
+    "credit": "Miljuner, Wikimedia Commons, CC BY-SA 4.0.",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg",
 
-    "description": "L'orang-outan de Sumatra est un grand primate arboricole au pelage roux. Ses bras puissants et ses mains préhensiles lui permettent de se déplacer dans la canopée. Les mâles adultes peuvent développer de larges bourrelets sur les joues. Cette espèce présente des capacités remarquables d'apprentissage et d'utilisation d'outils.",
+    "description": "Grand primate arboricole au pelage roux, l'orang-outan de Sumatra possède de longs bras puissants et des mains adaptées à la préhension. Les mâles adultes peuvent développer des bourrelets faciaux. Cette espèce présente des capacités d'apprentissage et d'utilisation d'outils remarquables.",
 
-    "poids": "Environ 30 à 90 kg selon le sexe et l'individu.",
+    "poids": "Environ 30 à 90 kg.",
     "poidsMale": "Environ 50 à 90 kg.",
     "poidsFemelle": "Environ 30 à 50 kg.",
     "poidsNaissance": "Environ 1,5 à 2,3 kg, valeur indicative pour les orangs-outans.",
-    "taille": "Jusqu'à environ 1,8 m chez certains mâles ; les femelles sont généralement plus petites.",
-    "longueur": "Envergure des bras importante, pouvant dépasser 2 m chez les grands mâles.",
-    "longevite": "Plusieurs décennies. Certains individus peuvent atteindre environ 50 ans ; la longévité varie selon les conditions de vie.",
+    "taille": "Jusqu'à environ 1,8 m chez certains mâles.",
+    "longueur": "Bras très longs, avec une envergure pouvant dépasser 2 m chez les grands mâles.",
+    "longevite": "Plusieurs décennies, parfois environ 50 ans.",
 
     "continent": "Asie",
     "pays": "Indonésie",
-    "region": "Nord de Sumatra, notamment Aceh et Sumatra du Nord.",
-    "localisation": "Forêts tropicales du nord de l'île de Sumatra.",
-    "habitat": "Forêts tropicales humides, forêts de plaine, forêts marécageuses et certains habitats forestiers de montagne. L'espèce dépend fortement de la continuité de la canopée.",
-    "climatAltitude": "Climat tropical humide. L'occupation des différentes altitudes dépend de la disponibilité des ressources alimentaires et de la qualité des forêts.",
+    "region": "Aceh et Sumatra du Nord.",
+    "localisation": "Forêts du nord de Sumatra.",
+    "habitat": "Forêts tropicales humides, forêts de plaine et forêts marécageuses.",
+    "climatAltitude": "Climat tropical humide. Répartition selon les ressources forestières.",
 
     "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.5%2C1.5%2C99.5%2C6.5&layer=mapnik",
 
-    "alimentation": "Principalement frugivore. Consomme des figues et de nombreux autres fruits, ainsi que des feuilles, de jeunes pousses, de l'écorce et des insectes. L'alimentation change avec les saisons et la disponibilité des fruits. L'espèce peut utiliser des outils pour accéder à certaines ressources alimentaires.",
+    "alimentation": "Principalement des fruits, notamment des figues, complétés par des feuilles, des pousses, de l'écorce et des insectes. L'espèce peut utiliser des outils pour accéder à certaines ressources alimentaires.",
+    "comportement": "Primate principalement arboricole et diurne. Les adultes vivent souvent seuls ou en associations temporaires. Les femelles accompagnent leurs petits pendant plusieurs années.",
+    "predateurs": "Les jeunes sont plus vulnérables que les adultes. L'importance de la prédation naturelle reste difficile à quantifier.",
+    "roleEcologique": "Dispersion des graines et régénération des forêts tropicales.",
 
-    "comportement": "Espèce essentiellement arboricole et diurne. Les adultes vivent souvent seuls ou en associations temporaires. Les femelles accompagnent leurs petits pendant plusieurs années. Les mâles adultes peuvent émettre de longs appels audibles à distance. Des comportements d'apprentissage social et d'utilisation d'outils ont été documentés.",
-
-    "predateurs": "Les jeunes sont plus vulnérables que les adultes. La prédation naturelle existe, mais les données permettant de quantifier précisément son importance sont limitées. Les activités humaines constituent les principales menaces actuelles.",
-
-    "roleEcologique": "L'orang-outan disperse les graines de nombreuses plantes forestières. Il contribue ainsi à la régénération et à la diversité des forêts tropicales.",
-
-    "accouplement": "La reproduction n'est pas limitée à une saison annuelle unique. Les femelles ont des intervalles très longs entre les naissances. Le choix du partenaire et les interactions reproductrices dépendent notamment de l'âge et du statut des individus.",
-
+    "accouplement": "La reproduction peut avoir lieu toute l'année. Les femelles présentent de très longs intervalles entre les naissances.",
     "reproduction": "Gestation d'environ huit à neuf mois.",
-    "naissances": "Généralement un seul petit par naissance. L'intervalle entre deux naissances est souvent d'environ huit à neuf ans.",
-    "developpement": "Le nouveau-né dépend entièrement de sa mère. Il reste à son contact, apprend progressivement à se déplacer dans les arbres et à reconnaître les aliments. L'apprentissage et la dépendance maternelle se prolongent pendant plusieurs années.",
-    "maturiteSexuelle": "La maturité reproductive est progressive. Les femelles peuvent commencer à se reproduire vers l'adolescence ; les mâles atteignent généralement leur pleine maturité plus tard.",
+    "naissances": "Généralement un seul petit. Intervalle entre naissances souvent proche de huit à neuf ans.",
+    "developpement": "Le petit dépend longtemps de sa mère et apprend progressivement à se nourrir et à se déplacer dans la canopée.",
+    "maturiteSexuelle": "La maturité reproductive intervient progressivement durant l'adolescence.",
 
-    "menaces": "Destruction et fragmentation des forêts, expansion agricole, exploitation forestière, infrastructures, chasse et captures illégales. La reproduction très lente rend les populations particulièrement vulnérables.",
-
-    "historique": "L'espèce occupait autrefois une aire géographique plus étendue. Sa répartition actuelle est principalement limitée au nord de Sumatra. Le développement agricole, l'exploitation des forêts et les captures ont contribué à son déclin. Malgré la protection légale en Indonésie depuis 1931, les pressions humaines persistent.",
-
-    "population": "Le WWF présente une estimation d'environ 13 846 individus sauvages. Ce chiffre doit être considéré comme une estimation de référence publiée, et non comme un recensement effectué en 2027. Les populations sont fragmentées et leur avenir dépend de la protection des forêts.",
-
-    "conservation": "Protection des forêts de Sumatra, surveillance des populations, lutte contre le trafic d'animaux, sauvegarde des corridors écologiques et programmes de réhabilitation. Les actions de conservation cherchent également à réduire les conflits entre les humains et les orangs-outans.",
+    "menaces": "Déforestation, fragmentation des habitats, expansion agricole, chasse et captures illégales.",
+    "historique": "Autrefois plus largement répartie, l'espèce est aujourd'hui principalement limitée au nord de Sumatra. Les pressions humaines ont fortement réduit ses habitats.",
+    "population": "Le WWF présente une estimation de référence d'environ 13 846 individus. Cette estimation doit être datée et comparée aux études scientifiques plus récentes.",
+    "conservation": "Protection des forêts, lutte contre le trafic, sauvegarde des corridors écologiques et programmes de réhabilitation.",
 
     "sources": [
       {
@@ -66,7 +60,7 @@
         "url": "https://www.worldwildlife.org/species/orangutan/"
       },
       {
-        "nom": "Wikimedia Commons - Photographie et licence",
+        "nom": "Wikimedia Commons - Photographie",
         "url": "https://commons.wikimedia.org/wiki/File:Orang_utan_Sumatra_Pongo_abelii.jpg"
       }
     ]
@@ -82,53 +76,46 @@
     "famille": "Hominidae",
     "genre": "Pongo",
     "statut": "En danger critique d'extinction (CR)",
+    "regime": "Omnivore",
 
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
-    "credit": "Photographie : Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0.",
+    "credit": "Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0.",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg",
 
-    "description": "L'orang-outan de Bornéo est un grand singe au pelage roux à brun-roux. Il possède de longs bras, des mains puissantes et des pieds adaptés à la préhension. Les mâles adultes peuvent présenter de larges bourrelets faciaux. Son visage est généralement plus large que celui de l'orang-outan de Sumatra.",
+    "description": "Grand singe arboricole au pelage roux à brun-roux. Il possède de longs bras, des mains préhensiles et un visage généralement plus large que celui de l'orang-outan de Sumatra.",
 
     "poids": "Environ 30 à 100 kg selon le sexe et l'individu.",
     "poidsMale": "Les grands mâles peuvent atteindre environ 85 à 100 kg.",
     "poidsFemelle": "Souvent autour de 35 à 50 kg.",
     "poidsNaissance": "Environ 1,5 à 2,3 kg, valeur indicative pour les orangs-outans.",
-    "taille": "Environ 1 à 1,4 m selon le sexe et l'individu.",
-    "longueur": "Les bras sont particulièrement longs par rapport au corps. Les dimensions varient fortement avec l'âge et le sexe.",
-    "longevite": "Plusieurs décennies, parfois autour de 50 ans. La longévité dépend des conditions de vie.",
+    "taille": "Environ 1 à 1,4 m selon les individus.",
+    "longueur": "Bras particulièrement longs par rapport au corps.",
+    "longevite": "Plusieurs décennies, parfois autour de 50 ans.",
 
     "continent": "Asie",
     "pays": "Indonésie et Malaisie",
-    "region": "Île de Bornéo : Kalimantan en Indonésie, Sabah et Sarawak en Malaisie.",
+    "region": "Kalimantan, Sabah et Sarawak.",
     "localisation": "Forêts tropicales de Bornéo.",
-    "habitat": "Forêts tropicales de plaine, forêts marécageuses, tourbières boisées et certaines forêts de montagne. La disponibilité des arbres fruitiers est essentielle.",
-
-    "climatAltitude": "Climat équatorial humide. Présence principalement dans les milieux forestiers, avec des variations locales d'altitude.",
+    "habitat": "Forêts tropicales de plaine, forêts marécageuses, tourbières et certaines forêts de montagne.",
+    "climatAltitude": "Climat équatorial humide.",
 
     "carte": "https://www.openstreetmap.org/export/embed.html?bbox=108.0%2C-4.5%2C119.5%2C7.5&layer=mapnik",
 
-    "alimentation": "Principalement des fruits, notamment des figues, complétés par des feuilles, des pousses, des fleurs, de l'écorce et des insectes. Plus de 500 espèces végétales ont été recensées dans son alimentation selon le WWF. Les ressources consommées varient selon les saisons.",
+    "alimentation": "Principalement des fruits, complétés par des feuilles, des pousses, des fleurs, de l'écorce et des insectes. L'alimentation varie selon les saisons.",
+    "comportement": "Primate diurne et principalement arboricole. Il construit des nids dans les arbres. Les femelles accompagnent leurs jeunes pendant plusieurs années.",
+    "predateurs": "Les jeunes sont plus vulnérables. Les principales menaces actuelles sont liées aux activités humaines.",
+    "roleEcologique": "Dispersion des graines et maintien de la diversité végétale.",
 
-    "comportement": "Primate diurne, principalement arboricole. Il construit des nids de repos dans les arbres. Les adultes sont souvent solitaires, tandis que les femelles vivent avec leurs jeunes dépendants. L'espèce peut descendre au sol plus fréquemment que l'orang-outan de Sumatra.",
-
-    "predateurs": "Les jeunes peuvent être exposés à des prédateurs naturels. Leur importance varie selon les régions et reste insuffisamment quantifiée. Les menaces liées aux activités humaines sont particulièrement importantes.",
-
-    "roleEcologique": "La consommation de fruits et la dispersion des graines contribuent à la régénération des forêts. L'orang-outan participe au maintien de la diversité végétale.",
-
-    "accouplement": "La reproduction peut avoir lieu au cours de l'année. Les interactions entre mâles et femelles sont généralement temporaires. Les femelles investissent plusieurs années dans l'élevage d'un seul jeune.",
-
+    "accouplement": "Reproduction possible tout au long de l'année. Les interactions reproductrices entre adultes sont généralement temporaires.",
     "reproduction": "Gestation d'environ huit à neuf mois.",
-    "naissances": "Généralement un petit par naissance. Les intervalles entre naissances sont très longs, souvent de plusieurs années.",
-    "developpement": "Le petit reste longtemps dépendant de sa mère. Il apprend à se nourrir, à construire des nids et à se déplacer dans les arbres. Cette longue période d'apprentissage limite la fréquence des naissances.",
-    "maturiteSexuelle": "La maturité sexuelle intervient progressivement au cours de l'adolescence. Les mâles peuvent développer leurs caractéristiques physiques adultes plus tardivement.",
+    "naissances": "Généralement un seul petit par naissance.",
+    "developpement": "Le jeune apprend auprès de sa mère à se nourrir, à construire des nids et à se déplacer dans les arbres.",
+    "maturiteSexuelle": "Maturité progressive au cours de l'adolescence.",
 
-    "menaces": "Déforestation, exploitation forestière, conversion des forêts en plantations agricoles, incendies, mines, chasse, commerce illégal et conflits avec les populations humaines.",
-
-    "historique": "Les populations et leur aire de répartition ont fortement diminué depuis le milieu du XXe siècle. Le WWF indique une baisse de plus de 50 % des populations sur une période d'environ 60 ans. Les incendies de 1997-1998 à Kalimantan ont également provoqué une mortalité importante.",
-
-    "population": "Le WWF présente une estimation d'environ 104 700 orangs-outans de Bornéo. Cette valeur correspond à une estimation de référence et ne doit pas être interprétée comme un comptage réalisé en 2027. Les populations restent fragmentées.",
-
-    "conservation": "Protection et restauration des forêts, lutte contre la déforestation illégale, amélioration de la gestion forestière, protection des corridors écologiques, surveillance des populations et lutte contre le trafic d'animaux.",
+    "menaces": "Déforestation, exploitation forestière, incendies, mines, agriculture, chasse et trafic illégal.",
+    "historique": "Les populations ont fortement diminué depuis le milieu du XXe siècle. Les incendies de 1997-1998 ont également provoqué une mortalité importante.",
+    "population": "Le WWF présente une estimation de référence d'environ 104 700 individus. Il ne s'agit pas d'un recensement réalisé en 2027.",
+    "conservation": "Protection des forêts, restauration des habitats, lutte contre le trafic et sauvegarde des corridors écologiques.",
 
     "sources": [
       {
@@ -140,7 +127,7 @@
         "url": "https://www.worldwildlife.org/species/orangutan/"
       },
       {
-        "nom": "Wikimedia Commons - Photographie et licence",
+        "nom": "Wikimedia Commons - Photographie",
         "url": "https://commons.wikimedia.org/wiki/File:Bornean_orangutan_(Pongo_pygmaeus),_Tanjung_Putting_National_Park_07.jpg"
       }
     ]
@@ -156,66 +143,445 @@
     "famille": "Rhinocerotidae",
     "genre": "Dicerorhinus",
     "statut": "En danger critique d'extinction (CR)",
+    "regime": "Herbivore",
 
     "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Ratu,_Menatap_Lensa.jpg",
-    "credit": "Photographie : Digedrun, Wikimedia Commons, CC BY-SA 4.0.",
+    "credit": "Digedrun, Wikimedia Commons, CC BY-SA 4.0.",
     "photoSource": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg",
 
-    "description": "Le rhinocéros de Sumatra est le plus petit rhinocéros vivant. Il possède deux cornes et une pilosité brun-roux caractéristique. Son corps robuste est adapté aux déplacements dans les forêts tropicales denses. Il représente une lignée évolutive ancienne parmi les rhinocéros.",
+    "description": "Le plus petit rhinocéros vivant. Il possède deux cornes et une pilosité brun-roux caractéristique. Son corps robuste est adapté aux forêts tropicales denses.",
 
-    "poids": "Environ 500 à 1 000 kg selon les individus.",
-    "poidsMale": "Données insuffisantes pour établir ici une fourchette fiable propre aux mâles.",
-    "poidsFemelle": "Données insuffisantes pour établir ici une fourchette fiable propre aux femelles.",
-    "poidsNaissance": "Environ 40 à 50 kg selon les données zoologiques publiées.",
+    "poids": "Environ 500 à 1 000 kg.",
+    "poidsMale": "Fourchette propre aux mâles insuffisamment documentée.",
+    "poidsFemelle": "Fourchette propre aux femelles insuffisamment documentée.",
+    "poidsNaissance": "Environ 40 à 50 kg.",
     "taille": "Environ 1,2 à 1,5 m au garrot.",
     "longueur": "Environ 2,4 à 3,2 m pour la tête et le corps.",
     "longevite": "Environ 35 à 40 ans.",
 
     "continent": "Asie",
     "pays": "Indonésie",
-    "region": "Populations résiduelles très fragmentées dans certaines régions de Sumatra et de Bornéo indonésien.",
-    "localisation": "Forêts tropicales indonésiennes. Les emplacements précis des derniers individus ne sont volontairement pas publiés pour leur sécurité.",
-    "habitat": "Forêts tropicales humides de plaine et de montagne, végétation dense, secteurs marécageux et milieux forestiers offrant nourriture, eau et zones de repos.",
-
-    "climatAltitude": "Climat tropical humide. L'espèce fréquente différents reliefs forestiers et utilise des zones boueuses pour se rafraîchir.",
+    "region": "Populations résiduelles de Sumatra et du Bornéo indonésien.",
+    "localisation": "Forêts tropicales indonésiennes. Les positions précises des animaux sauvages ne sont pas publiées.",
+    "habitat": "Forêts tropicales humides de plaine et de montagne, végétation dense et zones boueuses.",
+    "climatAltitude": "Climat tropical humide.",
 
     "carte": "https://www.openstreetmap.org/export/embed.html?bbox=94.0%2C-6.5%2C120.0%2C7.0&layer=mapnik",
 
-    "alimentation": "Herbivore consommant des feuilles, des rameaux, de jeunes pousses, des arbustes et des fruits tombés au sol. Son alimentation est variée et peut comprendre de nombreuses espèces végétales. Il recherche également des ressources minérales.",
+    "alimentation": "Feuilles, rameaux, jeunes pousses, arbustes et fruits tombés au sol. L'espèce recherche également des ressources minérales.",
+    "comportement": "Animal généralement solitaire. Il utilise des bains de boue et communique par vocalisations et marquages olfactifs.",
+    "predateurs": "Les adultes possèdent peu de prédateurs naturels. Les principales menaces actuelles sont humaines et démographiques.",
+    "roleEcologique": "Consommation de végétaux et dispersion de certaines graines.",
 
-    "comportement": "Animal généralement solitaire, sauf pendant les interactions reproductrices et les périodes où une femelle accompagne son petit. Il utilise des bains de boue et communique notamment par vocalisations et marquages olfactifs.",
-
-    "predateurs": "Les rhinocéros adultes possèdent peu de prédateurs naturels. Les jeunes peuvent être plus vulnérables. Les principales causes actuelles de disparition sont liées aux activités humaines et à l'isolement des populations.",
-
-    "roleEcologique": "La consommation de végétaux, les déplacements dans les sous-bois et la dispersion de certaines graines contribuent au fonctionnement des écosystèmes forestiers.",
-
-    "accouplement": "Les rencontres entre individus reproducteurs sont rares dans les populations fragmentées. L'isolement peut empêcher les partenaires de se rencontrer et réduire les possibilités de reproduction. Les difficultés reproductrices constituent aujourd'hui un enjeu majeur de conservation.",
-
+    "accouplement": "L'isolement des individus réduit les rencontres reproductrices et peut entraîner des difficultés de reproduction.",
     "reproduction": "Gestation d'environ 15 à 16 mois.",
-    "naissances": "Généralement un seul petit. Une femelle peut donner naissance à un jeune environ tous les trois ans dans des conditions favorables.",
-    "developpement": "Le jeune dépend de sa mère après la naissance et l'accompagne pendant une longue période. Sa croissance et son apprentissage se déroulent dans un environnement forestier dense.",
-    "maturiteSexuelle": "La maturité reproductive est relativement tardive. Les données varient selon les individus et les conditions d'observation ; aucune valeur unique n'est retenue ici.",
+    "naissances": "Généralement un petit, environ tous les trois ans dans des conditions favorables.",
+    "developpement": "Le jeune reste longtemps dépendant de sa mère.",
+    "maturiteSexuelle": "Maturité relativement tardive. Les données varient selon les individus.",
 
-    "menaces": "Effectifs extrêmement faibles, fragmentation des habitats, isolement reproducteur, difficultés de reproduction, destruction historique des forêts et braconnage. La faible taille des populations augmente les risques démographiques et génétiques.",
-
-    "historique": "Autrefois présent dans une vaste partie de l'Asie du Sud-Est, le rhinocéros de Sumatra a subi une réduction majeure de son aire de répartition. L'espèce est classée en danger critique d'extinction depuis 1996. La disparition de populations locales et l'isolement des survivants rendent son rétablissement particulièrement difficile.",
-
-    "population": "L'International Rhino Foundation et le groupe de spécialistes des rhinocéros asiatiques de l'UICN présentent une estimation de 34 à 47 individus sauvages. Cette estimation demeure incertaine en raison de la difficulté des observations et de l'extrême fragmentation des populations.",
-
-    "conservation": "Protection des derniers habitats, surveillance scientifique, gestion des petites populations et reproduction encadrée. Le Sumatran Rhino Sanctuary constitue un élément important des efforts de reproduction et de sauvegarde de l'espèce. Les localisations précises des animaux sauvages doivent rester confidentielles.",
+    "menaces": "Effectifs extrêmement faibles, fragmentation des habitats, isolement reproducteur, difficultés de reproduction et destruction historique des forêts.",
+    "historique": "Autrefois présent dans une grande partie de l'Asie du Sud-Est, le rhinocéros de Sumatra a subi une réduction majeure de son aire de répartition.",
+    "population": "L'International Rhino Foundation présente une estimation de 34 à 47 individus sauvages, avec une forte incertitude.",
+    "conservation": "Protection des habitats, suivi scientifique et reproduction encadrée au Sumatran Rhino Sanctuary.",
 
     "sources": [
       {
-        "nom": "International Rhino Foundation - Rhinocéros de Sumatra",
+        "nom": "International Rhino Foundation",
         "url": "https://rhinos.org/about-rhinos/rhino-species/sumatran-rhino/"
       },
       {
-        "nom": "UICN - Groupe de spécialistes des rhinocéros asiatiques",
+        "nom": "UICN - Groupe des spécialistes des rhinocéros asiatiques",
         "url": "https://asianrhinos.group/rhinos/sumatran/"
       },
       {
-        "nom": "Wikimedia Commons - Photographie et licence",
+        "nom": "Wikimedia Commons - Photographie",
         "url": "https://commons.wikimedia.org/wiki/File:Ratu,_Menatap_Lensa.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": "gorille-montagnes",
+    "nom": "Gorille des montagnes",
+    "scientifique": "Gorilla beringei beringei",
+    "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Primates",
+    "famille": "Hominidae",
+    "genre": "Gorilla",
+    "statut": "En danger (EN)",
+    "regime": "Herbivore",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Mountain_gorilla_(Gorilla_beringei_beringei)_13.jpg",
+    "credit": "Thomas Fuhrmann, Wikimedia Commons, CC BY-SA 4.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_13.jpg",
+
+    "description": "Le gorille des montagnes est une sous-espèce du gorille de l'Est. Il possède une musculature puissante, un pelage noir épais et de longs bras. Les mâles adultes dominants développent une zone de poils argentés sur le dos, d'où leur appellation de dos argentés. Son pelage dense constitue une adaptation aux températures fraîches des forêts d'altitude.",
+
+    "poids": "Environ 90 à 200 kg selon le sexe et l'individu.",
+    "poidsMale": "Les grands mâles peuvent atteindre environ 180 à 200 kg.",
+    "poidsFemelle": "Environ 90 kg chez de nombreuses femelles adultes.",
+    "poidsNaissance": "Donnée spécifique non suffisamment vérifiée pour cette sous-espèce.",
+    "taille": "Jusqu'à environ 1,7 m chez les grands mâles adultes.",
+    "longueur": "Dimensions variables selon le sexe. Les bras sont particulièrement longs et puissants.",
+    "longevite": "Environ 35 ans dans la nature, avec des variations individuelles.",
+
+    "continent": "Afrique",
+    "pays": "Rwanda, Ouganda et République démocratique du Congo",
+    "region": "Massif des Virunga et écosystème de Bwindi-Sarambwe.",
+    "localisation": "Forêts montagneuses protégées d'Afrique centrale.",
+    "habitat": "Forêts tropicales de montagne, forêts de bambous et végétation montagnarde dense.",
+    "climatAltitude": "Climat montagnard humide. Présence notamment entre environ 2 500 et 4 000 m d'altitude.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=28.0%2C-2.5%2C31.0%2C1.0&layer=mapnik",
+
+    "alimentation": "Principalement herbivore. Il consomme des feuilles, des tiges, de jeunes pousses, des racines et des végétaux forestiers. Il peut également consommer occasionnellement de petits invertébrés. L'alimentation varie selon la disponibilité des plantes.",
+
+    "comportement": "Le gorille des montagnes vit en groupes sociaux comprenant généralement un mâle dominant, plusieurs femelles et leurs jeunes. Les membres du groupe communiquent par vocalisations, postures et contacts physiques. Ils construisent des nids de repos à partir de végétaux. Les jeunes apprennent progressivement les comportements sociaux et alimentaires.",
+
+    "predateurs": "Les adultes possèdent peu de prédateurs naturels. Les jeunes peuvent être plus vulnérables. Les maladies transmises par les humains, les pièges et les perturbations constituent des risques importants.",
+
+    "roleEcologique": "En consommant de grandes quantités de végétaux, le gorille participe à la dynamique des communautés végétales et au fonctionnement des forêts de montagne.",
+
+    "accouplement": "La reproduction peut se produire au cours de l'année. Les interactions reproductrices dépendent de l'organisation sociale du groupe. Le mâle dominant est généralement un partenaire reproducteur important.",
+
+    "reproduction": "Gestation d'environ huit mois et demi.",
+    "naissances": "Généralement un seul petit par naissance. Les naissances gémellaires sont rares.",
+    "developpement": "Le nouveau-né dépend entièrement de sa mère. Il est porté pendant ses premiers mois, puis apprend progressivement à marcher, grimper et rechercher sa nourriture. Les interactions avec les autres membres du groupe jouent un rôle important dans son développement.",
+    "maturiteSexuelle": "La maturité sexuelle intervient progressivement au cours de l'adolescence. Les femelles peuvent se reproduire avant que les mâles atteignent leur pleine maturité sociale.",
+
+    "menaces": "Réduction et fragmentation des habitats, transmission de maladies humaines, pièges destinés à d'autres animaux, conflits régionaux et pressions exercées par les activités humaines.",
+
+    "historique": "Décrit scientifiquement au début du XXe siècle, le gorille des montagnes a longtemps subi la chasse, la destruction des forêts et les conséquences des conflits régionaux. Les programmes de protection ont permis une amélioration de ses effectifs, mais sa répartition demeure extrêmement limitée.",
+
+    "population": "Le WWF présente une estimation de référence d'environ 1 063 gorilles des montagnes sauvages. Les effectifs ont augmenté grâce aux efforts de conservation. Cette valeur correspond aux recensements de référence cités par le WWF et non à un comptage réalisé en 2027.",
+
+    "conservation": "Protection des parcs nationaux, surveillance vétérinaire, lutte contre les pièges, programmes de conservation transfrontaliers, sensibilisation des populations locales et tourisme encadré. L'International Gorilla Conservation Programme contribue aux actions de protection.",
+
+    "sources": [
+      {
+        "nom": "WWF - Gorille des montagnes",
+        "url": "https://www.worldwildlife.org/species/gorilla/mountain-gorilla/"
+      },
+      {
+        "nom": "WWF Royaume-Uni - Biologie et conservation",
+        "url": "https://www.wwf.org.uk/learn/wildlife/mountain-gorillas"
+      },
+      {
+        "nom": "National Geographic - Mountain Gorilla",
+        "url": "https://www.nationalgeographic.com/animals/mammals/facts/mountain-gorilla"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Mountain_gorilla_(Gorilla_beringei_beringei)_13.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": "elephant-foret-afrique",
+    "nom": "Éléphant de forêt d'Afrique",
+    "scientifique": "Loxodonta cyclotis",
+    "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Proboscidea",
+    "famille": "Elephantidae",
+    "genre": "Loxodonta",
+    "statut": "En danger critique d'extinction (CR)",
+    "regime": "Herbivore",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Forest_elephant.jpg",
+    "credit": "Dsg-photo, Wikimedia Commons, CC BY-SA 3.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Forest_elephant.jpg",
+
+    "description": "L'éléphant de forêt d'Afrique est une espèce distincte de l'éléphant de savane. Il possède un corps généralement plus petit, des oreilles ovales et des défenses relativement droites, souvent orientées vers le bas. Il est adapté aux déplacements dans les forêts tropicales denses d'Afrique centrale et occidentale.",
+
+    "poids": "Environ 1 800 à 5 400 kg selon le sexe et l'individu.",
+    "poidsMale": "Les mâles adultes sont généralement plus lourds. Certaines estimations atteignent plusieurs tonnes.",
+    "poidsFemelle": "Les femelles sont généralement plus petites et plus légères que les mâles.",
+    "poidsNaissance": "Donnée spécifique non suffisamment vérifiée.",
+    "taille": "Environ 2,4 à 3 m au garrot chez les grands adultes.",
+    "longueur": "Dimensions corporelles variables selon le sexe et l'âge.",
+    "longevite": "Plusieurs décennies. Les estimations précises de longévité moyenne à l'état sauvage restent limitées.",
+
+    "continent": "Afrique",
+    "pays": "Gabon, République du Congo, Cameroun, République centrafricaine, Guinée équatoriale, République démocratique du Congo, Côte d'Ivoire, Liberia et Ghana",
+    "region": "Bassin du Congo et forêts résiduelles d'Afrique occidentale.",
+    "localisation": "Grandes forêts tropicales d'Afrique centrale et occidentale.",
+    "habitat": "Forêts tropicales humides denses, forêts de plaine et zones forestières comportant des clairières naturelles et des ressources minérales.",
+    "climatAltitude": "Climat équatorial et tropical humide.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=8.0%2C-6.0%2C31.0%2C8.0&layer=mapnik",
+
+    "alimentation": "Herbivore consommant une grande diversité de fruits, feuilles, herbes, graines et écorces. Les fruits représentent une ressource particulièrement importante. Les éléphants recherchent également des ressources minérales dans certaines clairières forestières.",
+
+    "comportement": "Les éléphants de forêt vivent en groupes familiaux généralement plus petits que ceux des éléphants de savane. Les femelles accompagnent leurs jeunes, tandis que les mâles adultes peuvent se déplacer seuls. Ils utilisent des vocalisations, des contacts physiques et des signaux olfactifs pour communiquer.",
+
+    "predateurs": "Les adultes possèdent peu de prédateurs naturels. Les jeunes sont plus vulnérables. Le braconnage et les activités humaines représentent les principales menaces actuelles.",
+
+    "roleEcologique": "L'éléphant de forêt est un important disperseur de graines. Il favorise la régénération de nombreuses espèces d'arbres tropicaux et participe à la structure des écosystèmes forestiers.",
+
+    "accouplement": "La reproduction dépend de la maturité des individus et des rencontres entre partenaires. Le rythme reproducteur est particulièrement lent, ce qui limite la capacité de récupération des populations.",
+
+    "reproduction": "Gestation longue, proche de celle des autres éléphants africains, soit environ 22 mois. La durée spécifique exacte reste à documenter.",
+    "naissances": "Généralement un seul éléphanteau par naissance. Les intervalles entre naissances peuvent être très longs.",
+    "developpement": "Le jeune reste dépendant de sa mère pendant plusieurs années. Il apprend progressivement à reconnaître les ressources alimentaires, les itinéraires forestiers et les comportements sociaux.",
+    "maturiteSexuelle": "Maturité reproductive relativement tardive. Des études indiquent que les femelles peuvent commencer à se reproduire à un âge plus avancé que celles des éléphants de savane.",
+
+    "menaces": "Braconnage pour l'ivoire, destruction et fragmentation des forêts, développement agricole, infrastructures, exploitation forestière et conflits entre humains et éléphants.",
+
+    "historique": "Les populations ont fortement diminué au cours des dernières décennies. Le WWF rapporte une diminution d'environ 62 % entre 2002 et 2011 et une réduction importante de l'aire de répartition. L'espèce a été classée en danger critique d'extinction par l'UICN en 2021.",
+
+    "population": "Les populations sont difficiles à recenser directement dans les forêts denses. Les scientifiques utilisent notamment des relevés indirects. Aucune estimation mondiale unique suffisamment récente et vérifiée n'est retenue ici.",
+
+    "conservation": "Lutte contre le braconnage, protection des grands massifs forestiers, surveillance scientifique, coopération internationale et préservation des corridors écologiques. Les programmes de conservation cherchent également à réduire les conflits avec les communautés locales.",
+
+    "sources": [
+      {
+        "nom": "WWF - Éléphant de forêt d'Afrique",
+        "url": "https://www.worldwildlife.org/species/elephant/african-elephant/african-forest-elephant/"
+      },
+      {
+        "nom": "UICN - Loxodonta cyclotis",
+        "url": "https://www.iucnredlist.org/species/181007989/181019888"
+      },
+      {
+        "nom": "Encyclopaedia Britannica - African Forest Elephant",
+        "url": "https://www.britannica.com/animal/African-forest-elephant"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Forest_elephant.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": "rhinoceros-noir",
+    "nom": "Rhinocéros noir",
+    "scientifique": "Diceros bicornis",
+    "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Perissodactyla",
+    "famille": "Rhinocerotidae",
+    "genre": "Diceros",
+    "statut": "En danger critique d'extinction (CR)",
+    "regime": "Herbivore",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Diceros_bicornis_-_profile_-_Etosha_2014.jpg",
+    "credit": "Yathin S Krishnappa, Wikimedia Commons, CC BY-SA 3.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Diceros_bicornis_-_profile_-_Etosha_2014.jpg",
+
+    "description": "Le rhinocéros noir est un grand mammifère africain possédant deux cornes. Sa lèvre supérieure pointue et préhensile lui permet de saisir les feuilles et les rameaux. Malgré son nom, sa peau est généralement grise ou brunâtre. Il se distingue du rhinocéros blanc par sa morphologie et son régime alimentaire.",
+
+    "poids": "Environ 800 à 1 350 kg.",
+    "poidsMale": "Les grands mâles peuvent atteindre environ 1 350 kg.",
+    "poidsFemelle": "Les femelles sont généralement plus légères ; certaines atteignent environ 900 kg.",
+    "poidsNaissance": "Environ 27 à 45 kg.",
+    "taille": "Environ 1,4 à 1,7 m au garrot.",
+    "longueur": "Environ 3 à 3,8 m pour la tête et le corps.",
+    "longevite": "Environ 35 à 40 ans dans la nature.",
+
+    "continent": "Afrique",
+    "pays": "Afrique du Sud, Namibie, Zimbabwe, Kenya, Tanzanie, Rwanda, Botswana, Eswatini, Malawi, Mozambique et Zambie",
+    "region": "Populations fragmentées d'Afrique orientale et australe.",
+    "localisation": "Savanes et milieux arbustifs africains. Les localisations précises des individus ne sont pas publiées.",
+    "habitat": "Savanes, formations arbustives, zones semi-arides, boisements ouverts et certains milieux forestiers.",
+    "climatAltitude": "Climats tropicaux, subtropicaux et semi-arides selon les régions.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=10.0%2C-35.0%2C42.0%2C5.0&layer=mapnik",
+
+    "alimentation": "Herbivore principalement consommateur de feuilles, de rameaux, de jeunes pousses et d'arbustes. Sa lèvre supérieure préhensile lui permet de sélectionner les végétaux. Contrairement au rhinocéros blanc, il ne se nourrit pas principalement d'herbe rase.",
+
+    "comportement": "Les mâles adultes sont souvent solitaires et peuvent défendre des territoires. Les femelles peuvent être accompagnées de leurs petits. Les individus communiquent par vocalisations, odeurs et marquages. Ils utilisent des bains de boue et recherchent l'ombre pendant les périodes chaudes.",
+
+    "predateurs": "Les adultes ont peu de prédateurs naturels. Les jeunes peuvent être vulnérables aux grands carnivores, notamment aux lions et aux hyènes. Le braconnage demeure une menace majeure.",
+
+    "roleEcologique": "En consommant des arbustes et d'autres végétaux, le rhinocéros noir contribue à la dynamique de la végétation et au fonctionnement des écosystèmes de savane.",
+
+    "accouplement": "Les partenaires se rencontrent pendant les périodes reproductrices. Les interactions comprennent des comportements de reconnaissance et de communication olfactive.",
+
+    "reproduction": "Gestation d'environ 15 à 16 mois.",
+    "naissances": "Généralement un seul petit. Une femelle peut donner naissance à un jeune environ tous les deux ans et demi à trois ans.",
+    "developpement": "Le jeune reste auprès de sa mère pendant une longue période. Il apprend progressivement à reconnaître les ressources alimentaires et les caractéristiques de son environnement.",
+    "maturiteSexuelle": "Les femelles peuvent atteindre la maturité reproductive vers quatre à sept ans. Les mâles atteignent généralement leur maturité plus tard.",
+
+    "menaces": "Braconnage pour les cornes, fragmentation des habitats, perturbations humaines et isolement de certaines populations.",
+
+    "historique": "Le rhinocéros noir a subi un effondrement démographique majeur au XXe siècle. L'International Rhino Foundation indique une diminution d'environ 96 % entre 1970 et 1993. Les programmes de protection ont permis une reprise progressive, mais l'espèce demeure en danger critique d'extinction.",
+
+    "population": "L'International Rhino Foundation présente une estimation d'environ 6 788 rhinocéros noirs sauvages. Cette valeur est une estimation de référence publiée, et non un comptage réalisé par ARCHE TERRA.",
+
+    "conservation": "Patrouilles contre le braconnage, protection des réserves, suivi scientifique, déplacements encadrés entre zones protégées et coopération avec les communautés locales.",
+
+    "sources": [
+      {
+        "nom": "International Rhino Foundation - Rhinocéros noir",
+        "url": "https://rhinos.org/about-rhinos/rhino-species/black-rhino/"
+      },
+      {
+        "nom": "WWF - Rhinocéros noir",
+        "url": "https://www.worldwildlife.org/species/rhino/black-rhino/"
+      },
+      {
+        "nom": "World Land Trust - Rhinocéros noir",
+        "url": "https://www.worldlandtrust.org/species/black-rhino/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Diceros_bicornis_-_profile_-_Etosha_2014.jpg"
+      }
+    ]
+  },
+
+  {
+    "id": "zebre-grevy",
+    "nom": "Zèbre de Grévy",
+    "scientifique": "Equus grevyi",
+    "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Perissodactyla",
+    "famille": "Equidae",
+    "genre": "Equus",
+    "statut": "En danger (EN)",
+    "regime": "Herbivore",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/Equus_grevyi_(aka).jpg",
+    "credit": "André Karwath, Wikimedia Commons, CC BY-SA 2.5.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:Equus_grevyi_(aka).jpg",
+
+    "description": "Le zèbre de Grévy est le plus grand des zèbres sauvages. Il possède de grandes oreilles arrondies, une crinière dressée et de nombreuses rayures noires et blanches étroites. Son ventre est généralement blanc. Il se distingue des autres zèbres par sa morphologie et son organisation sociale.",
+
+    "poids": "Environ 250 à 450 kg selon le sexe et l'individu.",
+    "poidsMale": "Environ 350 à 450 kg.",
+    "poidsFemelle": "Environ 250 à 325 kg.",
+    "poidsNaissance": "Environ 40 kg.",
+    "taille": "Environ 1,3 à 1,6 m au garrot.",
+    "longueur": "Environ 2,5 à 3 m pour la tête et le corps.",
+    "longevite": "Environ 20 à 25 ans dans la nature selon certaines références zoologiques.",
+
+    "continent": "Afrique",
+    "pays": "Kenya et Éthiopie",
+    "region": "Nord du Kenya et sud de l'Éthiopie.",
+    "localisation": "Prairies semi-arides et formations arbustives d'Afrique orientale.",
+    "habitat": "Savanes sèches, prairies semi-arides, formations arbustives et plaines pierreuses.",
+    "climatAltitude": "Climat chaud et généralement sec, avec une disponibilité variable en eau et en pâturages.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=34.0%2C-1.0%2C43.0%2C7.0&layer=mapnik",
+
+    "alimentation": "Herbivore consommant principalement des graminées. Il peut également consommer des feuilles, des fruits et d'autres végétaux lorsque les ressources herbacées deviennent rares. Il passe une grande partie de son temps à brouter.",
+
+    "comportement": "Contrairement à d'autres zèbres, le zèbre de Grévy ne forme pas systématiquement des groupes familiaux permanents. Les mâles peuvent défendre des territoires, tandis que les femelles et leurs jeunes forment des associations variables. Les individus communiquent par vocalisations, postures et mouvements des oreilles.",
+
+    "predateurs": "Les lions constituent des prédateurs importants. Les jeunes peuvent également être vulnérables à d'autres grands carnivores africains.",
+
+    "roleEcologique": "Le broutage influence la structure des prairies. Le zèbre de Grévy participe aux réseaux alimentaires des écosystèmes semi-arides.",
+
+    "accouplement": "Les mâles territoriaux recherchent les femelles réceptives. La reproduction peut se produire à différentes périodes selon les conditions environnementales.",
+
+    "reproduction": "Gestation d'environ 390 jours, soit près de 13 mois.",
+    "naissances": "Généralement un seul poulain par naissance.",
+    "developpement": "Le poulain peut se tenir debout rapidement après sa naissance. Il reste auprès de sa mère pour se nourrir et se protéger. L'allaitement dure plusieurs mois et l'autonomie se développe progressivement.",
+    "maturiteSexuelle": "Les femelles peuvent commencer à se reproduire vers trois à quatre ans. Les mâles atteignent généralement leur pleine maturité reproductrice plus tard.",
+
+    "menaces": "Perte et fragmentation des habitats, concurrence avec le bétail pour l'eau et les pâturages, sécheresses, maladies et perturbations humaines.",
+
+    "historique": "Autrefois plus largement réparti dans la Corne de l'Afrique, le zèbre de Grévy a disparu de plusieurs régions. Ses populations se concentrent aujourd'hui principalement au Kenya, avec des effectifs plus réduits en Éthiopie.",
+
+    "population": "Les estimations varient selon les sources et les périodes. Le Smithsonian National Zoo mentionne moins de 2 500 individus sauvages dans sa fiche de référence. Cette valeur doit être rapprochée des recensements récents avant d'être considérée comme une estimation actuelle.",
+
+    "conservation": "Protection des habitats, suivi photographique des individus, préservation des ressources en eau et coopération avec les communautés pastorales. Les programmes de conservation cherchent à limiter les conflits d'utilisation des terres.",
+
+    "sources": [
+      {
+        "nom": "Smithsonian National Zoo - Zèbre de Grévy",
+        "url": "https://nationalzoo.si.edu/animals/grevys-zebra"
+      },
+      {
+        "nom": "Muséum national d'Histoire naturelle - Zèbre de Grévy",
+        "url": "https://www.mnhn.fr/en/the-grevy-s-zebra"
+      },
+      {
+        "nom": "Saint Louis Zoo - Zèbre de Grévy",
+        "url": "https://stlzoo.org/animals/mammals/hoofed-mammals/grevys-zebra"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:Equus_grevyi_(aka).jpg"
+      }
+    ]
+  },
+
+  {
+    "id": "lycaon-africain",
+    "nom": "Lycaon",
+    "scientifique": "Lycaon pictus",
+    "categorie": "Mammifères",
+    "classe": "Mammalia",
+    "ordre": "Carnivora",
+    "famille": "Canidae",
+    "genre": "Lycaon",
+    "statut": "En danger (EN)",
+    "regime": "Carnivore",
+
+    "image": "https://commons.wikimedia.org/wiki/Special:FilePath/African_wild_dog_lycaon_pictus.jpg",
+    "credit": "Charles J. Sharp, Wikimedia Commons, CC BY-SA 3.0.",
+    "photoSource": "https://commons.wikimedia.org/wiki/File:African_wild_dog_lycaon_pictus.jpg",
+
+    "description": "Le lycaon, également appelé chien sauvage africain, est un canidé au pelage tacheté de noir, de brun, de blanc et de jaune. Chaque individu possède un motif de pelage particulier. Il se distingue par ses grandes oreilles arrondies, ses longues pattes et son organisation sociale très développée.",
+
+    "poids": "Environ 18 à 36 kg.",
+    "poidsMale": "Environ 20 à 30 kg chez de nombreux mâles adultes.",
+    "poidsFemelle": "Environ 20 à 30 kg chez de nombreuses femelles adultes.",
+    "poidsNaissance": "Donnée spécifique non suffisamment vérifiée.",
+    "taille": "Environ 65 à 80 cm au garrot.",
+    "longueur": "Environ 1,05 à 1,50 m, queue comprise.",
+    "longevite": "Environ 10 ans dans la nature, avec des variations selon les individus.",
+
+    "continent": "Afrique",
+    "pays": "Botswana, Zimbabwe, Zambie, Namibie, Afrique du Sud, Tanzanie, Kenya et Mozambique",
+    "region": "Principalement Afrique orientale et australe, avec des populations résiduelles dans d'autres régions.",
+    "localisation": "Savanes, prairies et paysages ouverts d'Afrique subsaharienne.",
+    "habitat": "Savanes, prairies, formations arbustives, boisements ouverts et certains milieux semi-arides.",
+    "climatAltitude": "Climats tropicaux et subtropicaux, avec des conditions variables selon les régions.",
+
+    "carte": "https://www.openstreetmap.org/export/embed.html?bbox=10.0%2C-35.0%2C43.0%2C5.0&layer=mapnik",
+
+    "alimentation": "Carnivore chassant principalement des mammifères de taille moyenne, notamment des antilopes. Les membres de la meute coopèrent pendant les déplacements et la chasse. Le régime alimentaire varie selon les espèces de proies disponibles.",
+
+    "comportement": "Le lycaon vit en meutes organisées autour d'un groupe reproducteur dominant. La coopération joue un rôle essentiel dans la chasse, la protection des jeunes et le partage de nourriture. Les individus communiquent par vocalisations, postures et contacts sociaux.",
+
+    "predateurs": "Les lions peuvent tuer des lycaons. La concurrence avec d'autres grands carnivores influence leur répartition. Les jeunes sont particulièrement vulnérables.",
+
+    "roleEcologique": "Prédateur participant à la régulation de certaines populations d'herbivores. Sa présence contribue au fonctionnement des réseaux alimentaires des savanes africaines.",
+
+    "accouplement": "La reproduction est généralement dominée par un couple reproducteur au sein de la meute. Les autres adultes participent souvent aux soins et à l'alimentation des jeunes.",
+
+    "reproduction": "Gestation d'environ 60 à 80 jours.",
+    "naissances": "Les portées peuvent comprendre plusieurs petits, souvent autour de huit, avec d'importantes variations.",
+    "developpement": "Les petits naissent dans une tanière et dépendent entièrement des adultes. Les membres de la meute participent à leur protection et leur apportent progressivement de la nourriture. Les jeunes accompagnent ensuite les déplacements du groupe.",
+    "maturiteSexuelle": "Environ 12 à 18 mois selon les individus.",
+
+    "menaces": "Fragmentation des habitats, mortalité liée aux activités humaines, conflits avec l'élevage, maladies infectieuses et concurrence avec de grands prédateurs.",
+
+    "historique": "Autrefois largement répandu dans une grande partie de l'Afrique subsaharienne, le lycaon a disparu de nombreuses régions. La fragmentation des paysages et les persécutions humaines ont fortement réduit ses populations.",
+
+    "population": "Les estimations varient selon les méthodes et les années. Le WWF mentionne 1 409 individus dans son indicateur de population, mais ce chiffre ne doit pas être interprété comme un recensement exhaustif de tous les lycaons sauvages. Les estimations récentes doivent distinguer les individus matures de la population totale.",
+
+    "conservation": "Protection des habitats, maintien des corridors écologiques, prévention des conflits avec l'élevage, surveillance sanitaire et coopération entre réserves naturelles et communautés locales.",
+
+    "sources": [
+      {
+        "nom": "WWF - Lycaon africain",
+        "url": "https://www.worldwildlife.org/species/african-wild-dog/"
+      },
+      {
+        "nom": "World Land Trust - African Wild Dog",
+        "url": "https://www.worldlandtrust.org/species/african-wild-dog/"
+      },
+      {
+        "nom": "Wikimedia Commons - Photographie et licence",
+        "url": "https://commons.wikimedia.org/wiki/File:African_wild_dog_lycaon_pictus.jpg"
       }
     ]
   }

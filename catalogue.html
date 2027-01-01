@@ -9,11 +9,21 @@
 content="width=device-width, initial-scale=1.0">
 
 <meta name="description"
-content="Catalogue mondial des espèces animales menacées - ARCHE TERRA">
+content="Explorez le catalogue mondial des espèces animales menacées d'extinction d'ARCHE TERRA.">
 
 <title>Catalogue mondial du vivant | ARCHE TERRA</title>
 
 <style>
+
+:root {
+  --fond: #071b16;
+  --vert: #123629;
+  --vert-fonce: #0b2920;
+  --vert-clair: #1b4936;
+  --or: #e5c77c;
+  --texte: #f5f5ee;
+  --secondaire: #d3e0d6;
+}
 
 * {
   box-sizing: border-box;
@@ -25,175 +35,280 @@ html {
 
 body {
   margin: 0;
-  background: #071b16;
-  color: #f5f5ee;
+  background: var(--fond);
+  color: var(--texte);
   font-family: Arial, sans-serif;
-  line-height: 1.6;
+  line-height: 1.7;
 }
 
 header {
-  background: #0b2920;
-  padding: 30px 20px;
+  background: var(--vert-fonce);
+  padding: 25px 20px;
   text-align: center;
-  border-bottom: 2px solid #c9a75c;
+  border-bottom: 2px solid var(--or);
 }
 
-header h1 {
-  color: #e5c77c;
+.logo {
+  color: var(--or);
+  font-size: clamp(28px, 5vw, 38px);
+  font-weight: bold;
   letter-spacing: 3px;
 }
 
-header p {
+.devise {
+  color: var(--secondaire);
   font-style: italic;
+}
+
+nav {
+  margin-top: 20px;
 }
 
 nav a {
   display: inline-block;
-  margin: 10px;
-  color: #e5c77c;
+  margin: 8px 12px;
+  color: white;
   text-decoration: none;
+}
+
+nav a:hover {
+  color: var(--or);
+}
+
+.hero {
+  text-align: center;
+  padding: 75px 20px;
+  background: linear-gradient(
+    135deg,
+    #164531,
+    #071b16
+  );
+}
+
+.hero h1 {
+  color: var(--or);
+  font-size: clamp(32px, 5vw, 52px);
+}
+
+.hero p {
+  max-width: 850px;
+  margin: 0 auto;
+  font-size: 18px;
 }
 
 main {
   max-width: 1250px;
   margin: auto;
-  padding: 35px 20px;
+  padding: 35px 20px 75px;
 }
 
 h2 {
-  color: #e5c77c;
-  text-align: center;
-  font-size: clamp(28px, 5vw, 38px);
-}
-
-.introduction {
-  text-align: center;
-  max-width: 850px;
-  margin: 20px auto 40px;
+  color: var(--or);
+  font-size: 28px;
 }
 
 .filtres {
+  background: var(--vert);
+  border: 1px solid #426c54;
+  border-radius: 16px;
+  padding: 25px;
+  margin-bottom: 30px;
+}
+
+.grille-filtres {
   display: grid;
   grid-template-columns:
-    repeat(auto-fit, minmax(200px, 1fr));
-  gap: 15px;
-  background: #123629;
-  padding: 25px;
-  border-radius: 14px;
+    repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
 }
 
-.filtres label {
-  display: block;
-  margin-bottom: 8px;
-  color: #e5c77c;
+.champ {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
 }
 
-input, select {
+label {
+  color: var(--or);
+  font-weight: bold;
+}
+
+input,
+select {
   width: 100%;
   padding: 13px;
-  border: 1px solid #c9a75c;
-  border-radius: 8px;
-  background: white;
-  color: #14251c;
+  border-radius: 9px;
+  border: 1px solid #73927e;
+  background: #f8f8f2;
+  color: #071b16;
+  font-size: 16px;
+}
+
+input:focus-visible,
+select:focus-visible,
+button:focus-visible,
+a:focus-visible {
+  outline: 3px solid var(--or);
+  outline-offset: 3px;
+}
+
+.bouton {
+  display: inline-block;
+  background: var(--or);
+  color: var(--fond);
+  padding: 12px 20px;
+  border: 0;
+  border-radius: 9px;
+  text-decoration: none;
   font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.bouton:hover {
+  background: #f4dda3;
+}
+
+.actions {
+  margin-top: 20px;
 }
 
 .compteur {
-  text-align: center;
-  margin: 30px 0;
-  color: #e5c77c;
+  color: var(--or);
   font-size: 20px;
+  font-weight: bold;
+  margin: 25px 0;
 }
 
 .grille {
   display: grid;
   grid-template-columns:
-    repeat(auto-fit, minmax(250px, 1fr));
+    repeat(auto-fill, minmax(260px, 1fr));
   gap: 25px;
 }
 
 .carte {
-  background: #123629;
+  background: var(--vert);
   border: 1px solid #426c54;
-  border-radius: 15px;
+  border-radius: 16px;
   overflow: hidden;
-  transition: transform 0.2s ease;
+  display: flex;
+  flex-direction: column;
+  transition:
+    transform 0.2s ease,
+    border-color 0.2s ease;
 }
 
 .carte:hover {
   transform: translateY(-5px);
-  border-color: #e5c77c;
+  border-color: var(--or);
 }
 
 .carte img {
   display: block;
   width: 100%;
-  height: 230px;
+  height: 220px;
   object-fit: cover;
+  background: var(--vert-fonce);
 }
 
-.contenu {
+.photo-absente {
+  min-height: 220px;
+  display: grid;
+  place-items: center;
+  background: var(--vert-fonce);
+  color: var(--secondaire);
+  text-align: center;
+  padding: 20px;
+}
+
+.contenu-carte {
   padding: 22px;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
 }
 
-.contenu h3 {
-  color: #e5c77c;
-  margin-top: 0;
+.contenu-carte h3 {
+  color: var(--or);
+  margin: 0 0 8px;
+  font-size: 23px;
 }
 
 .scientifique {
+  color: var(--secondaire);
   font-style: italic;
-  color: #d3e0d6;
+  margin: 0 0 15px;
+}
+
+.details {
+  margin-bottom: 18px;
+}
+
+.details p {
+  margin: 7px 0;
 }
 
 .statut {
-  color: #ffaaaa;
+  color: #ffb2b2;
   font-weight: bold;
 }
 
-.bouton {
-  display: inline-block;
-  background: #c9a75c;
-  color: #071b16;
-  padding: 12px 18px;
-  border-radius: 8px;
-  text-decoration: none;
-  font-weight: bold;
-}
-
-.bouton:hover {
-  background: #f0d795;
-}
-
-.bouton:focus-visible,
-.retour-haut:focus-visible {
-  outline: 3px solid white;
-  outline-offset: 3px;
+.contenu-carte .bouton {
+  margin-top: auto;
+  text-align: center;
 }
 
 .message {
   text-align: center;
+  color: var(--secondaire);
+  font-size: 18px;
   padding: 25px;
 }
 
 footer {
   background: #04110d;
+  border-top: 1px solid var(--or);
+  padding: 35px 20px;
   text-align: center;
-  padding: 30px;
-  margin-top: 60px;
+}
+
+footer strong {
+  color: var(--or);
 }
 
 .retour-haut {
   position: fixed;
   right: 22px;
   bottom: 22px;
-  background: #e5c77c;
-  color: #071b16;
+  background: var(--or);
+  color: var(--fond);
   padding: 13px;
   border-radius: 10px;
   text-decoration: none;
   font-weight: bold;
   box-shadow: 0 3px 12px #0008;
+  z-index: 100;
+}
+
+@media (max-width: 600px) {
+
+  .hero {
+    padding: 55px 20px;
+  }
+
+  main {
+    padding: 25px 15px 65px;
+  }
+
+  .filtres {
+    padding: 18px;
+  }
+
+  .grille {
+    grid-template-columns: 1fr;
+  }
+
 }
 
 </style>
@@ -204,103 +319,134 @@ footer {
 
 <header>
 
-<h1>🐾 ARCHE TERRA</h1>
+<div class="logo">
+🐾 ARCHE TERRA
+</div>
 
-<p>
+<p class="devise">
 Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
 
 <nav>
 <a href="index.html">Accueil</a>
-<a href="catalogue.html">Catalogue mondial</a>
+<a href="catalogue.html" aria-current="page">
+Catalogue mondial
+</a>
 </nav>
 
 </header>
 
-<main>
+<section class="hero">
 
-<h2>🌍 Le catalogue mondial du vivant</h2>
+<h1>🌍 Catalogue mondial du vivant</h1>
 
-<p class="introduction">
-Découvrez les espèces animales menacées
-de disparition sur notre planète.
+<p>
+Explorez les espèces animales menacées
+présentes dans notre encyclopédie.
 
-Explorez leurs habitats, leur alimentation,
+Découvrez leurs caractéristiques physiques,
+leur habitat, leur alimentation,
 leur reproduction et les menaces
 qui pèsent sur leur survie.
 </p>
 
-<div class="filtres">
+</section>
 
-<div>
+<main>
+
+<section class="filtres" aria-labelledby="titreFiltres">
+
+<h2 id="titreFiltres">🔎 Rechercher une espèce</h2>
+
+<div class="grille-filtres">
+
+<div class="champ">
+
 <label for="recherche">
-🔎 Rechercher un animal
+Nom de l'animal
 </label>
 
 <input
 type="search"
 id="recherche"
-placeholder="Nom ou pays"
->
+placeholder="Ex. : rhinocéros, Pongo..."
+autocomplete="off">
+
 </div>
 
-<div>
+<div class="champ">
+
 <label for="continent">
-🌍 Continent
+Continent
 </label>
 
 <select id="continent">
 <option value="">Tous les continents</option>
-<option value="Afrique">Afrique</option>
-<option value="Amérique">Amérique</option>
-<option value="Asie">Asie</option>
-<option value="Europe">Europe</option>
-<option value="Océanie">Océanie</option>
 </select>
+
 </div>
 
-<div>
+<div class="champ">
+
 <label for="categorie">
-🐾 Catégorie
+Catégorie
 </label>
 
 <select id="categorie">
 <option value="">Toutes les catégories</option>
-<option value="Mammifères">Mammifères</option>
-<option value="Oiseaux">Oiseaux</option>
-<option value="Reptiles">Reptiles</option>
-<option value="Amphibiens">Amphibiens</option>
-<option value="Poissons">Poissons</option>
-<option value="Invertébrés">Invertébrés</option>
 </select>
+
 </div>
 
-<div>
+<div class="champ">
+
 <label for="statut">
-🚨 Niveau de menace
+Statut de conservation
 </label>
 
 <select id="statut">
 <option value="">Tous les statuts</option>
-<option value="En danger critique">En danger critique</option>
-<option value="En danger">En danger</option>
-<option value="Vulnérable">Vulnérable</option>
-<option value="Quasi menacée">Quasi menacée</option>
 </select>
-</div>
 
 </div>
 
-<p class="compteur"
+</div>
+
+<div class="actions">
+
+<button
+type="button"
+class="bouton"
+id="reinitialiser">
+
+Réinitialiser les filtres
+
+</button>
+
+</div>
+
+</section>
+
+<p
+class="compteur"
 id="compteur"
 aria-live="polite">
-Chargement des espèces...
+
+Chargement du catalogue...
+
 </p>
 
-<div class="grille" id="catalogue"></div>
+<div
+class="grille"
+id="grilleAnimaux">
+</div>
 
-<p class="message" id="message" aria-live="polite"></p>
+<p
+class="message"
+id="message"
+role="status">
+</p>
 
 </main>
 
@@ -313,226 +459,740 @@ Préserver la mémoire du vivant,
 protéger son avenir.
 </p>
 
+<p>
+Encyclopédie mondiale des espèces animales menacées
+</p>
+
 </footer>
 
-<a href="#haut"
+<a
+href="#haut"
 class="retour-haut"
-aria-label="Retour en haut">
+aria-label="Retour en haut de la page">
+
 ↑ Haut
+
 </a>
 
 <script>
 
-let especes = [];
+"use strict";
 
-const catalogue = document.getElementById("catalogue");
-const compteur = document.getElementById("compteur");
-const message = document.getElementById("message");
+/*
+  ARCHE TERRA
+  Catalogue mondial automatique
 
-const recherche = document.getElementById("recherche");
-const continent = document.getElementById("continent");
-const categorie = document.getElementById("categorie");
-const statut = document.getElementById("statut");
+  Sources temporaires :
+  - especes.json
+  - fiches.json
 
-async function chargerFichier(nom) {
+  Les doublons sont regroupés par identifiant.
+*/
 
-  const reponse = await fetch(nom);
+const grille = document.getElementById(
+  "grilleAnimaux"
+);
+
+const compteur = document.getElementById(
+  "compteur"
+);
+
+const message = document.getElementById(
+  "message"
+);
+
+const recherche = document.getElementById(
+  "recherche"
+);
+
+const filtreContinent = document.getElementById(
+  "continent"
+);
+
+const filtreCategorie = document.getElementById(
+  "categorie"
+);
+
+const filtreStatut = document.getElementById(
+  "statut"
+);
+
+const boutonReinitialiser = document.getElementById(
+  "reinitialiser"
+);
+
+let toutesLesEspeces = [];
+
+function texte(valeur, defaut = "") {
+
+  if (
+    valeur === undefined ||
+    valeur === null
+  ) {
+    return defaut;
+  }
+
+  if (Array.isArray(valeur)) {
+    return valeur.join(", ");
+  }
+
+  const resultat = String(valeur).trim();
+
+  return resultat || defaut;
+
+}
+
+function normaliser(valeur) {
+
+  return texte(valeur)
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "")
+    .toLowerCase()
+    .trim();
+
+}
+
+function identifiant(animal) {
+
+  return normaliser(
+    animal.id ||
+    animal.scientifique ||
+    animal.nom
+  );
+
+}
+
+function lienValide(lien) {
+
+  const valeur = texte(lien);
+
+  if (!valeur) {
+    return "";
+  }
+
+  try {
+
+    const url = new URL(
+      valeur,
+      window.location.href
+    );
+
+    if (
+      url.protocol !== "http:" &&
+      url.protocol !== "https:"
+    ) {
+      return "";
+    }
+
+    return url.href;
+
+  } catch (erreur) {
+
+    return "";
+
+  }
+
+}
+
+async function chargerJSON(chemin) {
+
+  const reponse = await fetch(chemin, {
+    cache: "no-store"
+  });
 
   if (!reponse.ok) {
-    throw new Error("Impossible de charger " + nom);
+
+    throw new Error(
+      "Impossible de charger " + chemin
+    );
+
   }
 
   const donnees = await reponse.json();
 
   if (!Array.isArray(donnees)) {
-    throw new Error("Format incorrect dans " + nom);
+
+    throw new Error(
+      "Le fichier " + chemin +
+      " doit contenir une liste d'espèces."
+    );
+
   }
 
   return donnees;
 
 }
 
-function normaliser(texte) {
+function preparerAnimal(animal, source) {
 
-  return String(texte || "")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "")
-    .toLowerCase();
+  const resultat = {
+    ...animal
+  };
+
+  /*
+    Pour les anciennes espèces,
+    le lien peut pointer vers une page HTML.
+
+    Pour les nouvelles fiches,
+    le modèle universel utilise un identifiant.
+  */
+
+  const lienAncien = texte(
+    animal.fiche || animal.lienFiche
+  );
+
+  if (lienAncien) {
+
+    resultat.lienFiche = lienAncien;
+
+  } else if (source === "fiches") {
+
+    resultat.lienFiche =
+      "fiche.html?id=" +
+      encodeURIComponent(texte(animal.id));
+
+  } else {
+
+    resultat.lienFiche = "";
+
+  }
+
+  return resultat;
 
 }
 
-function afficherCatalogue() {
-
-  catalogue.replaceChildren();
-  message.textContent = "";
-
-  const texte = normaliser(recherche.value.trim());
-
-  const resultats = especes.filter(function(animal) {
-
-    const correspondRecherche =
-      normaliser(animal.nom).includes(texte) ||
-      normaliser(animal.scientifique).includes(texte) ||
-      normaliser(animal.pays).includes(texte);
-
-    const correspondContinent =
-      !continent.value ||
-      animal.continent === continent.value;
-
-    const correspondCategorie =
-      !categorie.value ||
-      animal.categorie === categorie.value;
-
-    const correspondStatut =
-      !statut.value ||
-      animal.statut === statut.value;
-
-    return correspondRecherche &&
-      correspondContinent &&
-      correspondCategorie &&
-      correspondStatut;
-
-  });
-
-  compteur.textContent =
-    resultats.length + " espèce(s) trouvée(s)";
-
-  if (resultats.length === 0) {
-    message.textContent =
-      "Aucune espèce ne correspond à votre recherche.";
-  }
-
-  resultats.forEach(function(animal) {
-
-    const carte = document.createElement("article");
-    carte.className = "carte";
-
-    const lienImage = document.createElement("a");
-    lienImage.href = animal.lienFiche;
-    lienImage.setAttribute(
-      "aria-label",
-      "Découvrir " + animal.nom
-    );
-
-    const image = document.createElement("img");
-    image.src = animal.image;
-    image.alt = "Photographie de " + animal.nom;
-    image.loading = "lazy";
-
-    lienImage.appendChild(image);
-
-    const contenu = document.createElement("div");
-    contenu.className = "contenu";
-
-    const titre = document.createElement("h3");
-    titre.textContent = animal.nom;
-
-    const scientifique = document.createElement("p");
-    scientifique.className = "scientifique";
-    scientifique.textContent = animal.scientifique;
-
-    const pays = document.createElement("p");
-    pays.textContent = "🌍 " + animal.pays;
-
-    const etat = document.createElement("p");
-    etat.className = "statut";
-    etat.textContent = "🔴 " + animal.statut;
-
-    const bouton = document.createElement("a");
-    bouton.className = "bouton";
-    bouton.href = animal.lienFiche;
-    bouton.textContent = "Découvrir sa fiche →";
-
-    contenu.append(
-      titre,
-      scientifique,
-      pays,
-      etat,
-      bouton
-    );
-
-    carte.append(lienImage, contenu);
-    catalogue.appendChild(carte);
-
-  });
-
-}
-
-async function initialiserCatalogue() {
-
-  const fichiers = await Promise.allSettled([
-    chargerFichier("especes.json"),
-    chargerFichier("fiches.json")
-  ]);
-
-  const registre = fichiers[0].status === "fulfilled"
-    ? fichiers[0].value
-    : [];
-
-  const fiches = fichiers[1].status === "fulfilled"
-    ? fichiers[1].value
-    : [];
-
-  if (fichiers.every(function(resultat) {
-    return resultat.status === "rejected";
-  })) {
-    compteur.textContent = "Catalogue indisponible";
-    message.textContent =
-      "Impossible de charger les données des espèces.";
-    return;
-  }
+function fusionnerRegistres(anciens, fiches) {
 
   const uniques = new Map();
 
-  registre.forEach(function(animal) {
+  anciens.forEach(function(animal) {
 
-    if (!animal.id || !animal.fiche) {
+    if (!animal || typeof animal !== "object") {
       return;
     }
 
-    uniques.set(animal.id, {
-      ...animal,
-      lienFiche: animal.fiche
-    });
+    const cle = identifiant(animal);
+
+    if (!cle) {
+      return;
+    }
+
+    uniques.set(
+      cle,
+      preparerAnimal(animal, "especes")
+    );
 
   });
 
   fiches.forEach(function(animal) {
 
-    if (!animal.id || uniques.has(animal.id)) {
+    if (!animal || typeof animal !== "object") {
       return;
     }
 
-    uniques.set(animal.id, {
-      ...animal,
-      lienFiche:
-        "fiche.html?id=" + encodeURIComponent(animal.id)
-    });
+    const cle = identifiant(animal);
+
+    if (!cle) {
+      return;
+    }
+
+    const nouveau = preparerAnimal(
+      animal,
+      "fiches"
+    );
+
+    if (uniques.has(cle)) {
+
+      const ancien = uniques.get(cle);
+
+      /*
+        Les informations scientifiques
+        du registre fiches.json sont prioritaires.
+      */
+
+      uniques.set(cle, {
+        ...ancien,
+        ...nouveau,
+        lienFiche:
+          nouveau.lienFiche ||
+          ancien.lienFiche
+      });
+
+    } else {
+
+      uniques.set(cle, nouveau);
+
+    }
 
   });
 
-  especes = Array.from(uniques.values());
+  return Array.from(uniques.values());
 
-  afficherCatalogue();
+}
 
-  if (fichiers.some(function(resultat) {
-    return resultat.status === "rejected";
-  })) {
+function remplirSelect(selecteur, valeurs) {
+
+  const options = Array.from(
+    new Set(
+      valeurs
+        .map(function(valeur) {
+          return texte(valeur);
+        })
+        .filter(Boolean)
+    )
+  );
+
+  options.sort(function(a, b) {
+
+    return a.localeCompare(b, "fr");
+
+  });
+
+  options.forEach(function(valeur) {
+
+    const option = document.createElement(
+      "option"
+    );
+
+    option.value = valeur;
+    option.textContent = valeur;
+
+    selecteur.appendChild(option);
+
+  });
+
+}
+
+function initialiserFiltres() {
+
+  remplirSelect(
+    filtreContinent,
+    toutesLesEspeces.map(function(animal) {
+      return animal.continent;
+    })
+  );
+
+  remplirSelect(
+    filtreCategorie,
+    toutesLesEspeces.map(function(animal) {
+      return animal.categorie;
+    })
+  );
+
+  remplirSelect(
+    filtreStatut,
+    toutesLesEspeces.map(function(animal) {
+      return animal.statut;
+    })
+  );
+
+}
+
+function creerElement(type, contenu, classe) {
+
+  const element = document.createElement(type);
+
+  if (contenu !== undefined) {
+    element.textContent = contenu;
+  }
+
+  if (classe) {
+    element.className = classe;
+  }
+
+  return element;
+
+}
+
+function ajouterDetail(parent, etiquette, valeur) {
+
+  const ligne = creerElement("p");
+
+  const titre = creerElement(
+    "strong",
+    etiquette + " "
+  );
+
+  ligne.appendChild(titre);
+
+  ligne.appendChild(
+    document.createTextNode(
+      texte(valeur, "Non renseigné")
+    )
+  );
+
+  parent.appendChild(ligne);
+
+}
+
+function creerCarte(animal) {
+
+  const carte = creerElement(
+    "article",
+    undefined,
+    "carte"
+  );
+
+  const destination = lienValide(
+    animal.lienFiche
+  );
+
+  const imageURL = lienValide(
+    animal.image
+  );
+
+  let zonePhoto;
+
+  if (imageURL) {
+
+    const image = creerElement("img");
+
+    image.src = imageURL;
+
+    image.alt =
+      "Représentation de " +
+      texte(animal.nom, "l'espèce");
+
+    image.loading = "lazy";
+
+    image.onerror = function() {
+
+      const remplacement = creerElement(
+        "div",
+        "Photographie indisponible",
+        "photo-absente"
+      );
+
+      if (zonePhoto.parentNode) {
+        zonePhoto.replaceWith(remplacement);
+      }
+
+    };
+
+    zonePhoto = image;
+
+  } else {
+
+    zonePhoto = creerElement(
+      "div",
+      "Photographie non renseignée",
+      "photo-absente"
+    );
+
+  }
+
+  if (destination) {
+
+    const lienPhoto = creerElement("a");
+
+    lienPhoto.href = destination;
+
+    lienPhoto.setAttribute(
+      "aria-label",
+      "Découvrir la fiche de " +
+      texte(animal.nom, "cette espèce")
+    );
+
+    lienPhoto.appendChild(zonePhoto);
+
+    carte.appendChild(lienPhoto);
+
+  } else {
+
+    carte.appendChild(zonePhoto);
+
+  }
+
+  const contenu = creerElement(
+    "div",
+    undefined,
+    "contenu-carte"
+  );
+
+  contenu.appendChild(
+    creerElement(
+      "h3",
+      texte(animal.nom, "Espèce sans nom")
+    )
+  );
+
+  contenu.appendChild(
+    creerElement(
+      "p",
+      texte(animal.scientifique),
+      "scientifique"
+    )
+  );
+
+  const details = creerElement(
+    "div",
+    undefined,
+    "details"
+  );
+
+  ajouterDetail(
+    details,
+    "🌍 Pays :",
+    animal.pays
+  );
+
+  ajouterDetail(
+    details,
+    "⚖️ Poids :",
+    animal.poids
+  );
+
+  ajouterDetail(
+    details,
+    "📏 Taille :",
+    animal.taille
+  );
+
+  const statut = creerElement(
+    "p",
+    "🚨 " + texte(
+      animal.statut,
+      "Statut non renseigné"
+    ),
+    "statut"
+  );
+
+  details.appendChild(statut);
+
+  contenu.appendChild(details);
+
+  if (destination) {
+
+    const bouton = creerElement(
+      "a",
+      "Découvrir sa fiche scientifique →",
+      "bouton"
+    );
+
+    bouton.href = destination;
+
+    contenu.appendChild(bouton);
+
+  } else {
+
+    contenu.appendChild(
+      creerElement(
+        "p",
+        "Fiche scientifique en préparation."
+      )
+    );
+
+  }
+
+  carte.appendChild(contenu);
+
+  return carte;
+
+}
+
+function filtrerEspeces() {
+
+  const terme = normaliser(
+    recherche.value
+  );
+
+  const continent = filtreContinent.value;
+
+  const categorie = filtreCategorie.value;
+
+  const statut = filtreStatut.value;
+
+  return toutesLesEspeces.filter(
+    function(animal) {
+
+      const rechercheTexte = normaliser(
+        [
+          animal.nom,
+          animal.scientifique,
+          animal.pays,
+          animal.region
+        ].map(function(valeur) {
+          return texte(valeur);
+        }).join(" ")
+      );
+
+      const correspondRecherche =
+        !terme ||
+        rechercheTexte.includes(terme);
+
+      const correspondContinent =
+        !continent ||
+        texte(animal.continent) === continent;
+
+      const correspondCategorie =
+        !categorie ||
+        texte(animal.categorie) === categorie;
+
+      const correspondStatut =
+        !statut ||
+        texte(animal.statut) === statut;
+
+      return (
+        correspondRecherche &&
+        correspondContinent &&
+        correspondCategorie &&
+        correspondStatut
+      );
+
+    }
+  );
+
+}
+
+function afficherCatalogue() {
+
+  const resultats = filtrerEspeces();
+
+  grille.replaceChildren();
+
+  const fragment = document.createDocumentFragment();
+
+  resultats.forEach(function(animal) {
+
+    fragment.appendChild(
+      creerCarte(animal)
+    );
+
+  });
+
+  grille.appendChild(fragment);
+
+  compteur.textContent =
+    resultats.length +
+    " espèce(s) affichée(s) sur " +
+    toutesLesEspeces.length;
+
+  if (resultats.length === 0) {
+
     message.textContent =
-      "Attention : une partie du catalogue n'a pas pu être chargée.";
+      "Aucune espèce ne correspond à votre recherche.";
+
+  } else {
+
+    message.textContent = "";
+
   }
 
 }
 
-[recherche, continent, categorie, statut]
-  .forEach(function(element) {
+function reinitialiserFiltres() {
 
-    element.addEventListener(
-      "input",
-      afficherCatalogue
+  recherche.value = "";
+
+  filtreContinent.value = "";
+
+  filtreCategorie.value = "";
+
+  filtreStatut.value = "";
+
+  afficherCatalogue();
+
+}
+
+async function initialiserCatalogue() {
+
+  const resultats = await Promise.allSettled([
+    chargerJSON("especes.json"),
+    chargerJSON("fiches.json")
+  ]);
+
+  const anciens =
+    resultats[0].status === "fulfilled"
+      ? resultats[0].value
+      : [];
+
+  const fiches =
+    resultats[1].status === "fulfilled"
+      ? resultats[1].value
+      : [];
+
+  if (
+    resultats.every(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
+
+    compteur.textContent =
+      "Catalogue indisponible";
+
+    message.textContent =
+      "Impossible de charger les données du catalogue.";
+
+    console.error(
+      "Échec du chargement des deux registres.",
+      resultats
+    );
+
+    return;
+
+  }
+
+  toutesLesEspeces = fusionnerRegistres(
+    anciens,
+    fiches
+  );
+
+  toutesLesEspeces.sort(function(a, b) {
+
+    return texte(a.nom).localeCompare(
+      texte(b.nom),
+      "fr"
     );
 
   });
+
+  initialiserFiltres();
+
+  afficherCatalogue();
+
+  if (
+    resultats.some(function(resultat) {
+      return resultat.status === "rejected";
+    })
+  ) {
+
+    message.textContent =
+      "Attention : un registre n'a pas pu être chargé. " +
+      "Le catalogue peut être incomplet.";
+
+    console.warn(
+      "Chargement partiel des données.",
+      resultats
+    );
+
+  }
+
+}
+
+recherche.addEventListener(
+  "input",
+  afficherCatalogue
+);
+
+filtreContinent.addEventListener(
+  "change",
+  afficherCatalogue
+);
+
+filtreCategorie.addEventListener(
+  "change",
+  afficherCatalogue
+);
+
+filtreStatut.addEventListener(
+  "change",
+  afficherCatalogue
+);
+
+boutonReinitialiser.addEventListener(
+  "click",
+  reinitialiserFiltres
+);
 
 initialiserCatalogue();
 
